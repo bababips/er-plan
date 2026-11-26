@@ -773,3 +773,56 @@ Russian routes per point, two sheets, text selectable, no per-place checklists i
 
 `index.html` carries the Golden Seed icon, `map.html` the in-game map fragment; both are embedded as
 base64 PNG so the pages stay self-contained.
+
+
+## One room for two
+
+The page is published from this repository by GitHub Pages: `https://bababips.github.io/er-plan/`.
+Repository `bababips/er-plan`, the **personal** GitHub account — the work account (`mindlines`) is never
+used here, and the repository carries its own local git identity because the machine-wide one is the work
+one. Pages is free because the repository is public.
+
+Both machines open the same link with a room code — `…?room=412` — and marks travel between them.
+Everything below exists to keep that one sentence true.
+
+| piece | where | role |
+|---|---|---|
+| page | `index.html`, `map.html`, `app.css`, `media/` | what GitHub Pages serves |
+| sync client | `sync/sync_layer.js` | spliced into both pages, talks to the worker |
+| sync server | `sync/worker.js`, `sync/wrangler.toml` | Worker `er-plan-sync.eldenringer.workers.dev` |
+| storage | KV namespace `MARKS` (`84910d510a4a44b1bcb18c2221777991`) | one value per room |
+
+**How a mark travels.** `build.py` splices `sync/sync_layer.js` into both pages at the `//__SYNC__`
+marker *after* formatting, so the layer is ordinary JavaScript while the page templates keep their
+doubled braces. The layer wraps `localStorage.setItem` for the key `erplan.v2.done` and diffs the set
+before and after: whatever was added becomes `1`, whatever was removed becomes `0`. A removal is stored
+as a tombstone rather than forgotten — without it the other machine's tick comes straight back.
+
+**Protocol.** `GET /api/marks?room=<code>` returns `{marks: {<key>: [server_ts, 0|1]}}`;
+`POST /api/marks {room, ops: {<key>: 0|1}}` stamps every op with the server clock and returns the merged
+state. The client keeps its own timestamps in `erplan.v2.done.ts` and applies a remote value only when
+it is newer than the local one, so no machine's clock decides the winner. Marks made before the room
+existed are published once, on the first successful read — union, never replacement.
+
+**Traffic and the free tier.** A local change is debounced by 700 ms, so a burst of clicks costs one
+write. The page polls every 8 s and stops while the tab is hidden. KV writes are the scarce resource
+(1 000/day free, 100 000 reads/day); a long marking session stays far below it.
+
+**Deploy and check.**
+
+    node <wrangler.js> deploy        # from sync/, after editing worker.js
+    python build.py                  # after editing sync_layer.js or a page
+    python sync/test_sync.py         # two browser contexts, a mark and a removal, both ways
+    git add -A && git commit && git push
+
+Wrangler is not installed globally; the cached copy in the npx store works. The test needs
+`SERVER` (defaults to `http://127.0.0.1:8731`, so run `python -m http.server 8731` in the project
+first) and prints the set each machine sees after waiting.
+
+**What this design deliberately does not do.** No accounts and no authorisation: the room code is the
+only key, so anyone holding the link can write into that room — acceptable for two players, but the code
+must not be treated as a secret. KV is eventually consistent (up to ~60 s across colos, instant next
+door) and a room is one value, so two simultaneous edits of different keys can lose one; not worth a
+Durable Object for two people. Writing to GitHub from the browser is **not** an option at all: the token
+would leak into the page.
+
