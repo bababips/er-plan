@@ -1,0 +1,1668 @@
+[
+{
+"name": "Limgrave",
+"x": 2550,
+"y": 2188,
+"group": "PlaceNameLimgrave bg:Layer_TLB",
+"article": "Limgrave"
+},
+{
+"name": "Liurnia of the Lakes",
+"x": 3328,
+"y": 4414,
+"group": "PlaceNameLiurnia bg:Layer_TLB",
+"article": "Liurnia of the Lakes"
+},
+{
+"name": "Altus Plateau",
+"x": 3010,
+"y": 7267,
+"group": "PlaceNameAltus bg:Layer_TLB",
+"article": "Altus Plateau"
+},
+{
+"name": "Caelid",
+"x": 5475,
+"y": 1550,
+"group": "PlaceNameCaelid bg:Layer_TLB",
+"article": "Caelid"
+},
+{
+"name": "Mountaintops of the Giants",
+"x": 6760,
+"y": 5680,
+"group": "PlaceNameMountaintops bg:Layer_TLB",
+"article": "Mountaintops of the Giants"
+},
+{
+"name": "Stranded Graveyard",
+"x": 3800,
+"y": 1710,
+"group": "SubRegion bg:Layer_TLB",
+"article": "Stranded Graveyard"
+},
+{
+"name": "Stormhill",
+"x": 3600,
+"y": 2320,
+"group": "SubRegion bg:Layer_TLB",
+"article": "Stormhill"
+},
+{
+"name": "Weeping Peninsula",
+"x": 4060,
+"y": 890,
+"group": "SubRegion bg:Layer_TLB",
+"article": "Weeping Peninsula"
+},
+{
+"name": "Bellum Highway",
+"x": 2333,
+"y": 5115,
+"group": "SubRegion bg:Layer_TLB",
+"article": "Bellum Highway"
+},
+{
+"name": "Moonlight Altar",
+"x": 1690,
+"y": 3210,
+"group": "SubRegion bg:Layer_TLB",
+"article": "Moonlight Altar"
+},
+{
+"name": "Mt. Gelmir",
+"x": 2680,
+"y": 6170,
+"group": "SubRegion bg:Layer_TLB",
+"article": "Mt. Gelmir"
+},
+{
+"name": "Capital Outskirts",
+"x": 3845,
+"y": 5880,
+"group": "SubRegion bg:Layer_TLB",
+"article": "Capital Outskirts"
+},
+{
+"name": "Swamp of Aeonia",
+"x": 5390,
+"y": 2350,
+"group": "SubRegion bg:Layer_TLB",
+"article": "Swamp of Aeonia"
+},
+{
+"name": "Wailing Dunes",
+"x": 6330,
+"y": 2420,
+"group": "SubRegion bg:Layer_TLB",
+"article": "Wailing Dunes"
+},
+{
+"name": "Greyoll's Dragonbarrow",
+"x": 5400,
+"y": 2940,
+"group": "SubRegion bg:Layer_TLB",
+"article": "Greyoll's Dragonbarrow"
+},
+{
+"name": "Forbidden Lands",
+"x": 5280,
+"y": 5760,
+"group": "SubRegion bg:Layer_TLB",
+"article": "Forbidden Lands"
+},
+{
+"name": "Flame Peak",
+"x": 6160,
+"y": 6300,
+"group": "SubRegion bg:Layer_TLB",
+"article": "Flame Peak"
+},
+{
+"name": "Consecrated Snowfield",
+"x": 5290,
+"y": 6840,
+"group": "SubRegion bg:Layer_TLB",
+"article": "Consecrated Snowfield"
+},
+{
+"name": "Stormveil Castle",
+"x": 3140,
+"y": 2445,
+"group": "LegacyDungeon bg:Layer_TLB",
+"article": "Stormveil Castle"
+},
+{
+"name": "Academy of Raya Lucaria",
+"x": 1850,
+"y": 4180,
+"group": "LegacyDungeon bg:Layer_TLB",
+"article": "Academy of Raya Lucaria"
+},
+{
+"name": "Volcano Manor",
+"x": 2220,
+"y": 6250,
+"group": "LegacyDungeon bg:Layer_TLB",
+"article": "Volcano Manor"
+},
+{
+"name": "Leyndell, Royal Capital",
+"x": 4290,
+"y": 5565,
+"group": "LegacyDungeon bg:Layer_TLB",
+"article": "Leyndell, Royal Capital"
+},
+{
+"name": "Subterranean Shunning-Grounds",
+"x": 4370,
+"y": 5635,
+"group": "LegacyDungeon bg:Layer_TLB",
+"article": "Subterranean Shunning-Grounds"
+},
+{
+"name": "Miquella's Haligtree",
+"x": 5710,
+"y": 8025,
+"group": "LegacyDungeon bg:Layer_TLB",
+"article": "Miquella's Haligtree"
+},
+{
+"name": "Elphael, Brace of the Haligtree",
+"x": 5610,
+"y": 8230,
+"group": "LegacyDungeon bg:Layer_TLB",
+"article": "Elphael, Brace of the Haligtree"
+},
+{
+"name": "Crumbling Farum Azula",
+"x": 8550,
+"y": 4560,
+"group": "LegacyDungeon bg:Layer_TLB",
+"article": "Crumbling Farum Azula"
+},
+{
+"name": "Castle Morne",
+"x": 4000,
+"y": 490,
+"group": "OldCastle bg:Layer_TLB",
+"article": "Castle Morne"
+},
+{
+"name": "Caria Manor",
+"x": 1930,
+"y": 5400,
+"group": "OldCastle bg:Layer_TLB",
+"article": "Caria Manor"
+},
+{
+"name": "The Shaded Castle",
+"x": 2915,
+"y": 6430,
+"group": "OldCastle bg:Layer_TLB",
+"article": "The Shaded Castle"
+},
+{
+"name": "Redmane Castle",
+"x": 6055,
+"y": 1755,
+"group": "OldCastle bg:Layer_TLB",
+"article": "Redmane Castle"
+},
+{
+"name": "Castle Sol",
+"x": 6070,
+"y": 7320,
+"group": "OldCastle bg:Layer_TLB",
+"article": "Castle Sol"
+},
+{
+"name": "Stormfoot Catacombs",
+"x": 3535,
+"y": 2070,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Stormfoot Catacombs"
+},
+{
+"name": "Murkwater Catacombs",
+"x": 4068,
+"y": 2412,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Murkwater Catacombs"
+},
+{
+"name": "Deathtouched Catacombs",
+"x": 3880,
+"y": 2610,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Deathtouched Catacombs"
+},
+{
+"name": "Impaler's Catacombs",
+"x": 4458,
+"y": 1256,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Impaler's Catacombs"
+},
+{
+"name": "Tombsward Catacombs",
+"x": 3850,
+"y": 1164,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Tombsward Catacombs"
+},
+{
+"name": "Cliffbottom Catacombs",
+"x": 3030,
+"y": 3110,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Cliffbottom Catacombs"
+},
+{
+"name": "Road's End Catacombs",
+"x": 1400,
+"y": 3590,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Road's End Catacombs"
+},
+{
+"name": "Black Knife Catacombs",
+"x": 2860,
+"y": 5000,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Black Knife Catacombs"
+},
+{
+"name": "Unsightly Catacombs",
+"x": 2138,
+"y": 5759,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Unsightly Catacombs"
+},
+{
+"name": "Wyndham Catacombs",
+"x": 2560,
+"y": 6025,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Wyndham Catacombs"
+},
+{
+"name": "Auriza Side Tomb",
+"x": 4585,
+"y": 5945,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Auriza Side Tomb"
+},
+{
+"name": "Leyndell Catacombs",
+"x": 4355,
+"y": 5590,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Leyndell Catacombs"
+},
+{
+"name": "Minor Erdtree Catacombs",
+"x": 4930,
+"y": 2940,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Minor Erdtree Catacombs"
+},
+{
+"name": "Caelid Catacombs",
+"x": 5370,
+"y": 1890,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Caelid Catacombs"
+},
+{
+"name": "War-Dead Catacombs",
+"x": 6320,
+"y": 2965,
+"group": "Catacombs bg:Layer_TLB",
+"article": "War-Dead Catacombs"
+},
+{
+"name": "Hidden Path to the Haligtree",
+"x": 5375,
+"y": 6310,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Hidden Path to the Haligtree"
+},
+{
+"name": "Giants' Mountaintop Catacombs",
+"x": 5785,
+"y": 6305,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Giants' Mountaintop Catacombs"
+},
+{
+"name": "Consecrated Snowfield Catacombs",
+"x": 5688,
+"y": 6600,
+"group": "Catacombs bg:Layer_TLB",
+"article": "Consecrated Snowfield Catacombs"
+},
+{
+"name": "Fringefolk Hero's Grave",
+"x": 3770,
+"y": 1770,
+"group": "Hero'sGrave bg:Layer_TLB",
+"article": "Fringefolk Hero's Grave"
+},
+{
+"name": "Sainted Hero's Grave",
+"x": 3237,
+"y": 5929,
+"group": "Hero'sGrave bg:Layer_TLB",
+"article": "Sainted Hero's Grave"
+},
+{
+"name": "Gelmir Hero's Grave",
+"x": 2550,
+"y": 6190,
+"group": "Hero'sGrave bg:Layer_TLB",
+"article": "Gelmir Hero's Grave"
+},
+{
+"name": "Auriza Hero's Grave",
+"x": 4544,
+"y": 5788,
+"group": "Hero'sGrave bg:Layer_TLB",
+"article": "Auriza Hero's Grave"
+},
+{
+"name": "Giant-Conquering Hero's Grave",
+"x": 5667,
+"y": 6295,
+"group": "Hero'sGrave bg:Layer_TLB",
+"article": "Giant-Conquering Hero's Grave"
+},
+{
+"name": "Cave of Knowledge",
+"x": 3760,
+"y": 1735,
+"group": "Cave bg:Layer_TLB",
+"article": "Cave of Knowledge"
+},
+{
+"name": "Groveside Cave",
+"x": 3670,
+"y": 2060,
+"group": "Cave bg:Layer_TLB",
+"article": "Groveside Cave"
+},
+{
+"name": "Coastal Cave",
+"x": 3525,
+"y": 1755,
+"group": "Cave bg:Layer_TLB",
+"article": "Coastal Cave"
+},
+{
+"name": "Murkwater Cave",
+"x": 4055,
+"y": 2140,
+"group": "Cave bg:Layer_TLB",
+"article": "Murkwater Cave"
+},
+{
+"name": "Highroad Cave",
+"x": 4050,
+"y": 2680,
+"group": "Cave bg:Layer_TLB",
+"article": "Highroad Cave"
+},
+{
+"name": "Earthbore Cave",
+"x": 4135,
+"y": 1285,
+"group": "Cave bg:Layer_TLB",
+"article": "Earthbore Cave"
+},
+{
+"name": "Tombsward Cave",
+"x": 3610,
+"y": 1090,
+"group": "Cave bg:Layer_TLB",
+"article": "Tombsward Cave"
+},
+{
+"name": "Stillwater Cave",
+"x": 2930,
+"y": 2820,
+"group": "Cave bg:Layer_TLB",
+"article": "Stillwater Cave"
+},
+{
+"name": "Lakeside Crystal Cave",
+"x": 2310,
+"y": 3140,
+"group": "Cave bg:Layer_TLB",
+"article": "Lakeside Crystal Cave"
+},
+{
+"name": "Academy Crystal Cave",
+"x": 1710,
+"y": 4250,
+"group": "Cave bg:Layer_TLB",
+"article": "Academy Crystal Cave"
+},
+{
+"name": "Sage's Cave",
+"x": 2520,
+"y": 5830,
+"group": "Cave bg:Layer_TLB",
+"article": "Sage's Cave"
+},
+{
+"name": "Perfumer's Grotto",
+"x": 3490,
+"y": 5680,
+"group": "Cave bg:Layer_TLB",
+"article": "Perfumer's Grotto"
+},
+{
+"name": "Seethewater Cave",
+"x": 2430,
+"y": 6305,
+"group": "Cave bg:Layer_TLB",
+"article": "Seethewater Cave"
+},
+{
+"name": "Volcano Cave",
+"x": 2385,
+"y": 6630,
+"group": "Cave bg:Layer_TLB",
+"article": "Volcano Cave"
+},
+{
+"name": "Sellia Hideaway",
+"x": 5880,
+"y": 2630,
+"group": "Cave bg:Layer_TLB",
+"article": "Sellia Hideaway"
+},
+{
+"name": "Abandoned Cave",
+"x": 5360,
+"y": 2650,
+"group": "Cave bg:Layer_TLB",
+"article": "Abandoned Cave"
+},
+{
+"name": "Gaol Cave",
+"x": 4940,
+"y": 2350,
+"group": "Cave bg:Layer_TLB",
+"article": "Gaol Cave"
+},
+{
+"name": "Dragonbarrow Cave",
+"x": 6030,
+"y": 2950,
+"group": "Cave bg:Layer_TLB",
+"article": "Dragonbarrow Cave"
+},
+{
+"name": "Spiritcaller Cave",
+"x": 6470,
+"y": 7065,
+"group": "Cave bg:Layer_TLB",
+"article": "Spiritcaller Cave"
+},
+{
+"name": "Cave of the Forlorn",
+"x": 5710,
+"y": 6965,
+"group": "Cave bg:Layer_TLB",
+"article": "Cave of the Forlorn"
+},
+{
+"name": "Limgrave Tunnels",
+"x": 3840,
+"y": 2065,
+"group": "Tunnels bg:Layer_TLB",
+"article": "Limgrave Tunnels"
+},
+{
+"name": "Morne Tunnel",
+"x": 4010,
+"y": 975,
+"group": "Tunnels bg:Layer_TLB",
+"article": "Morne Tunnel"
+},
+{
+"name": "Raya Lucaria Crystal Tunnel",
+"x": 2312,
+"y": 4655,
+"group": "Tunnels bg:Layer_TLB",
+"article": "Raya Lucaria Crystal Tunnel"
+},
+{
+"name": "Ruin-Strewn Precipice",
+"x": 2575,
+"y": 5540,
+"group": "Tunnels bg:Layer_TLB",
+"article": "Ruin-Strewn Precipice"
+},
+{
+"name": "Old Altus Tunnel",
+"x": 2788,
+"y": 6068,
+"group": "Tunnels bg:Layer_TLB",
+"article": "Old Altus Tunnel"
+},
+{
+"name": "Altus Tunnel",
+"x": 3407,
+"y": 5970,
+"group": "Tunnels bg:Layer_TLB",
+"article": "Altus Tunnel"
+},
+{
+"name": "Sealed Tunnel",
+"x": 3900,
+"y": 5450,
+"group": "Tunnels bg:Layer_TLB",
+"article": "Sealed Tunnel"
+},
+{
+"name": "Gael Tunnel",
+"x": 4796,
+"y": 2655,
+"group": "Tunnels bg:Layer_TLB",
+"article": "Gael Tunnel"
+},
+{
+"name": "Sellia Crystal Tunnel",
+"x": 5517,
+"y": 2720,
+"group": "Tunnels bg:Layer_TLB",
+"article": "Sellia Crystal Tunnel"
+},
+{
+"name": "Yelough Anix Tunnel",
+"x": 5050,
+"y": 6625,
+"group": "Tunnels bg:Layer_TLB",
+"article": "Yelough Anix Tunnel"
+},
+{
+"name": "Divine Tower of Limgrave",
+"x": 4240,
+"y": 2900,
+"group": "DivineTower bg:Layer_TLB",
+"article": "Divine Tower of Limgrave"
+},
+{
+"name": "Carian Study Hall",
+"x": 2915,
+"y": 3905,
+"group": "DivineTower bg:Layer_TLB",
+"article": "Carian Study Hall"
+},
+{
+"name": "Divine Tower of Liurnia",
+"x": 3345,
+"y": 3985,
+"group": "DivineTower bg:Layer_TLB",
+"article": "Divine Tower of Liurnia"
+},
+{
+"name": "Divine Tower of West Altus",
+"x": 3920,
+"y": 5080,
+"group": "DivineTower bg:Layer_TLB",
+"article": "Divine Tower of West Altus"
+},
+{
+"name": "Divine Tower of East Altus",
+"x": 5145,
+"y": 5265,
+"group": "DivineTower bg:Layer_TLB",
+"article": "Divine Tower of East Altus"
+},
+{
+"name": "Divine Tower of Caelid",
+"x": 5584,
+"y": 3065,
+"group": "DivineTower bg:Layer_TLB",
+"article": "Divine Tower of Caelid"
+},
+{
+"name": "Isolated Divine Tower",
+"x": 5995,
+"y": 4300,
+"group": "DivineTower bg:Layer_TLB",
+"article": "Isolated Divine Tower"
+},
+{
+"name": "Chapel of Anticipation",
+"x": 2815,
+"y": 2420,
+"group": "Church bg:Layer_TLB",
+"article": "Chapel of Anticipation"
+},
+{
+"name": "Church of Elleh",
+"x": 3665,
+"y": 1900,
+"group": "Church bg:Layer_TLB",
+"article": "Church of Elleh"
+},
+{
+"name": "Church of Dragon Communion",
+"x": 3380,
+"y": 1520,
+"group": "Church bg:Layer_TLB",
+"article": "Church of Dragon Communion"
+},
+{
+"name": "Third Church of Marika",
+"x": 4630,
+"y": 2405,
+"group": "Church bg:Layer_TLB",
+"article": "Third Church of Marika"
+},
+{
+"name": "Callu Baptismal Church",
+"x": 4130,
+"y": 1000,
+"group": "Church bg:Layer_TLB",
+"article": "Callu Baptismal Church"
+},
+{
+"name": "Church of Pilgrimage",
+"x": 3857,
+"y": 1430,
+"group": "Church bg:Layer_TLB",
+"article": "Church of Pilgrimage"
+},
+{
+"name": "Fourth Church of Marika",
+"x": 3530,
+"y": 1120,
+"group": "Church bg:Layer_TLB",
+"article": "Fourth Church of Marika"
+},
+{
+"name": "Church of Irith",
+"x": 2912,
+"y": 2695,
+"group": "Church bg:Layer_TLB",
+"article": "Church of Irith"
+},
+{
+"name": "Church of Vows",
+"x": 2390,
+"y": 4395,
+"group": "Church bg:Layer_TLB",
+"article": "Church of Vows"
+},
+{
+"name": "Rose Church",
+"x": 1830,
+"y": 3755,
+"group": "Church bg:Layer_TLB",
+"article": "Rose Church"
+},
+{
+"name": "Bellum Church",
+"x": 2187,
+"y": 5060,
+"group": "Church bg:Layer_TLB",
+"article": "Bellum Church"
+},
+{
+"name": "Church of Inhibition",
+"x": 2500,
+"y": 5110,
+"group": "Church bg:Layer_TLB",
+"article": "Church of Inhibition"
+},
+{
+"name": "Cathedral of Manus Celes",
+"x": 1880,
+"y": 3333,
+"group": "Church bg:Layer_TLB",
+"article": "Cathedral of Manus Celes"
+},
+{
+"name": "Second Church of Marika",
+"x": 2975,
+"y": 5973,
+"group": "Church bg:Layer_TLB",
+"article": "Second Church of Marika"
+},
+{
+"name": "Stormcaller Church",
+"x": 3220,
+"y": 5770,
+"group": "Church bg:Layer_TLB",
+"article": "Stormcaller Church"
+},
+{
+"name": "Minor Erdtree Church",
+"x": 3850,
+"y": 5360,
+"group": "Church bg:Layer_TLB",
+"article": "Minor Erdtree Church"
+},
+{
+"name": "Smoldering Church",
+"x": 4660,
+"y": 2865,
+"group": "Church bg:Layer_TLB",
+"article": "Smoldering Church"
+},
+{
+"name": "Cathedral of Dragon Communion",
+"x": 5275,
+"y": 1920,
+"group": "Church bg:Layer_TLB",
+"article": "Cathedral of Dragon Communion"
+},
+{
+"name": "Church of the Plague",
+"x": 5773,
+"y": 2465,
+"group": "Church bg:Layer_TLB",
+"article": "Church of the Plague"
+},
+{
+"name": "First Church of Marika",
+"x": 6755,
+"y": 6760,
+"group": "Church bg:Layer_TLB",
+"article": "First Church of Marika"
+},
+{
+"name": "Church of Repose",
+"x": 5965,
+"y": 6110,
+"group": "Church bg:Layer_TLB",
+"article": "Church of Repose"
+},
+{
+"name": "Apostate Derelict",
+"x": 5044,
+"y": 7420,
+"group": "Church bg:Layer_TLB",
+"article": "Apostate Derelict"
+},
+{
+"name": "Gatefront Ruins",
+"x": 3790,
+"y": 2140,
+"group": "Ruins bg:Layer_TLB",
+"article": "Gatefront Ruins"
+},
+{
+"name": "Dragon-Burnt Ruins",
+"x": 3940,
+"y": 1770,
+"group": "Ruins bg:Layer_TLB",
+"article": "Dragon-Burnt Ruins"
+},
+{
+"name": "Waypoint Ruins",
+"x": 4240,
+"y": 1890,
+"group": "Ruins bg:Layer_TLB",
+"article": "Waypoint Ruins"
+},
+{
+"name": "Mistwood Ruins",
+"x": 4420,
+"y": 1960,
+"group": "Ruins bg:Layer_TLB",
+"article": "Mistwood Ruins"
+},
+{
+"name": "Summonwater Village",
+"x": 4420,
+"y": 2620,
+"group": "Ruins bg:Layer_TLB",
+"article": "Summonwater Village"
+},
+{
+"name": "Demi-Human Forest Ruins",
+"x": 4000,
+"y": 1255,
+"group": "Ruins bg:Layer_TLB",
+"article": "Demi-Human Forest Ruins"
+},
+{
+"name": "Tombsward Ruins",
+"x": 3695,
+"y": 1200,
+"group": "Ruins bg:Layer_TLB",
+"article": "Tombsward Ruins"
+},
+{
+"name": "Witchbane Ruins",
+"x": 3525,
+"y": 1035,
+"group": "Ruins bg:Layer_TLB",
+"article": "Witchbane Ruins"
+},
+{
+"name": "Laskyar Ruins",
+"x": 2630,
+"y": 3130,
+"group": "Ruins bg:Layer_TLB",
+"article": "Laskyar Ruins"
+},
+{
+"name": "Purified Ruins",
+"x": 2820,
+"y": 3210,
+"group": "Ruins bg:Layer_TLB",
+"article": "Purified Ruins"
+},
+{
+"name": "Kingsrealm Ruins",
+"x": 1700,
+"y": 5010,
+"group": "Ruins bg:Layer_TLB",
+"article": "Kingsrealm Ruins"
+},
+{
+"name": "Moonfolk Ruins",
+"x": 1670,
+"y": 3330,
+"group": "Ruins bg:Layer_TLB",
+"article": "Moonfolk Ruins"
+},
+{
+"name": "Lunar Estate Ruins",
+"x": 1930,
+"y": 3170,
+"group": "Ruins bg:Layer_TLB",
+"article": "Lunar Estate Ruins"
+},
+{
+"name": "Lux Ruins",
+"x": 2660,
+"y": 5700,
+"group": "Ruins bg:Layer_TLB",
+"article": "Lux Ruins"
+},
+{
+"name": "Perfumer's Ruins",
+"x": 2150,
+"y": 5795,
+"group": "Ruins bg:Layer_TLB",
+"article": "Perfumer's Ruins"
+},
+{
+"name": "Wyndham Ruins",
+"x": 2630,
+"y": 5950,
+"group": "Ruins bg:Layer_TLB",
+"article": "Wyndham Ruins"
+},
+{
+"name": "Writheblood Ruins",
+"x": 3120,
+"y": 6255,
+"group": "Ruins bg:Layer_TLB",
+"article": "Writheblood Ruins"
+},
+{
+"name": "Woodfolk Ruins",
+"x": 3480,
+"y": 6190,
+"group": "Ruins bg:Layer_TLB",
+"article": "Woodfolk Ruins"
+},
+{
+"name": "Caelem Ruins",
+"x": 5120,
+"y": 2725,
+"group": "Ruins bg:Layer_TLB",
+"article": "Caelem Ruins"
+},
+{
+"name": "Caelid Waypoint Ruins",
+"x": 5010,
+"y": 2266,
+"group": "Ruins bg:Layer_TLB",
+"article": "Caelid Waypoint Ruins"
+},
+{
+"name": "Street of Sages Ruins",
+"x": 5315,
+"y": 2424,
+"group": "Ruins bg:Layer_TLB",
+"article": "Street of Sages Ruins"
+},
+{
+"name": "Zamor Ruins",
+"x": 5635,
+"y": 6200,
+"group": "Ruins bg:Layer_TLB",
+"article": "Zamor Ruins"
+},
+{
+"name": "Stargazer's Ruins",
+"x": 5985,
+"y": 6970,
+"group": "Ruins bg:Layer_TLB",
+"article": "Stargazer's Ruins"
+},
+{
+"name": "Yelough Anix Ruins",
+"x": 5070,
+"y": 6720,
+"group": "Ruins bg:Layer_TLB",
+"article": "Yelough Anix Ruins"
+},
+{
+"name": "Artist's Shack",
+"x": 4214,
+"y": 2314,
+"group": "Shack bg:Layer_TLB",
+"article": "Artist's Shack (Limgrave)"
+},
+{
+"name": "Stormhill Shack",
+"x": 3485,
+"y": 2336,
+"group": "Shack bg:Layer_TLB",
+"article": "Stormhill Shack"
+},
+{
+"name": "Warmaster's Shack",
+"x": 3700,
+"y": 2410,
+"group": "Shack bg:Layer_TLB",
+"article": "Warmaster's Shack"
+},
+{
+"name": "Isolated Merchant's Shack",
+"x": 3460,
+"y": 900,
+"group": "Shack bg:Layer_TLB",
+"article": "Isolated Merchant's Shack (Weeping Peninsula)"
+},
+{
+"name": "Artist's Shack",
+"x": 2775,
+"y": 4015,
+"group": "Shack bg:Layer_TLB",
+"article": "Artist's Shack (Liurnia)"
+},
+{
+"name": "Slumbering Wolf's Shack",
+"x": 2305,
+"y": 3020,
+"group": "Shack bg:Layer_TLB",
+"article": "Slumbering Wolf's Shack"
+},
+{
+"name": "Boilprawn Shack",
+"x": 2266,
+"y": 3555,
+"group": "Shack bg:Layer_TLB",
+"article": "Boilprawn Shack"
+},
+{
+"name": "Revenger's Shack",
+"x": 1430,
+"y": 3900,
+"group": "Shack bg:Layer_TLB",
+"article": "Revenger's Shack"
+},
+{
+"name": "Corpse-Stench Shack",
+"x": 2590,
+"y": 6430,
+"group": "Shack bg:Layer_TLB",
+"article": "Corpse-Stench Shack"
+},
+{
+"name": "Hermit's Shack",
+"x": 2055,
+"y": 5940,
+"group": "Shack bg:Layer_TLB",
+"article": "Hermit's Shack"
+},
+{
+"name": "Craftsman's Shack",
+"x": 2270,
+"y": 5895,
+"group": "Shack bg:Layer_TLB",
+"article": "Craftsman's Shack"
+},
+{
+"name": "Hermit Merchant's Shack",
+"x": 3945,
+"y": 6175,
+"group": "Shack bg:Layer_TLB",
+"article": "Hermit Merchant's Shack"
+},
+{
+"name": "Shack of the Rotting",
+"x": 4815,
+"y": 2755,
+"group": "Shack bg:Layer_TLB",
+"article": "Shack of the Rotting"
+},
+{
+"name": "Gowry's Shack",
+"x": 5655,
+"y": 2380,
+"group": "Shack bg:Layer_TLB",
+"article": "Gowry's Shack"
+},
+{
+"name": "Isolated Merchant's Shack",
+"x": 5160,
+"y": 3015,
+"group": "Shack bg:Layer_TLB",
+"article": "Isolated Merchant's Shack (Dragonbarrow)"
+},
+{
+"name": "Shack of the Lofty",
+"x": 5800,
+"y": 7030,
+"group": "Shack bg:Layer_TLB",
+"article": "Shack of the Lofty"
+},
+{
+"name": "Ailing Village",
+"x": 4133,
+"y": 1040,
+"group": "Village bg:Layer_TLB",
+"article": "Ailing Village"
+},
+{
+"name": "Village of the Albinaurics",
+"x": 1765,
+"y": 3310,
+"group": "Village bg:Layer_TLB",
+"article": "Village of the Albinaurics"
+},
+{
+"name": "Jarburg",
+"x": 2985,
+"y": 3850,
+"group": "Village bg:Layer_TLB",
+"article": "Jarburg"
+},
+{
+"name": "Frenzied Flame Village",
+"x": 2630,
+"y": 4900,
+"group": "Village bg:Layer_TLB",
+"article": "Frenzied Flame Village"
+},
+{
+"name": "Dominula, Windmill Village",
+"x": 3620,
+"y": 6520,
+"group": "Village bg:Layer_TLB",
+"article": "Dominula, Windmill Village"
+},
+{
+"name": "Hermit Village",
+"x": 2425,
+"y": 6010,
+"group": "Village bg:Layer_TLB",
+"article": "Hermit Village"
+},
+{
+"name": "West Windmill Pasture",
+"x": 3125,
+"y": 6600,
+"group": "Windmill bg:Layer_TLB",
+"article": "West Windmill Pasture"
+},
+{
+"name": "East Windmill Pasture",
+"x": 3350,
+"y": 6720,
+"group": "Windmill bg:Layer_TLB",
+"article": "East Windmill Pasture"
+},
+{
+"name": "Village Windmill Pasture",
+"x": 3502,
+"y": 6575,
+"group": "Windmill bg:Layer_TLB",
+"article": "Village Windmill Pasture"
+},
+{
+"name": "Academy Gate Town",
+"x": 2325,
+"y": 3870,
+"group": "SunkenTown bg:Layer_TLB",
+"article": "Academy Gate Town"
+},
+{
+"name": "Temple Quarter",
+"x": 1705,
+"y": 3950,
+"group": "SunkenTown bg:Layer_TLB",
+"article": "Temple Quarter"
+},
+{
+"name": "Sellia Town of Sorcery",
+"x": 5640,
+"y": 2530,
+"group": "Town bg:Layer_TLB",
+"article": "Sellia Town of Sorcery"
+},
+{
+"name": "Ordina, Liturgical Town",
+"x": 5300,
+"y": 7195,
+"group": "Town bg:Layer_TLB",
+"article": "Ordina, Liturgical Town"
+},
+{
+"name": "Forlorn Hound Evergaol",
+"x": 4205,
+"y": 1450,
+"group": "Evergaol bg:Layer_TLB",
+"article": "Forlorn Hound Evergaol"
+},
+{
+"name": "Stormhill Evergaol",
+"x": 3646,
+"y": 2121,
+"group": "Evergaol bg:Layer_TLB",
+"article": "Stormhill Evergaol"
+},
+{
+"name": "Weeping Evergaol",
+"x": 3600,
+"y": 1160,
+"group": "Evergaol bg:Layer_TLB",
+"article": "Weeping Evergaol"
+},
+{
+"name": "Malefactor's Evergaol",
+"x": 2685,
+"y": 2998,
+"group": "Evergaol bg:Layer_TLB",
+"article": "Malefactor's Evergaol"
+},
+{
+"name": "Cuckoo's Evergaol",
+"x": 1377,
+"y": 4088,
+"group": "Evergaol bg:Layer_TLB",
+"article": "Cuckoo's Evergaol"
+},
+{
+"name": "Royal Grave Evergaol",
+"x": 2276,
+"y": 5423,
+"group": "Evergaol bg:Layer_TLB",
+"article": "Royal Grave Evergaol"
+},
+{
+"name": "Ringleader's Evergaol",
+"x": 1377,
+"y": 3426,
+"group": "Evergaol bg:Layer_TLB",
+"article": "Ringleader's Evergaol"
+},
+{
+"name": "Golden Lineage Evergaol",
+"x": 2880,
+"y": 5327,
+"group": "Evergaol bg:Layer_TLB",
+"article": "Golden Lineage Evergaol"
+},
+{
+"name": "Sellia Evergaol",
+"x": 5413,
+"y": 2602,
+"group": "Evergaol bg:Layer_TLB",
+"article": "Sellia Evergaol"
+},
+{
+"name": "Lord Contender's Evergaol",
+"x": 6478,
+"y": 6840,
+"group": "Evergaol bg:Layer_TLB",
+"article": "Lord Contender's Evergaol"
+},
+{
+"name": "Ordina Evergaol",
+"x": 5292,
+"y": 7230,
+"group": "Evergaol bg:Layer_TLB",
+"article": "Ordina Evergaol"
+},
+{
+"name": "Oridys's Rise",
+"x": 4414,
+"y": 995,
+"group": "Rise bg:Layer_TLB",
+"article": "Oridys's Rise"
+},
+{
+"name": "Converted Tower",
+"x": 1576,
+"y": 3538,
+"group": "Rise bg:Layer_TLB",
+"article": "Converted Tower"
+},
+{
+"name": "Tetsu's Rise",
+"x": 1833,
+"y": 4715,
+"group": "Rise bg:Layer_TLB",
+"article": "Tetsu's Rise"
+},
+{
+"name": "Renna's Rise",
+"x": 1755,
+"y": 5600,
+"group": "Rise bg:Layer_TLB",
+"article": "Renna's Rise"
+},
+{
+"name": "Ranni's Rise",
+"x": 1590,
+"y": 5420,
+"group": "Rise bg:Layer_TLB",
+"article": "Ranni's Rise"
+},
+{
+"name": "Seluvis's Rise",
+"x": 1733,
+"y": 5315,
+"group": "Rise bg:Layer_TLB",
+"article": "Seluvis's Rise"
+},
+{
+"name": "Converted Fringe Tower",
+"x": 2920,
+"y": 4930,
+"group": "Rise bg:Layer_TLB",
+"article": "Converted Fringe Tower"
+},
+{
+"name": "Chelona's Rise",
+"x": 1400,
+"y": 2855,
+"group": "Rise bg:Layer_TLB",
+"article": "Chelona's Rise"
+},
+{
+"name": "Mirage Rise",
+"x": 3038,
+"y": 6100,
+"group": "Rise bg:Layer_TLB",
+"article": "Mirage Rise"
+},
+{
+"name": "Lenne's Rise",
+"x": 6340,
+"y": 3080,
+"group": "Rise bg:Layer_TLB",
+"article": "Lenne's Rise"
+},
+{
+"name": "Heretical Rise",
+"x": 6355,
+"y": 7130,
+"group": "Rise bg:Layer_TLB",
+"article": "Heretical Rise"
+},
+{
+"name": "Albinauric Rise",
+"x": 5656,
+"y": 6860,
+"group": "Rise bg:Layer_TLB",
+"article": "Albinauric Rise"
+},
+{
+"name": "Fort Haight",
+"x": 4710,
+"y": 1800,
+"group": "Fort bg:Layer_TLB",
+"article": "Fort Haight"
+},
+{
+"name": "Fort Laiedd",
+"x": 1905,
+"y": 6290,
+"group": "Fort bg:Layer_TLB",
+"article": "Fort Laiedd"
+},
+{
+"name": "Fort Gael",
+"x": 4880,
+"y": 2320,
+"group": "Fort bg:Layer_TLB",
+"article": "Fort Gael"
+},
+{
+"name": "Fort Faroth",
+"x": 5960,
+"y": 2695,
+"group": "Fort bg:Layer_TLB",
+"article": "Fort Faroth"
+},
+{
+"name": "Guardians' Garrison",
+"x": 6220,
+"y": 6755,
+"group": "Fort bg:Layer_TLB",
+"article": "Guardians' Garrison"
+},
+{
+"name": "Forest Lookout Tower",
+"x": 4225,
+"y": 1250,
+"group": "LookoutTower bg:Layer_TLB",
+"article": "Forest Lookout Tower"
+},
+{
+"name": "Tower of Return",
+"x": 3663,
+"y": 750,
+"group": "LookoutTower bg:Layer_TLB",
+"article": "Tower of Return"
+},
+{
+"name": "Highway Lookout Tower",
+"x": 2810,
+"y": 3480,
+"group": "LookoutTower bg:Layer_TLB",
+"article": "Highway Lookout Tower (Liurnia)"
+},
+{
+"name": "Frenzy-Flaming Tower",
+"x": 2678,
+"y": 5065,
+"group": "LookoutTower bg:Layer_TLB",
+"article": "Frenzy-Flaming Tower"
+},
+{
+"name": "Highway Lookout Tower",
+"x": 3729,
+"y": 6388,
+"group": "LookoutTower bg:Layer_TLB",
+"article": "Highway Lookout Tower (Altus Plateau)"
+},
+{
+"name": "Swamp Lookout Tower",
+"x": 5565,
+"y": 2385,
+"group": "LookoutTower bg:Layer_TLB",
+"article": "Swamp Lookout Tower"
+},
+{
+"name": "Minor Erdtree",
+"x": 4545,
+"y": 2040,
+"group": "MinorErdtree bg:Layer_TLB",
+"article": "Minor Erdtree (Limgrave)"
+},
+{
+"name": "Minor Erdtree",
+"x": 3910,
+"y": 1000,
+"group": "MinorErdtree bg:Layer_TLB",
+"article": "Minor Erdtree (Weeping Peninsula)"
+},
+{
+"name": "Minor Erdtree",
+"x": 1435,
+"y": 3684,
+"group": "MinorErdtree bg:Layer_TLB",
+"article": "Minor Erdtree (West Liurnia)"
+},
+{
+"name": "Minor Erdtree",
+"x": 2697,
+"y": 4771,
+"group": "MinorErdtree bg:Layer_TLB",
+"article": "Minor Erdtree (East Liurnia)"
+},
+{
+"name": "Minor Erdtree",
+"x": 3383,
+"y": 6175,
+"group": "MinorErdtree bg:Layer_TLB",
+"article": "Minor Erdtree (Altus Plateau)"
+},
+{
+"name": "Minor Erdtree",
+"x": 2418,
+"y": 6330,
+"group": "MinorErdtree bg:Layer_TLB",
+"article": "Minor Erdtree (Mt. Gelmir)"
+},
+{
+"name": "Minor Erdtree",
+"x": 4290,
+"y": 6225,
+"group": "MinorErdtree bg:Layer_TLB",
+"article": "Minor Erdtree (Capital Outskirts)"
+},
+{
+"name": "Minor Erdtree",
+"x": 4903,
+"y": 2955,
+"group": "MinorErdtree bg:Layer_TLB",
+"article": "Minor Erdtree (Caelid)"
+},
+{
+"name": "Minor Erdtree",
+"x": 6040,
+"y": 2885,
+"group": "MinorErdtree bg:Layer_TLB",
+"article": "Minor Erdtree (Dragonbarrow)"
+},
+{
+"name": "Minor Erdtree",
+"x": 6195,
+"y": 6990,
+"group": "MinorErdtree bg:Layer_TLB",
+"article": "Minor Erdtree (Mountaintops of the Giants)"
+},
+{
+"name": "Minor Erdtree",
+"x": 5663,
+"y": 7040,
+"group": "MinorErdtree bg:Layer_TLB",
+"article": "Minor Erdtree (Consecrated Snowfield)"
+},
+{
+"name": "Limgrave Colosseum",
+"x": 3676,
+"y": 2750,
+"group": "Colosseum bg:Layer_TLB",
+"article": "Limgrave Colosseum"
+},
+{
+"name": "Royal Colosseum",
+"x": 4140,
+"y": 5340,
+"group": "Colosseum bg:Layer_TLB",
+"article": "Royal Colosseum"
+},
+{
+"name": "Caelid Colosseum",
+"x": 4987,
+"y": 3280,
+"group": "Colosseum bg:Layer_TLB",
+"article": "Caelid Colosseum"
+},
+{
+"name": "Grand Lift of Dectus",
+"x": 2734,
+"y": 5380,
+"group": "GrandLift bg:Layer_TLB",
+"article": "Grand Lift of Dectus"
+},
+{
+"name": "Grand Lift of Rold",
+"x": 5484,
+"y": 6145,
+"group": "GrandLift bg:Layer_TLB",
+"article": "Grand Lift of Rold"
+},
+{
+"name": "Stormgate",
+"x": 3708,
+"y": 2190,
+"group": "Gateway bg:Layer_TLB",
+"article": "Stormgate"
+},
+{
+"name": "Selia Gateway",
+"x": 5628,
+"y": 2280,
+"group": "Gateway bg:Layer_TLB",
+"article": "Selia Gateway"
+},
+{
+"name": "Siofra River Well",
+"x": 4576,
+"y": 2090,
+"group": "RiverWell bg:Layer_TLB",
+"article": "Siofra River Well"
+},
+{
+"name": "Deep Siofra Well",
+"x": 5360,
+"y": 2825,
+"group": "RiverWell bg:Layer_TLB",
+"article": "Deep Siofra Well"
+},
+{
+"name": "Ainsel River Well",
+"x": 2775,
+"y": 4460,
+"group": "RiverWell bg:Layer_TLB",
+"article": "Ainsel River Well"
+},
+{
+"name": "Deep Ainsel Well",
+"x": 1643,
+"y": 3130,
+"group": "RiverWell bg:Layer_TLB",
+"article": "Deep Ainsel Well"
+},
+{
+"name": "Siofra River",
+"x": 5390,
+"y": 3370,
+"group": "PlaceNameSiofra bg:Layer_GUGR",
+"article": "Siofra River"
+},
+{
+"name": "Ainsel River",
+"x": 1825,
+"y": 5370,
+"group": "PlaceNameAinsel bg:Layer_GUGR",
+"article": "Ainsel River"
+},
+{
+"name": "Deeproot Depths",
+"x": 4190,
+"y": 6830,
+"group": "PlaceNameDeeproot bg:Layer_GUGR",
+"article": "Deeproot Depths"
+},
+{
+"name": "Mohgwyn Palace",
+"x": 5835,
+"y": 2320,
+"group": "SubRegion bg:Layer_GUGR",
+"article": "Mohgwyn Palace"
+},
+{
+"name": "Ainsel River Main",
+"x": 2720,
+"y": 4910,
+"group": "SubRegion bg:Layer_GUGR",
+"article": "Ainsel River Main"
+},
+{
+"name": "Lake of Rot",
+"x": 2090,
+"y": 4310,
+"group": "SubRegion bg:Layer_GUGR",
+"article": "Lake of Rot"
+},
+{
+"name": "Hallowhorn Grounds",
+"x": 5080,
+"y": 2090,
+"group": "UndergroundRuins bg:Layer_GUGR",
+"article": "Hallowhorn Grounds (South)"
+},
+{
+"name": "Hallowhorn Grounds",
+"x": 5010,
+"y": 2525,
+"group": "UndergroundRuins bg:Layer_GUGR",
+"article": "Hallowhorn Grounds (North)"
+},
+{
+"name": "Mohgwyn Dynasty Mausoleum",
+"x": 5610,
+"y": 2300,
+"group": "UndergroundRuins bg:Layer_GUGR",
+"article": "Mohgwyn Dynasty Mausoleum"
+},
+{
+"name": "Uhl Palace Ruins",
+"x": 2547,
+"y": 4415,
+"group": "UndergroundRuins bg:Layer_GUGR",
+"article": "Uhl Palace Ruins (South)"
+},
+{
+"name": "Uhl Palace Ruins",
+"x": 2675,
+"y": 4710,
+"group": "UndergroundRuins bg:Layer_GUGR",
+"article": "Uhl Palace Ruins (North)"
+},
+{
+"name": "Grand Cloister",
+"x": 1840,
+"y": 4010,
+"group": "UndergroundRuins bg:Layer_GUGR",
+"article": "Grand Cloister"
+},
+{
+"name": "Nokron, Eternal City",
+"x": 4595,
+"y": 2155,
+"group": "EternalCity bg:Layer_GUGR",
+"article": "Nokron, Eternal City"
+},
+{
+"name": "Night's Sacred Ground",
+"x": 4840,
+"y": 2305,
+"group": "EternalCity bg:Layer_GUGR",
+"article": "Night's Sacred Ground"
+},
+{
+"name": "Siofra Aqueduct",
+"x": 5130,
+"y": 2735,
+"group": "EternalCity bg:Layer_GUGR",
+"article": "Siofra Aqueduct"
+},
+{
+"name": "Nokstella, Eternal City",
+"x": 2260,
+"y": 4800,
+"group": "EternalCity bg:Layer_GUGR",
+"article": "Nokstella, Eternal City"
+}
+]

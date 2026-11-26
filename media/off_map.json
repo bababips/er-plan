@@ -1,0 +1,50 @@
+[
+ {
+  "item": "fias-robe",
+  "ug": "Deeproot Depths",
+  "d": "Location: On the ground, after completing Fia's Quest. Armor: - Fia’s Hood - Fia’s Robe",
+  "m": "",
+  "entry": "Subterranean Shunning-Grounds",
+  "entry_pl": 4370
+ },
+ {
+  "item": "golden-seed",
+  "ug": "Siofra River",
+  "d": "Near the massive castle-like structure protruding from the rocks along the northern side of the underground Siofra River, below the lift leading up to Caelid. Can be easily accessed from the Below The Well Site of Grace.",
+  "m": "https://media.mapgenie.io/storage/media/c157d584-7d9b-4642-81a1-b2de5f3b85c9.jpg",
+  "entry": "Siofra River Well",
+  "entry_pl": 4576
+ },
+ {
+  "item": "golden-seed",
+  "ug": "Ainsel River",
+  "d": "Found by progressing Ranni the Witch's questline. Access from the north part of Nokstella. Found along the upper river through the city near a lift to the Lake of Rot.",
+  "m": "https://media.mapgenie.io/storage/media/c518fbc5-3453-444d-bdab-e094a740962c.png",
+  "entry": "Ainsel River Well",
+  "entry_pl": 2775
+ },
+ {
+  "item": "golden-seed",
+  "ug": "Siofra River",
+  "d": "Location: Next to the huge birds in the middle of the lake.",
+  "m": "https://media.mapgenie.io/storage/media/be286262-7b8f-4994-9307-f06e8ee96413.jpg",
+  "entry": "Siofra River Well",
+  "entry_pl": 4576
+ },
+ {
+  "item": "golden-seed",
+  "ug": "Ainsel River",
+  "d": "Drops from Ulcerated Tree Spirit found in the Lake of Rot's temple.",
+  "m": "https://media.mapgenie.io/storage/media/5ee98254-d85d-4294-8662-c8620861daf2.jpg",
+  "entry": "Ainsel River Well",
+  "entry_pl": 2775
+ },
+ {
+  "item": "golden-seed",
+  "ug": "Siofra River",
+  "d": "Location: Behind the structure with the Somber Ancient Dragon Smithing Stone, drop below on some rocks. A corpse is hanging on one of them. Note: the Golden Seed doesn't appear if the other one in the middle of the blood lake has already be",
+  "m": "https://media.mapgenie.io/storage/media/4dfbc48c-d616-4128-8ec7-725fe6050b38.jpg",
+  "entry": "Siofra River Well",
+  "entry_pl": 4576
+ }
+]

@@ -1,0 +1,38 @@
+{
+ "sheet": "media/maps/realm-of-shadow.webp",
+ "sheet_size": [
+  4879,
+  5940
+ ],
+ "data": "D:/Caches/Temp/mg638.json",
+ "locations": 1869,
+ "cx": [
+  25860.668654412035,
+  -746.8439964170502,
+  21058.235266072283
+ ],
+ "cy": [
+  -6872.797320518281,
+  -23346.489421084967,
+  13589.328057127947
+ ],
+ "anchors": {
+  "Scadutree Base": [
+   2499,
+   1500
+  ],
+  "Belurat, Tower Settlement": [
+   1425,
+   2799
+  ],
+  "Jagged Peak Summit": [
+   4149,
+   3048
+  ],
+  "Cerulean Coast": [
+   1725,
+   4449
+  ]
+ },
+ "residual_px": "±300–500 — слишком много для точных пинов"
+}

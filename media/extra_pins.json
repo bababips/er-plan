@@ -1,0 +1,42 @@
+{
+ "lord-of-bloods-robe": {
+  "x": 5835,
+  "y": 2320,
+  "place": "Mohgwyn Palace",
+  "approx": true,
+  "note": ""
+ },
+ "raya-lucarian-robe": {
+  "x": 1850,
+  "y": 4180,
+  "place": "Academy of Raya Lucaria",
+  "approx": true,
+  "note": ""
+ },
+ "carian-regal-scepter": {
+  "x": 900,
+  "y": 1400,
+  "place": "Круглый стол (вне карты)",
+  "approx": true,
+  "note": "Обмен у Энии за память Полной Луны"
+ },
+ "spellblades-pointed-hat": {
+  "x": 900,
+  "y": 1400,
+  "place": "Круглый стол (вне карты)",
+  "approx": true
+ },
+ "navy-hood": {
+  "x": 3350,
+  "y": 6720,
+  "place": "East Windmill Pasture",
+  "approx": true
+ },
+ "rellanas-armor": {
+  "x": 900,
+  "y": 1400,
+  "place": "Круглый стол (вне карты)",
+  "approx": true,
+  "d": "Продаёт Эния за 15 000 рун после победы над Релланой."
+ }
+}

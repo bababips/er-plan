@@ -1,0 +1,331 @@
+{
+ "great-epee": {
+  "item": "Great Épée",
+  "landmark": "Forlorn Hound Evergaol",
+  "approximate": false,
+  "x": 4306.6,
+  "y": 1614.3000000000002
+ },
+ "misericorde": {
+  "item": "Misericorde",
+  "landmark": "Stormveil Castle",
+  "approximate": false,
+  "x": 3073.1,
+  "y": 2428.8999999999996
+ },
+ "dark-moon-greatsword": {
+  "item": "Dark Moon Greatsword",
+  "landmark": "Cathedral of Manus Celes",
+  "approximate": false,
+  "x": 1923.3,
+  "y": 3311.5
+ },
+ "repeating-thrust": {
+  "item": "Repeating Thrust",
+  "landmark": "Murkwater Cave",
+  "approximate": false,
+  "x": 4087.9,
+  "y": 1979.5
+ },
+ "hoarfrost-stomp": {
+  "item": "Hoarfrost Stomp",
+  "landmark": "Bellum Church",
+  "approximate": false,
+  "x": 2121.4,
+  "y": 5213.5
+ },
+ "carian-grandeur": {
+  "item": "Carian Grandeur",
+  "landmark": "Caria Manor",
+  "approximate": false,
+  "x": 1899.9,
+  "y": 5415.5
+ },
+ "carian-retaliation": {
+  "item": "Carian Retaliation",
+  "landmark": "Seluvis's Rise",
+  "approximate": false,
+  "x": 1712.8,
+  "y": 5334.7
+ },
+ "magic-glintblade": {
+  "item": "Magic Glintblade",
+  "landmark": "Church of Vows",
+  "approximate": false,
+  "x": 2407.6,
+  "y": 4364.6
+ },
+ "terra-magica": {
+  "item": "Terra Magica",
+  "landmark": "Academy Crystal Cave",
+  "approximate": false,
+  "x": 1686.4,
+  "y": 4256.3
+ },
+ "thopss-barrier": {
+  "item": "Thops's Barrier",
+  "landmark": "Academy of Raya Lucaria",
+  "approximate": false,
+  "x": 1945.4,
+  "y": 4158.9
+ },
+ "carian-piercer": {
+  "item": "Carian Piercer",
+  "landmark": "Caria Manor",
+  "approximate": false,
+  "x": 1986.7,
+  "y": 5382.4
+ },
+ "glintstone-icecrag": {
+  "item": "Glintstone Icecrag",
+  "landmark": "Seluvis's Rise",
+  "approximate": false,
+  "x": 1712.8,
+  "y": 5326.7
+ },
+ "lorettas-greatbow": {
+  "item": "Loretta's Greatbow",
+  "landmark": "Caria Manor",
+  "approximate": false,
+  "x": 1903.5,
+  "y": 5511.9
+ },
+ "eternal-darkness": {
+  "item": "Eternal Darkness",
+  "landmark": "Swamp Lookout Tower",
+  "approximate": false,
+  "x": 5563.5,
+  "y": 2384.7
+ },
+ "meteorite-staff": {
+  "item": "Meteorite Staff",
+  "landmark": "Street of Sages Ruins",
+  "approximate": false,
+  "x": 5236.0,
+  "y": 2395.1000000000004
+ },
+ "academy-glintstone-staff": {
+  "item": "Academy Glintstone Staff",
+  "landmark": "Academy of Raya Lucaria",
+  "approximate": false,
+  "x": 1940.3,
+  "y": 4165.6
+ },
+ "azurs-glintstone-staff": {
+  "item": "Azur's Glintstone Staff",
+  "landmark": "Academy of Raya Lucaria",
+  "approximate": false,
+  "x": 1842.4,
+  "y": 4228.6
+ },
+ "green-turtle-talisman": {
+  "item": "Green Turtle Talisman",
+  "landmark": "Summonwater Village",
+  "approximate": false,
+  "x": 4530.2,
+  "y": 2621.7
+ },
+ "graven-school-talisman": {
+  "item": "Graven-School Talisman",
+  "landmark": "Academy of Raya Lucaria",
+  "approximate": false,
+  "x": 1917.9,
+  "y": 4091.3999999999996
+ },
+ "radagon-icon": {
+  "item": "Radagon Icon",
+  "landmark": "Academy of Raya Lucaria",
+  "approximate": false,
+  "x": 1946.5,
+  "y": 4107.6
+ },
+ "godfrey-icon": {
+  "item": "Godfrey Icon",
+  "landmark": "Golden Lineage Evergaol",
+  "approximate": false,
+  "x": 2873.3,
+  "y": 5321.0
+ },
+ "graven-mass-talisman": {
+  "item": "Graven-Mass Talisman",
+  "landmark": "Albinauric Rise",
+  "approximate": false,
+  "x": 5654.6,
+  "y": 6862.5
+ },
+ "dragoncrest-greatshield-talisman": {
+  "item": "Dragoncrest Greatshield Talisman",
+  "landmark": "Elphael, Brace of the Haligtree",
+  "approximate": false,
+  "x": 5760.4,
+  "y": 8329.0
+ },
+ "flask-of-wondrous-physick": {
+  "item": "Flask of Wondrous Physick",
+  "landmark": "Third Church of Marika",
+  "approximate": false,
+  "x": 4660.5,
+  "y": 2403.8
+ },
+ "greenburst-crystal-tear": {
+  "item": "Greenburst Crystal Tear",
+  "landmark": "Minor Erdtree Catacombs",
+  "approximate": false,
+  "x": 4889.6,
+  "y": 2966.8999999999996
+ },
+ "magic-shrouding-cracked-tear": {
+  "item": "Magic-Shrouding Cracked Tear",
+  "landmark": "Frenzied Flame Village",
+  "approximate": false,
+  "x": 2684.5,
+  "y": 4812.7
+ },
+ "azurs-glintstone-robe": {
+  "item": "Azur's Glintstone Robe",
+  "landmark": "Hermit Village",
+  "approximate": false,
+  "x": 2459.3,
+  "y": 6106.8
+ },
+ "black-knife-armor": {
+  "item": "Black Knife Armor",
+  "landmark": "Ordina Evergaol",
+  "approximate": false,
+  "x": 5340.0,
+  "y": 7231.0
+ },
+ "blue-silver-mail-armor": {
+  "item": "Blue Silver Mail Armor",
+  "landmark": "Ordina, Liturgical Town",
+  "approximate": false,
+  "x": 5345.0,
+  "y": 7028.8
+ },
+ "carian-knight-armor": {
+  "item": "Carian Knight Armor",
+  "landmark": "Academy of Raya Lucaria",
+  "approximate": false,
+  "x": 1874.2,
+  "y": 4205.9
+ },
+ "fingerprint-armor": {
+  "item": "Fingerprint Armor",
+  "landmark": "Lord Contender's Evergaol",
+  "approximate": false,
+  "x": 6528.0,
+  "y": 6840.8
+ },
+ "gravekeeper-cloak": {
+  "item": "Gravekeeper Cloak",
+  "landmark": "Consecrated Snowfield Catacombs",
+  "approximate": false,
+  "x": 5715.7,
+  "y": 6591.2
+ },
+ "greathood": {
+  "item": "Greathood",
+  "landmark": "Shack of the Lofty",
+  "approximate": false,
+  "x": 5875.0,
+  "y": 7043.4
+ },
+ "lazuli-robe": {
+  "item": "Lazuli Robe",
+  "landmark": "Academy of Raya Lucaria",
+  "approximate": false,
+  "x": 1780.3,
+  "y": 4174.6
+ },
+ "lusats-glintstone-crown": {
+  "item": "Lusat's Glintstone Crown",
+  "landmark": "Sellia Hideaway",
+  "approximate": false,
+  "x": 5850.9,
+  "y": 2652.8
+ },
+ "lusats-robe": {
+  "item": "Lusat's Robe",
+  "landmark": "Sellia Hideaway",
+  "approximate": false,
+  "x": 5850.9,
+  "y": 2652.8
+ },
+ "navy-hood": {
+  "item": "Navy Hood",
+  "landmark": "East Windmill Pasture",
+  "approximate": false,
+  "x": 3350,
+  "y": 6720
+ },
+ "preceptors-big-hat": {
+  "item": "Preceptor's Big Hat",
+  "landmark": "Seluvis's Rise",
+  "approximate": false,
+  "x": 1738.3,
+  "y": 5315.9
+ },
+ "rulers-robe": {
+  "item": "Ruler's Robe",
+  "landmark": "Ruin-Strewn Precipice",
+  "approximate": false,
+  "x": 2485.3,
+  "y": 5655.5
+ },
+ "golden-seed": {
+  "item": "Golden Seed",
+  "landmark": "Stormhill Shack",
+  "approximate": false,
+  "x": 3514.1,
+  "y": 2261.8999999999996
+ },
+ "sacred-tear": {
+  "item": "Sacred Tear",
+  "landmark": "Third Church of Marika",
+  "approximate": false,
+  "x": 4646.6,
+  "y": 2406.8
+ },
+ "memory-stone": {
+  "item": "Memory Stone",
+  "landmark": "Oridys's Rise",
+  "approximate": false,
+  "x": 4415.7,
+  "y": 1002.6999999999998
+ },
+ "talisman-pouch": {
+  "item": "Talisman Pouch",
+  "landmark": "Stormhill Shack",
+  "approximate": false,
+  "x": 3315.3,
+  "y": 2287.2
+ },
+ "smithing-stone-miners-bell-bearing": {
+  "item": "Smithing-Stone Miner's Bell Bearing",
+  "landmark": "Raya Lucaria Crystal Tunnel",
+  "approximate": false,
+  "x": 2331.9,
+  "y": 4652.8
+ },
+ "somberstone-miners-bell-bearing": {
+  "item": "Somberstone Miner's Bell Bearing",
+  "landmark": "Sellia Crystal Tunnel",
+  "approximate": false,
+  "x": 5545.8,
+  "y": 2732.0
+ },
+ "rock-sling": {
+  "item": "Rock Sling",
+  "landmark": "Street of Sages Ruins",
+  "approximate": false,
+  "x": 5283.4,
+  "y": 2477.3999999999996
+ },
+ "golden-vow-ash-of-war": {
+  "item": "Golden Vow (Ash of War)",
+  "landmark": "Deathtouched Catacombs",
+  "approximate": false,
+  "x": 3831.2,
+  "y": 2567.3999999999996
+ }
+}

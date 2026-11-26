@@ -1,0 +1,9 @@
+name = "er-plan-sync"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# общие отметки: одна комната — одно значение в KV
+[[kv_namespaces]]
+binding = "MARKS"
+id = "84910d510a4a44b1bcb18c2221777991"

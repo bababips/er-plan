@@ -1,0 +1,702 @@
+{
+ "greenburst-crystal-tear__0.jpg": {
+  "page": "Minor Erdtree Catacombs",
+  "file": "ER_Minor_Erdtree_Catacombs_Grace.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Minor_Erdtree_Catacombs_Grace.png/1000px-ER_Minor_Erdtree_Catacombs_Grace.png?59ed2e",
+  "w": 1000,
+  "h": 563
+ },
+ "dark-moon-greatsword__0.jpg": {
+  "page": "Cathedral of Manus Celes",
+  "file": "Manus_Celes_Grace_up.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/Manus_Celes_Grace_up.png/1000px-Manus_Celes_Grace_up.png?7a38fe",
+  "w": 1000,
+  "h": 563
+ },
+ "repeating-thrust__0.jpg": {
+  "page": "Murkwater Cave",
+  "file": "ER_Site_of_Grace_Murkwater_Cave.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Murkwater_Cave.png/1000px-ER_Site_of_Grace_Murkwater_Cave.png?21db35",
+  "w": 1000,
+  "h": 563
+ },
+ "hoarfrost-stomp__0.jpg": {
+  "page": "Bellum Church",
+  "file": "Bellum_Church.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/Bellum_Church.png/1000px-Bellum_Church.png?6f98e7",
+  "w": 1000,
+  "h": 563
+ },
+ "carian-grandeur__0.jpg": {
+  "page": "Caria Manor",
+  "file": "ER_Site_of_Grace_Main_Caria_Manor_Gate.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Main_Caria_Manor_Gate.png/1000px-ER_Site_of_Grace_Main_Caria_Manor_Gate.png?7f6db0",
+  "w": 1000,
+  "h": 563
+ },
+ "carian-retaliation__0.jpg": {
+  "page": "Seluvis's Rise",
+  "file": "Seluvis_Rise.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/Seluvis_Rise.png/1000px-Seluvis_Rise.png?b2ef98",
+  "w": 1000,
+  "h": 563
+ },
+ "magic-glintblade__0.jpg": {
+  "page": "Church of Vows",
+  "file": "Eldenringchurchofvows.jpg",
+  "url": "https://eldenring.wiki.gg/images/thumb/Eldenringchurchofvows.jpg/1000px-Eldenringchurchofvows.jpg?da5ff6",
+  "w": 1000,
+  "h": 493
+ },
+ "terra-magica__0.jpg": {
+  "page": "Academy Crystal Cave",
+  "file": "ER_Site_of_Grace_Academy_Crystal_Cave.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Academy_Crystal_Cave.png/1000px-ER_Site_of_Grace_Academy_Crystal_Cave.png?7a5ee8",
+  "w": 1000,
+  "h": 563
+ },
+ "thopss-barrier__0.jpg": {
+  "page": "Academy of Raya Lucaria",
+  "file": "ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png/1000px-ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png?978c1e",
+  "w": 1000,
+  "h": 563
+ },
+ "carian-piercer__0.jpg": {
+  "page": "Caria Manor",
+  "file": "ER_Site_of_Grace_Main_Caria_Manor_Gate.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Main_Caria_Manor_Gate.png/1000px-ER_Site_of_Grace_Main_Caria_Manor_Gate.png?7f6db0",
+  "w": 1000,
+  "h": 563
+ },
+ "glintstone-icecrag__0.jpg": {
+  "page": "Seluvis's Rise",
+  "file": "Seluvis_Rise.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/Seluvis_Rise.png/1000px-Seluvis_Rise.png?b2ef98",
+  "w": 1000,
+  "h": 563
+ },
+ "lorettas-greatbow__0.jpg": {
+  "page": "Caria Manor",
+  "file": "ER_Site_of_Grace_Main_Caria_Manor_Gate.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Main_Caria_Manor_Gate.png/1000px-ER_Site_of_Grace_Main_Caria_Manor_Gate.png?7f6db0",
+  "w": 1000,
+  "h": 563
+ },
+ "eternal-darkness__0.jpg": {
+  "page": "Swamp Lookout Tower",
+  "file": "ER_Swamp_Lookout_Tower.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Swamp_Lookout_Tower.png/1000px-ER_Swamp_Lookout_Tower.png?5b88c0",
+  "w": 1000,
+  "h": 563
+ },
+ "meteorite-staff__0.jpg": {
+  "page": "Street of Sages Ruins",
+  "file": "ER_Street_of_Sages_Ruins.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Street_of_Sages_Ruins.png/1000px-ER_Street_of_Sages_Ruins.png?7284b6",
+  "w": 1000,
+  "h": 563
+ },
+ "academy-glintstone-staff__0.jpg": {
+  "page": "Academy of Raya Lucaria",
+  "file": "ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png/1000px-ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png?978c1e",
+  "w": 1000,
+  "h": 563
+ },
+ "azurs-glintstone-staff__0.jpg": {
+  "page": "Academy of Raya Lucaria",
+  "file": "ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png/1000px-ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png?978c1e",
+  "w": 1000,
+  "h": 563
+ },
+ "green-turtle-talisman__0.jpg": {
+  "page": "Summonwater Village",
+  "file": "ER_Site_of_Grace_Summonwater_Village_Outskirts.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Summonwater_Village_Outskirts.png/1000px-ER_Site_of_Grace_Summonwater_Village_Outskirts.png?476bf7",
+  "w": 1000,
+  "h": 563
+ },
+ "graven-school-talisman__0.jpg": {
+  "page": "Academy of Raya Lucaria",
+  "file": "ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png/1000px-ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png?978c1e",
+  "w": 1000,
+  "h": 563
+ },
+ "radagon-icon__0.jpg": {
+  "page": "Academy of Raya Lucaria",
+  "file": "ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png/1000px-ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png?978c1e",
+  "w": 1000,
+  "h": 563
+ },
+ "godfrey-icon__0.jpg": {
+  "page": "Golden Lineage Evergaol",
+  "file": "ER_Golden_Lineage_Evergaol.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Golden_Lineage_Evergaol.png/1000px-ER_Golden_Lineage_Evergaol.png?fa1895",
+  "w": 1000,
+  "h": 563
+ },
+ "graven-mass-talisman__0.jpg": {
+  "page": "Albinauric Rise",
+  "file": "ER_Albinauric's_Rise.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Albinauric_Rise.png/1000px-ER_Albinauric_Rise.png?f04a0f",
+  "w": 1000,
+  "h": 563
+ },
+ "dragoncrest-greatshield-talisman__0.jpg": {
+  "page": "Elphael, Brace of the Haligtree",
+  "file": "ER_Site_of_Grace_Elphael_Inner_Wall.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Elphael_Inner_Wall.png/1000px-ER_Site_of_Grace_Elphael_Inner_Wall.png?c506f3",
+  "w": 1000,
+  "h": 563
+ },
+ "dlc__two-headed-turtle-talisman__0.jpg": {
+  "page": "Rivermouth Cave",
+  "file": "ER_Site_of_Grace_Rivermouth_Cave.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Rivermouth_Cave.png/1000px-ER_Site_of_Grace_Rivermouth_Cave.png?deec0a",
+  "w": 1000,
+  "h": 563
+ },
+ "flask-of-wondrous-physick__0.jpg": {
+  "page": "Third Church of Marika",
+  "file": "ER_Site_of_Grace_Third_Church_of_Marika.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Third_Church_of_Marika.png/1000px-ER_Site_of_Grace_Third_Church_of_Marika.png?f8901b",
+  "w": 1000,
+  "h": 563
+ },
+ "magic-shrouding-cracked-tear__0.jpg": {
+  "page": "Frenzied Flame Village",
+  "file": "Frenzied_Flame_Village_Outskirts.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/Frenzied_Flame_Village_Outskirts.png/1000px-Frenzied_Flame_Village_Outskirts.png?4e7b9a",
+  "w": 1000,
+  "h": 563
+ },
+ "azurs-glintstone-robe__0.jpg": {
+  "page": "Hermit Village",
+  "file": "ER_Hermit_Village.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Hermit_Village.png/1000px-ER_Hermit_Village.png?a4bad1",
+  "w": 1000,
+  "h": 563
+ },
+ "blue-silver-mail-armor__0.jpg": {
+  "page": "Ordina, Liturgical Town",
+  "file": "ER_Site_of_Grace_Ordina_Liturgical_Town_Day.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Ordina_Liturgical_Town_Day.png/1000px-ER_Site_of_Grace_Ordina_Liturgical_Town_Day.png?9d346b",
+  "w": 1000,
+  "h": 563
+ },
+ "dlc__braided-cord-robe__0.jpg": {
+  "page": "Shadow Keep",
+  "file": "ER_Site_of_Grace_Shadow_Keep_Main_Gate.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Shadow_Keep_Main_Gate.png/1000px-ER_Site_of_Grace_Shadow_Keep_Main_Gate.png?b4e4b8",
+  "w": 1000,
+  "h": 563
+ },
+ "carian-knight-armor__0.jpg": {
+  "page": "Academy of Raya Lucaria",
+  "file": "ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png/1000px-ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png?978c1e",
+  "w": 1000,
+  "h": 563
+ },
+ "dlc__dryleaf-robe__1.jpg": {
+  "page": "Recluses' River",
+  "file": "ER_Location_Recluses'_River_Panorama.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Location_Recluses%27_River_Panorama.png/1000px-ER_Location_Recluses%27_River_Panorama.png?6c57a6",
+  "w": 1000,
+  "h": 1425
+ },
+ "fingerprint-armor__0.jpg": {
+  "page": "Lord Contender's Evergaol",
+  "file": "ER_Lord_Contender's_Evergaol.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Lord_Contender%27s_Evergaol.png/1000px-ER_Lord_Contender%27s_Evergaol.png?c4baee",
+  "w": 1000,
+  "h": 563
+ },
+ "gravekeeper-cloak__0.jpg": {
+  "page": "Consecrated Snowfield Catacombs",
+  "file": "ER_Site_of_Grace_Consecrated_Snowfield_Catacombs.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Consecrated_Snowfield_Catacombs.png/1000px-ER_Site_of_Grace_Consecrated_Snowfield_Catacombs.png?6716a1",
+  "w": 1000,
+  "h": 563
+ },
+ "greathood__0.jpg": {
+  "page": "Shack of the Lofty",
+  "file": "ER_Shack_of_the_Lofty.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Shack_of_the_Lofty.png/1000px-ER_Shack_of_the_Lofty.png?741edd",
+  "w": 1000,
+  "h": 563
+ },
+ "lazuli-robe__0.jpg": {
+  "page": "Academy of Raya Lucaria",
+  "file": "ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png/1000px-ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png?978c1e",
+  "w": 1000,
+  "h": 563
+ },
+ "lusats-glintstone-crown__0.jpg": {
+  "page": "Sellia Hideaway",
+  "file": "ER_Sellia_Hideaway_Site_of_Grace.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Sellia_Hideaway_Site_of_Grace.png/1000px-ER_Sellia_Hideaway_Site_of_Grace.png?1b1ab0",
+  "w": 1000,
+  "h": 563
+ },
+ "lusats-robe__0.jpg": {
+  "page": "Sellia Hideaway",
+  "file": "ER_Sellia_Hideaway_Site_of_Grace.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Sellia_Hideaway_Site_of_Grace.png/1000px-ER_Sellia_Hideaway_Site_of_Grace.png?1b1ab0",
+  "w": 1000,
+  "h": 563
+ },
+ "preceptors-big-hat__0.jpg": {
+  "page": "Seluvis's Rise",
+  "file": "Seluvis_Rise.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/Seluvis_Rise.png/1000px-Seluvis_Rise.png?b2ef98",
+  "w": 1000,
+  "h": 563
+ },
+ "rulers-robe__0.jpg": {
+  "page": "Ruin-Strewn Precipice",
+  "file": "ER_Site_of_Grace_Ruin-Strewn_Precipice.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Ruin-Strewn_Precipice.png/1000px-ER_Site_of_Grace_Ruin-Strewn_Precipice.png?c01b58",
+  "w": 1000,
+  "h": 563
+ },
+ "dlc__thiolliers-garb__0.jpg": {
+  "page": "Enir-Ilim",
+  "file": "ER_Site_of_Grace_Enir-Ilim_Outer_Wall.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Enir-Ilim_Outer_Wall.png/1000px-ER_Site_of_Grace_Enir-Ilim_Outer_Wall.png?6ffb3b",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__0.jpg": {
+  "page": "Stormhill Shack",
+  "file": "ER_Site_of_Grace_Stormhill_Shack.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Stormhill_Shack.png/1000px-ER_Site_of_Grace_Stormhill_Shack.png?e04db7",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__1.jpg": {
+  "page": "Fringefolk Hero's Grave",
+  "file": "ER_Poison_Swamp_Fringefolk_Hero's_Grave.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Poison_Swamp_Fringefolk_Hero%27s_Grave.png/1000px-ER_Poison_Swamp_Fringefolk_Hero%27s_Grave.png?d249ae",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__2.jpg": {
+  "page": "Fort Haight",
+  "file": "ER_Site_of_Grace_Fort_Haight_West.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Fort_Haight_West.png/1000px-ER_Site_of_Grace_Fort_Haight_West.png?fbdf54",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__3.jpg": {
+  "page": "Stormhill Shack",
+  "file": "ER_Site_of_Grace_Stormhill_Shack.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Stormhill_Shack.png/1000px-ER_Site_of_Grace_Stormhill_Shack.png?e04db7",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__4.jpg": {
+  "page": "Caelid",
+  "file": "ER_Site_of_Grace_Caelid_Highway_South.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Caelid_Highway_South.png/1000px-ER_Site_of_Grace_Caelid_Highway_South.png?f871a5",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__5.jpg": {
+  "page": "Caelid Catacombs",
+  "file": "ER_Caelid_Catacombs_Grace.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Caelid_Catacombs_Grace.png/1000px-ER_Caelid_Catacombs_Grace.png?7bbd9e",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__6.jpg": {
+  "page": "Stormveil Castle",
+  "file": "Eldenringstormveilcastle2.jpg",
+  "url": "https://eldenring.wiki.gg/images/thumb/Eldenringstormveilcastle2.jpg/1000px-Eldenringstormveilcastle2.jpg?6b497b",
+  "w": 1000,
+  "h": 488
+ },
+ "golden-seed__7.jpg": {
+  "page": "Callu Baptismal Church",
+  "file": "Eldenringcallu.jpeg",
+  "url": "https://eldenring.wiki.gg/images/thumb/Eldenringcallu.jpeg/1000px-Eldenringcallu.jpeg?4572ab",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__8.jpg": {
+  "page": "Stormveil Castle",
+  "file": "Eldenringstormveilcastle2.jpg",
+  "url": "https://eldenring.wiki.gg/images/thumb/Eldenringstormveilcastle2.jpg/1000px-Eldenringstormveilcastle2.jpg?6b497b",
+  "w": 1000,
+  "h": 488
+ },
+ "golden-seed__9.jpg": {
+  "page": "Academy Gate Town",
+  "file": "ER_Site_of_Grace_Academy_Gate_Town.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Academy_Gate_Town.png/1000px-ER_Site_of_Grace_Academy_Gate_Town.png?92a4d6",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__11.jpg": {
+  "page": "Academy of Raya Lucaria",
+  "file": "ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png/1000px-ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png?978c1e",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__13.jpg": {
+  "page": "Ruin-Strewn Precipice",
+  "file": "ER_Site_of_Grace_Ruin-Strewn_Precipice.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Ruin-Strewn_Precipice.png/1000px-ER_Site_of_Grace_Ruin-Strewn_Precipice.png?c01b58",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__14.jpg": {
+  "page": "Stormcaller Church",
+  "file": "ER_Stormcaller_Church.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Stormcaller_Church.png/1000px-ER_Stormcaller_Church.png?6b493c",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__16.jpg": {
+  "page": "Lux Ruins",
+  "file": "ER_Lux_Ruins.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Lux_Ruins.png/1000px-ER_Lux_Ruins.png?c9ec3e",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__17.jpg": {
+  "page": "Woodfolk Ruins",
+  "file": "ER_Woodfolk_Ruins.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Woodfolk_Ruins.png/1000px-ER_Woodfolk_Ruins.png?633cc8",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__18.jpg": {
+  "page": "Caria Manor",
+  "file": "ER_Site_of_Grace_Main_Caria_Manor_Gate.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Main_Caria_Manor_Gate.png/1000px-ER_Site_of_Grace_Main_Caria_Manor_Gate.png?7f6db0",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__19.jpg": {
+  "page": "Subterranean Shunning-Grounds",
+  "file": "ER_Subterranean_Shunning-Grounds.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Subterranean_Shunning-Grounds.png/1000px-ER_Subterranean_Shunning-Grounds.png?99d2ed",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__20.jpg": {
+  "page": "Mountaintops of the Giants",
+  "file": "ER_Site_of_Grace_Giants'_Mountaintops_Catacombs.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Giants%27_Mountaintops_Catacombs.png/1000px-ER_Site_of_Grace_Giants%27_Mountaintops_Catacombs.png?7006d2",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__21.jpg": {
+  "page": "Leyndell, Royal Capital",
+  "file": "ER_Leyndell,_Royal_Capital.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Leyndell%2C_Royal_Capital.png/1000px-ER_Leyndell%2C_Royal_Capital.png?b20962",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__22.jpg": {
+  "page": "Crumbling Farum Azula",
+  "file": "ER_Crumbling_Farum_Azula.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Crumbling_Farum_Azula.png/1000px-ER_Crumbling_Farum_Azula.png?a4b1d0",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__23.jpg": {
+  "page": "Minor Erdtree Church",
+  "file": "ER_Site_of_Grace_Minor_Erdtree_Church.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Minor_Erdtree_Church.png/1000px-ER_Site_of_Grace_Minor_Erdtree_Church.png?710600",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__24.jpg": {
+  "page": "Dominula, Windmill Village",
+  "file": "ER_Dominula,_Windmill_Village.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Dominula%2C_Windmill_Village.png/1000px-ER_Dominula%2C_Windmill_Village.png?d89ecd",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__26.jpg": {
+  "page": "Giants' Mountaintop Catacombs",
+  "file": "ER_Site_of_Grace_Giants'_Mountaintops_Catacombs.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Giants%27_Mountaintops_Catacombs.png/1000px-ER_Site_of_Grace_Giants%27_Mountaintops_Catacombs.png?7006d2",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__27.jpg": {
+  "page": "Ordina, Liturgical Town",
+  "file": "ER_Site_of_Grace_Ordina_Liturgical_Town_Day.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Ordina_Liturgical_Town_Day.png/1000px-ER_Site_of_Grace_Ordina_Liturgical_Town_Day.png?9d346b",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__28.jpg": {
+  "page": "War-Dead Catacombs",
+  "file": "ER_War-Dead_Catacombs_Grace.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_War-Dead_Catacombs_Grace.png/1000px-ER_War-Dead_Catacombs_Grace.png?8f1119",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__29.jpg": {
+  "page": "Gelmir Hero's Grave",
+  "file": "ER_Site_of_Grace_Gelmir_Hero's_Grave.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Gelmir_Hero%27s_Grave.png/1000px-ER_Site_of_Grace_Gelmir_Hero%27s_Grave.png?5e46d4",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__31.jpg": {
+  "page": "Consecrated Snowfield Catacombs",
+  "file": "ER_Site_of_Grace_Consecrated_Snowfield_Catacombs.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Consecrated_Snowfield_Catacombs.png/1000px-ER_Site_of_Grace_Consecrated_Snowfield_Catacombs.png?6716a1",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__32.jpg": {
+  "page": "Heretical Rise",
+  "file": "ER_Heretical_Rise.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Heretical_Rise.png/1000px-ER_Heretical_Rise.png?dcbf76",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__33.jpg": {
+  "page": "Limgrave",
+  "file": "ER_Site_of_Grace_Limgrave_Tunnels.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Limgrave_Tunnels.png/1000px-ER_Site_of_Grace_Limgrave_Tunnels.png?5d8566",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__34.jpg": {
+  "page": "Elphael, Brace of the Haligtree",
+  "file": "ER_Site_of_Grace_Elphael_Inner_Wall.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Elphael_Inner_Wall.png/1000px-ER_Site_of_Grace_Elphael_Inner_Wall.png?c506f3",
+  "w": 1000,
+  "h": 563
+ },
+ "sacred-tear__0.jpg": {
+  "page": "Third Church of Marika",
+  "file": "ER_Site_of_Grace_Third_Church_of_Marika.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Third_Church_of_Marika.png/1000px-ER_Site_of_Grace_Third_Church_of_Marika.png?f8901b",
+  "w": 1000,
+  "h": 563
+ },
+ "sacred-tear__1.jpg": {
+  "page": "Callu Baptismal Church",
+  "file": "Eldenringcallu.jpeg",
+  "url": "https://eldenring.wiki.gg/images/thumb/Eldenringcallu.jpeg/1000px-Eldenringcallu.jpeg?4572ab",
+  "w": 1000,
+  "h": 563
+ },
+ "sacred-tear__2.jpg": {
+  "page": "Church of Irith",
+  "file": "Eldenringirith.jpeg",
+  "url": "https://eldenring.wiki.gg/images/thumb/Eldenringirith.jpeg/1000px-Eldenringirith.jpeg?62a594",
+  "w": 1000,
+  "h": 563
+ },
+ "sacred-tear__3.jpg": {
+  "page": "Fourth Church of Marika",
+  "file": "ER_Site_of_Grace_Fourth_Church_of_Marika.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Fourth_Church_of_Marika.png/1000px-ER_Site_of_Grace_Fourth_Church_of_Marika.png?539eae",
+  "w": 1000,
+  "h": 563
+ },
+ "sacred-tear__4.jpg": {
+  "page": "Church of Pilgrimage",
+  "file": "ER_Site_of_Grace_Church_of_Pilgrimage.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Church_of_Pilgrimage.png/1000px-ER_Site_of_Grace_Church_of_Pilgrimage.png?138f6e",
+  "w": 1000,
+  "h": 563
+ },
+ "sacred-tear__5.jpg": {
+  "page": "Church of the Plague",
+  "file": "ER_Church_of_the_Plague_Grace.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Church_of_the_Plague_Grace.png/1000px-ER_Church_of_the_Plague_Grace.png?8f957b",
+  "w": 1000,
+  "h": 563
+ },
+ "sacred-tear__6.jpg": {
+  "page": "First Church of Marika",
+  "file": "ER_Site_of_Grace_First_Church_of_Marika.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_First_Church_of_Marika.png/1000px-ER_Site_of_Grace_First_Church_of_Marika.png?be5199",
+  "w": 1000,
+  "h": 563
+ },
+ "sacred-tear__7.jpg": {
+  "page": "Church of Repose",
+  "file": "ER_Site_of_Grace_Church_of_Repose.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Church_of_Repose.png/1000px-ER_Site_of_Grace_Church_of_Repose.png?9620a5",
+  "w": 1000,
+  "h": 563
+ },
+ "sacred-tear__8.jpg": {
+  "page": "Second Church of Marika",
+  "file": "ER_Second_Church_of_Marika.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Second_Church_of_Marika.png/1000px-ER_Second_Church_of_Marika.png?c8b60f",
+  "w": 1000,
+  "h": 563
+ },
+ "sacred-tear__9.jpg": {
+  "page": "Bellum Church",
+  "file": "Bellum_Church.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/Bellum_Church.png/1000px-Bellum_Church.png?6f98e7",
+  "w": 1000,
+  "h": 563
+ },
+ "sacred-tear__10.jpg": {
+  "page": "Church of Inhibition",
+  "file": "Church_Inhibition.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/Church_Inhibition.png/1000px-Church_Inhibition.png?4e86d4",
+  "w": 1000,
+  "h": 563
+ },
+ "sacred-tear__11.jpg": {
+  "page": "Stormcaller Church",
+  "file": "ER_Stormcaller_Church.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Stormcaller_Church.png/1000px-ER_Stormcaller_Church.png?6b493c",
+  "w": 1000,
+  "h": 563
+ },
+ "memory-stone__0.jpg": {
+  "page": "Oridys's Rise",
+  "file": "Eldenringoridys.jpeg",
+  "url": "https://eldenring.wiki.gg/images/thumb/Eldenringoridys.jpeg/1000px-Eldenringoridys.jpeg?42a340",
+  "w": 1000,
+  "h": 563
+ },
+ "memory-stone__1.jpg": {
+  "page": "Academy of Raya Lucaria",
+  "file": "ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png/1000px-ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png?978c1e",
+  "w": 1000,
+  "h": 563
+ },
+ "memory-stone__2.jpg": {
+  "page": "Converted Tower",
+  "file": "ER_Converted_Tower.jpeg",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Converted_Tower.jpeg/1000px-ER_Converted_Tower.jpeg?928af2",
+  "w": 1000,
+  "h": 563
+ },
+ "memory-stone__3.jpg": {
+  "page": "Lenne's Rise",
+  "file": "ER_Lenne's_Rise_Grace.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Lenne%27s_Rise_Grace.png/1000px-ER_Lenne%27s_Rise_Grace.png?68082e",
+  "w": 1000,
+  "h": 563
+ },
+ "memory-stone__4.jpg": {
+  "page": "Seluvis's Rise",
+  "file": "Seluvis_Rise.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/Seluvis_Rise.png/1000px-Seluvis_Rise.png?b2ef98",
+  "w": 1000,
+  "h": 563
+ },
+ "memory-stone__6.jpg": {
+  "page": "Hermit Village",
+  "file": "ER_Hermit_Village.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Hermit_Village.png/1000px-ER_Hermit_Village.png?a4bad1",
+  "w": 1000,
+  "h": 563
+ },
+ "talisman-pouch__0.jpg": {
+  "page": "Stormhill Shack",
+  "file": "ER_Site_of_Grace_Stormhill_Shack.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Stormhill_Shack.png/1000px-ER_Site_of_Grace_Stormhill_Shack.png?e04db7",
+  "w": 1000,
+  "h": 563
+ },
+ "talisman-pouch__1.jpg": {
+  "page": "Leyndell, Royal Capital",
+  "file": "ER_Leyndell,_Royal_Capital.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Leyndell%2C_Royal_Capital.png/1000px-ER_Leyndell%2C_Royal_Capital.png?b20962",
+  "w": 1000,
+  "h": 563
+ },
+ "smithing-stone-miners-bell-bearing__0.jpg": {
+  "page": "Raya Lucaria Crystal Tunnel",
+  "file": "ER_Site_of_Grace_Raya_Lucaria_Crystal_Tunnel.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Raya_Lucaria_Crystal_Tunnel.png/1000px-ER_Site_of_Grace_Raya_Lucaria_Crystal_Tunnel.png?c9ba71",
+  "w": 1000,
+  "h": 563
+ },
+ "smithing-stone-miners-bell-bearing__1.jpg": {
+  "page": "Sealed Tunnel",
+  "file": "ER_Site_of_Grace_Sealed_Tunnel.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Sealed_Tunnel.png/1000px-ER_Site_of_Grace_Sealed_Tunnel.png?7f38cc",
+  "w": 1000,
+  "h": 563
+ },
+ "smithing-stone-miners-bell-bearing__3.jpg": {
+  "page": "Crumbling Farum Azula",
+  "file": "ER_Crumbling_Farum_Azula.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Crumbling_Farum_Azula.png/1000px-ER_Crumbling_Farum_Azula.png?a4b1d0",
+  "w": 1000,
+  "h": 563
+ },
+ "somberstone-miners-bell-bearing__0.jpg": {
+  "page": "Sellia Crystal Tunnel",
+  "file": "ER_Sellia_Crystal_Tunnel_Grace.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Sellia_Crystal_Tunnel_Grace.png/1000px-ER_Sellia_Crystal_Tunnel_Grace.png?26835c",
+  "w": 1000,
+  "h": 563
+ },
+ "somberstone-miners-bell-bearing__1.jpg": {
+  "page": "Altus Tunnel",
+  "file": "ER_Site_of_Grace_Altus_Tunnel.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Altus_Tunnel.png/1000px-ER_Site_of_Grace_Altus_Tunnel.png?2ef7c3",
+  "w": 1000,
+  "h": 563
+ },
+ "somberstone-miners-bell-bearing__2.jpg": {
+  "page": "First Church of Marika",
+  "file": "ER_Site_of_Grace_First_Church_of_Marika.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_First_Church_of_Marika.png/1000px-ER_Site_of_Grace_First_Church_of_Marika.png?be5199",
+  "w": 1000,
+  "h": 563
+ },
+ "somberstone-miners-bell-bearing__3.jpg": {
+  "page": "Crumbling Farum Azula",
+  "file": "ER_Crumbling_Farum_Azula.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Crumbling_Farum_Azula.png/1000px-ER_Crumbling_Farum_Azula.png?a4b1d0",
+  "w": 1000,
+  "h": 563
+ },
+ "somberstone-miners-bell-bearing__4.jpg": {
+  "page": "Crumbling Farum Azula",
+  "file": "ER_Crumbling_Farum_Azula.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Crumbling_Farum_Azula.png/1000px-ER_Crumbling_Farum_Azula.png?a4b1d0",
+  "w": 1000,
+  "h": 563
+ },
+ "rock-sling__0.jpg": {
+  "page": "Street of Sages Ruins",
+  "file": "ER_Street_of_Sages_Ruins.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Street_of_Sages_Ruins.png/1000px-ER_Street_of_Sages_Ruins.png?7284b6",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-vow-ash-of-war__0.jpg": {
+  "page": "Deathtouched Catacombs",
+  "file": "ER_Site_of_Grace_Deathtouched_Catacombs.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Site_of_Grace_Deathtouched_Catacombs.png/1000px-ER_Site_of_Grace_Deathtouched_Catacombs.png?76242c",
+  "w": 1000,
+  "h": 563
+ },
+ "golden-seed__12.jpg": {
+  "page": "Sellia Town of Sorcery",
+  "file": "ER_Sellia,_Town_of_Sorcery.png",
+  "url": "https://eldenring.wiki.gg/images/thumb/ER_Sellia%2C_Town_of_Sorcery.png/1000px-ER_Sellia%2C_Town_of_Sorcery.png?bbaa23",
+  "w": 1000,
+  "h": 563
+ }
+}

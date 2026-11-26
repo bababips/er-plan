@@ -1,0 +1,219 @@
+{
+ "_note": "как достаётся предмет и есть ли путь кроме убийства. alt есть -> знак «?», alt нет -> «☠». Правится здесь, не в build.py.",
+ "items": {
+  "academy-glintstone-staff": {
+   "alt": "Топса убивать не нужно: закончи его цепочку — он отдаст посох сам.",
+   "k": "npc",
+   "note": "Мирный NPC и владелец лавки камней: убийство необратимо.",
+   "sign": "q",
+   "w": "Топс, чародей в церкви Ирит"
+  },
+  "blue-silver-mail-armor": {
+   "k": "enemy",
+   "sign": "skull",
+   "w": "альбинаурские лучники на волках"
+  },
+  "braided-cord-robe": {
+   "alt": "Есть выбор стороны: поможешь Леде — Рогатый нападает; встанешь за него — одеяние не выпадет вовсе.",
+   "k": "boss",
+   "sign": "q",
+   "w": "мстительный Рогатый у Шэдоу-Кип"
+  },
+  "carian-piercer": {
+   "k": "enemy",
+   "sign": "skull",
+   "w": "жук во дворе с пальцекрысами в поместье Кария"
+  },
+  "carian-regal-scepter": {
+   "k": "shop",
+   "sign": "skull",
+   "w": "Эния за поминание Ренналы"
+  },
+  "fingerprint-armor": {
+   "k": "boss",
+   "sign": "skull",
+   "w": "Вайк, рыцарь Круглого стола"
+  },
+  "godfrey-icon": {
+   "k": "boss",
+   "sign": "skull",
+   "w": "Годефрой Сшитый, вечная темница Золотой линии"
+  },
+  "golden-vow-ash-of-war": {
+   "k": "enemy",
+   "sign": "skull",
+   "w": "рыцарь-копейщик Годрика в катакомбах Смерти"
+  },
+  "gravekeeper-cloak": {
+   "k": "enemy",
+   "sign": "skull",
+   "w": "дуэлянты в Лейнделле и на плато Альтус"
+  },
+  "greenburst-crystal-tear": {
+   "k": "boss",
+   "sign": "skull",
+   "w": "аватар Эрдтри в малых катакомбах Эрдтри"
+  },
+  "hoarfrost-stomp": {
+   "k": "enemy",
+   "sign": "skull",
+   "w": "невидимый жук в мелкой воде юго-восточнее поместья Кария"
+  },
+  "lazuli-robe": {
+   "k": "enemy",
+   "sign": "skull",
+   "w": "колдуны-лазуриты"
+  },
+  "lord-of-bloods-robe": {
+   "k": "shop",
+   "sign": "skull",
+   "w": "Эния за поминание Мога"
+  },
+  "lorettas-greatbow": {
+   "k": "boss",
+   "sign": "skull",
+   "w": "Лоретта, королевский рыцарь"
+  },
+  "magic-shrouding-cracked-tear": {
+   "k": "boss",
+   "sign": "skull",
+   "w": "аватар Эрдтри у деревни Пламени безумия"
+  },
+  "raya-lucarian-robe": {
+   "k": "enemy",
+   "sign": "skull",
+   "w": "колдуны Райя Лукария"
+  },
+  "rellanas-armor": {
+   "k": "shop",
+   "sign": "skull",
+   "w": "Эния за 15 000 рун после Релланы"
+  },
+  "repeating-thrust": {
+   "k": "boss",
+   "sign": "skull",
+   "w": "Ночной всадник на мосту у озера Агил"
+  },
+  "smithing-stone-miners-bell-bearing": {
+   "alt": "Таких обвязок на карте четыре — эту можно не брать.",
+   "k": "boss",
+   "sign": "q",
+   "w": "кристаллит в тоннеле Райя Лукария"
+  },
+  "somberstone-miners-bell-bearing": {
+   "alt": "Таких обвязок на карте пять — эту можно не брать.",
+   "k": "boss",
+   "sign": "q",
+   "w": "падающий зверь в тоннеле Селлии"
+  }
+ },
+ "points": {
+  "golden-seed@Elphael, Brace of the Haligtree": {
+   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
+   "k": "boss",
+   "sign": "q",
+   "w": "язвенный древесный дух в гнилом пруду"
+  },
+  "golden-seed@Fringefolk Hero's Grave": {
+   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
+   "k": "boss",
+   "sign": "q",
+   "w": "язвенный древесный дух"
+  },
+  "golden-seed@Giants' Mountaintop Catacombs": {
+   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
+   "k": "boss",
+   "sign": "q",
+   "w": "язвенный древесный дух в катакомбах"
+  },
+  "golden-seed@Limgrave": {
+   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
+   "k": "npc",
+   "note": "Мирный NPC и начало его цепочки: убьёшь — она оборвётся.",
+   "sign": "q",
+   "w": "Кеннет Хейт"
+  },
+  "golden-seed@Minor Erdtree Church": {
+   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
+   "k": "boss",
+   "sign": "q",
+   "w": "язвенный древесный дух у внешней стены"
+  },
+  "golden-seed@Stormhill Shack": {
+   "k": "corpse",
+   "note": "Награда за просьбу Родерики — никого убивать не нужно.",
+   "sign": "skull",
+   "w": ""
+  },
+  "golden-seed@Stormveil Castle": {
+   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
+   "k": "boss",
+   "sign": "q",
+   "w": "язвенный древесный дух под замком"
+  },
+  "golden-seed@Subterranean Shunning-Grounds": {
+   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
+   "k": "boss",
+   "sign": "q",
+   "w": "язвенный древесный дух в нижней части Лейнделла"
+  },
+  "golden-seed@War-Dead Catacombs": {
+   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
+   "k": "boss",
+   "sign": "q",
+   "w": "гнилой древесный дух в катакомбах павших воинов"
+  },
+  "memory-stone@Academy of Raya Lucaria": {
+   "alt": "Камней памяти на карте семь — можно взять другие.",
+   "k": "boss",
+   "sign": "q",
+   "w": "красный волк Радагона"
+  },
+  "memory-stone@Hermit Village": {
+   "alt": "Камней памяти на карте семь — можно взять другие.",
+   "k": "boss",
+   "sign": "q",
+   "w": "королева полулюдей в деревне отшельников"
+  },
+  "sacred-tear@Stormcaller Church": {
+   "k": "corpse",
+   "note": "У подножия статуи — просто лежит.",
+   "sign": "skull",
+   "w": ""
+  },
+  "smithing-stone-miners-bell-bearing@Crumbling Farum Azula": {
+   "alt": "Таких обвязок на карте четыре — эту можно не брать.",
+   "k": "boss",
+   "sign": "q",
+   "w": "дуэт божественных кож"
+  },
+  "smithing-stone-miners-bell-bearing@Raya Lucaria Crystal Tunnel": {
+   "alt": "Таких обвязок на карте четыре — эту можно не брать.",
+   "k": "boss",
+   "sign": "q",
+   "w": "кристаллический клинок-кольцо"
+  },
+  "somberstone-miners-bell-bearing@Altus Tunnel": {
+   "alt": "Таких обвязок на карте пять — эту можно не брать.",
+   "k": "boss",
+   "sign": "q",
+   "w": "кристаллические копьё и клинок-кольцо"
+  },
+  "somberstone-miners-bell-bearing@Sellia Crystal Tunnel": {
+   "alt": "Таких обвязок на карте пять — эту можно не брать.",
+   "k": "boss",
+   "sign": "q",
+   "w": "падающий зверь"
+  },
+  "talisman-pouch@Leyndell, Royal Capital": {
+   "k": "boss",
+   "sign": "skull",
+   "w": "Годфри, первый эльденский лорд"
+  },
+  "talisman-pouch@Stormhill Shack": {
+   "k": "boss",
+   "sign": "skull",
+   "w": "Маргит, падший предвестник"
+  }
+ }
+}

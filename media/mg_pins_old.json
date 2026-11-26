@@ -1,0 +1,770 @@
+{
+ "great-epee": [
+  {
+   "x": 4306.6,
+   "y": 1614.3,
+   "place": "Forlorn Hound Evergaol",
+   "d": "Location: In the enemy camp. Inside the treasure chest by the tent near the entrance."
+  }
+ ],
+ "misericorde": [
+  {
+   "x": 3073.1,
+   "y": 2428.9,
+   "place": "Stormveil Castle",
+   "d": "Location: In the cellar guarded by the Imp Seal Statue."
+  }
+ ],
+ "dark-moon-greatsword": [
+  {
+   "x": 1923.3,
+   "y": 3311.5,
+   "place": "Cathedral of Manus Celes",
+   "d": "Location: Underneath Cathedral of Manus Sellus, upon completion of Ranni's Quest."
+  }
+ ],
+ "repeating-thrust": [
+  {
+   "x": 4087.9,
+   "y": 1979.5,
+   "place": "Murkwater Cave",
+   "d": "Location: Dropped by Night's Cavalry. Granted Affinity: Keen Appliable to: - Some swords (Daggers, Straight Swords, Greatswords, Katanas, Twinblades, Thrusting Swords, Heavy Thrusting Swords) - Some polearms (Spears, Great Spears, Halberds)"
+  }
+ ],
+ "hoarfrost-stomp": [
+  {
+   "x": 2121.4,
+   "y": 5213.5,
+   "place": "Bellum Church",
+   "d": "Location: Dropped by an invisible Scarab in the river. Granted Affinity: Cold Appliable to: - All melee weapons"
+  }
+ ],
+ "carian-grandeur": [
+  {
+   "x": 1899.9,
+   "y": 5415.5,
+   "place": "Caria Manor",
+   "d": "Location: Caria Manor - On a corpse, dangling from atop the gate at the base of the cliff. Access by jumping left, just before fighting Royal Knight Loretta. Granted Affinity: Magic Appliable to: - All swords, except: - Colossal Swords"
+  }
+ ],
+ "carian-retaliation": [
+  {
+   "x": 1712.8,
+   "y": 5334.7,
+   "place": "Seluvis's Rise",
+   "d": "Location: Sold by Preceptor Seluvis for 9,000 Runes. Spell"
+  }
+ ],
+ "magic-glintblade": [
+  {
+   "x": 2407.6,
+   "y": 4364.6,
+   "place": "Church of Vows",
+   "d": "Location: Sold by Miriel, Pastor of Vows for 3,000 Runes. Spell"
+  }
+ ],
+ "terra-magica": [
+  {
+   "x": 1686.4,
+   "y": 4256.3,
+   "place": "Academy Crystal Cave",
+   "d": "Location: On top of the tower with the elevator leading up to it, past the Academy Crystal Cave. Spell"
+  }
+ ],
+ "thopss-barrier": [
+  {
+   "x": 1945.4,
+   "y": 4158.9,
+   "place": "Academy of Raya Lucaria",
+   "d": "Location: On Sorcerer Thops' body. Spell"
+  }
+ ],
+ "carian-piercer": [
+  {
+   "x": 1986.7,
+   "y": 5382.4,
+   "place": "Caria Manor",
+   "d": "Location: Outside the Royal Moongazing Grounds Grace. Use the doorway outside the boss arena leading to the cliffside with all the Jar warriors and make your way down. A scarab will drop the spell upon death. Spell"
+  }
+ ],
+ "glintstone-icecrag": [
+  {
+   "x": 1712.8,
+   "y": 5326.7,
+   "place": "Seluvis's Rise",
+   "d": "Location: Sold by Preceptor Seluvis for 7,500 Runes. Spell"
+  }
+ ],
+ "lorettas-greatbow": [
+  {
+   "x": 1903.5,
+   "y": 5511.9,
+   "place": "Caria Manor",
+   "d": "Location: Dropped by Royal Knight Loretta Spell"
+  }
+ ],
+ "eternal-darkness": [
+  {
+   "x": 5563.5,
+   "y": 2384.7,
+   "place": "Swamp Lookout Tower",
+   "d": "Location: On a corpse in the Swamp Lookout Tower jail cell. Spell"
+  }
+ ],
+ "meteorite-staff": [
+  {
+   "x": 5236.0,
+   "y": 2395.1,
+   "place": "Street of Sages Ruins",
+   "d": "Location: Among the smaller ruins - in a small building room on a corpse hanging out the window."
+  }
+ ],
+ "academy-glintstone-staff": [
+  {
+   "x": 1940.3,
+   "y": 4165.6,
+   "place": "Academy of Raya Lucaria",
+   "d": "Location: On Sorcerer Thops' body."
+  }
+ ],
+ "azurs-glintstone-staff": [
+  {
+   "x": 1842.4,
+   "y": 4228.6,
+   "place": "Academy of Raya Lucaria",
+   "d": "Location: In a tower, accessed through a hallway from the church's 2nd floor."
+  }
+ ],
+ "carian-regal-scepter": [],
+ "green-turtle-talisman": [
+  {
+   "x": 4530.2,
+   "y": 2621.7,
+   "place": "Summonwater Village",
+   "d": "Location: Summonwater Village - underground, in a chest. Behind the Imp Seal Statue"
+  }
+ ],
+ "graven-school-talisman": [
+  {
+   "x": 1917.9,
+   "y": 4091.4,
+   "place": "Academy of Raya Lucaria",
+   "d": "Location: In the hidden room with the Comet Sorcery. Climb up the ladder then drop down behind the balustrade and drop down once again to find it on a crystal mass."
+  }
+ ],
+ "radagon-icon": [
+  {
+   "x": 1946.5,
+   "y": 4107.6,
+   "place": "Academy of Raya Lucaria",
+   "d": "Location: On the 2nd floor; in a chest on the wooden ledge."
+  }
+ ],
+ "godfrey-icon": [
+  {
+   "x": 2873.3,
+   "y": 5321.0,
+   "place": "Golden Lineage Evergaol",
+   "d": "Location: Dropped by Godefroy the Grafted in Golden Lineage Evergaol"
+  }
+ ],
+ "graven-mass-talisman": [
+  {
+   "x": 5654.6,
+   "y": 6862.5,
+   "place": "Albinauric Rise",
+   "d": "Location: At the top of the Albinauric Rise. Access by solving the Albinauric Rise puzzle."
+  }
+ ],
+ "dragoncrest-greatshield-talisman": [
+  {
+   "x": 5760.4,
+   "y": 8329.0,
+   "place": "Elphael, Brace of the Haligtree",
+   "d": "Location: In a chest, on a wooden platform. Access from the Drainage Channel Site of Grace, by dropping in the square hole nearby."
+  }
+ ],
+ "flask-of-wondrous-physick": [
+  {
+   "x": 4660.5,
+   "y": 2403.8,
+   "place": "Third Church of Marika",
+   "d": "Location: Third Church of Marika. Utility: Grants the user a 3rd flask, in addition to the Flask of Crimson Tears and the Flask of Cerulean Tears. This flask has 1 charge per rest. Effects: Up to two Crystal Tears may be added to the flask"
+  }
+ ],
+ "greenburst-crystal-tear": [
+  {
+   "x": 4889.6,
+   "y": 2966.9,
+   "place": "Minor Erdtree Catacombs",
+   "d": "Location: Dropped by the Erdtree Avatar. Effect granted: Restores 15 Stamina per second."
+  }
+ ],
+ "magic-shrouding-cracked-tear": [
+  {
+   "x": 2684.5,
+   "y": 4812.7,
+   "place": "Frenzied Flame Village",
+   "d": "Location: Dropped by the Erdtree Avatar Effect granted: Raises the player's magic attacks damage by 20%."
+  }
+ ],
+ "azurs-glintstone-robe": [
+  {
+   "x": 2459.3,
+   "y": 6106.8,
+   "place": "Hermit Village",
+   "d": "Location: After completing Sellen's Quest, the set can be found in place of Primeval Sorcerer Azur. Armor: - Azur’s Glintstone Crown - Azur’s Glintstone Robe - Azur’s Manchettes"
+  }
+ ],
+ "black-knife-armor": [
+  {
+   "x": 5340.0,
+   "y": 7231.0,
+   "place": "Ordina Evergaol",
+   "d": "Location: Under the large archway. Armor: - Black Knife Hood - Black Knife Armor - Black Knife Greaves - Black Knife Gauntlets"
+  }
+ ],
+ "blue-silver-mail-armor": [
+  {
+   "x": 5345.0,
+   "y": 7028.8,
+   "place": "Ordina, Liturgical Town",
+   "d": "Location: Randomly dropped by Albinauric Wolfback Archers. Each piece drops individually. Armor: - Blue Silver Mail Hood - Blue Silver Mail Armor - Blue Silver Bracelets - Blue Silver Mail Skirt"
+  }
+ ],
+ "carian-knight-armor": [
+  {
+   "x": 1874.2,
+   "y": 4205.9,
+   "place": "Academy of Raya Lucaria",
+   "d": "Location: At the foot of a large stone shrine. Drop from the ledge above, to the east. Armor: - Carian Knight Helm - Carian Knight Armor - Carian Knight Gauntlets - Carian Knight Greaves"
+  }
+ ],
+ "fias-robe": [
+  {
+   "x": 4370,
+   "y": 5635,
+   "d": "Location: On the ground, after completing Fia's Quest. Armor: - Fia’s Hood - Fia’s Robe",
+   "ug": "Deeproot Depths",
+   "place": "вход ↓ Subterranean Shunning-Grounds"
+  }
+ ],
+ "fingerprint-armor": [
+  {
+   "x": 6528.0,
+   "y": 6840.8,
+   "place": "Lord Contender's Evergaol",
+   "d": "Location: Dropped by Vyke, Knight of the Roundtable Armor: - Fingerprint Helm - Fingerprint Armor - Fingerprint Gauntlets - Fingerprint Greaves"
+  }
+ ],
+ "gravekeeper-cloak": [
+  {
+   "x": 5715.7,
+   "y": 6591.2,
+   "place": "Consecrated Snowfield Catacombs",
+   "d": "Reward for defeating Putrid Grave Warden Duelist"
+  }
+ ],
+ "greathood": [
+  {
+   "x": 5875.0,
+   "y": 7043.4,
+   "place": "Shack of the Lofty",
+   "d": "Location: On a support pillar of the bridge; interact with the ghost. Special: Reward from the \"Sorcerer\" Painting."
+  }
+ ],
+ "lazuli-robe": [
+  {
+   "x": 1780.3,
+   "y": 4174.6,
+   "place": "Academy of Raya Lucaria",
+   "d": "Location: Dropped from a Glintstone Crab; access from the rooftops, within a broken tower."
+  }
+ ],
+ "lusats-glintstone-crown": [
+  {
+   "x": 5850.9,
+   "y": 2652.8,
+   "place": "Sellia Hideaway",
+   "d": "Location: After completing Sellen's Quest, the set can be found in place of Master Lusat. Armor: - Lusat’s Glintstone Crown - Lusat’s Robe - Lusat’s Manchettes - Old Sorcerer's Legwraps"
+  }
+ ],
+ "lusats-robe": [
+  {
+   "x": 5850.9,
+   "y": 2652.8,
+   "place": "Sellia Hideaway",
+   "d": "Location: After completing Sellen's Quest, the set can be found in place of Master Lusat. Armor: - Lusat’s Glintstone Crown - Lusat’s Robe - Lusat’s Manchettes - Old Sorcerer's Legwraps"
+  }
+ ],
+ "preceptors-big-hat": [
+  {
+   "x": 1738.3,
+   "y": 5315.9,
+   "place": "Seluvis's Rise",
+   "d": "Location: Dropped by Preceptor Seluvis, after finishing Ranni's Quest. Armor: - Preceptor's Big Hat - Preceptor's Long Gown - Preceptor's Gloves - Preceptor's Trousers"
+  }
+ ],
+ "rulers-robe": [
+  {
+   "x": 2485.3,
+   "y": 5655.5,
+   "place": "Ruin-Strewn Precipice",
+   "d": "Location: On a corpse in a carriage, with the Ruler's Mask. Nearby the stake of Marika."
+  }
+ ],
+ "spellblades-pointed-hat": [],
+ "golden-seed": [
+  {
+   "x": 3514.1,
+   "y": 2261.9,
+   "place": "Stormhill Shack",
+   "d": "By the golden tree in West Limgrave beside the path from the Storm Gate to the Stormhill Shack."
+  },
+  {
+   "x": 3787.2,
+   "y": 1776.9,
+   "place": "Fringefolk Hero's Grave",
+   "d": "Location: Dropped by the Ulcerated Tree Spirit in Fringefolk Hero's Grave"
+  },
+  {
+   "x": 4658.0,
+   "y": 1794.8,
+   "place": "Fort Haight",
+   "d": "Under a glowing tree in the open near Fort Haight in East Limgrave."
+  },
+  {
+   "x": 3507.1,
+   "y": 2358.2,
+   "place": "Stormhill Shack",
+   "d": "Given as a reward for completing Roderika's Task at Stormhill Shack."
+  },
+  {
+   "x": 6090.1,
+   "y": 3519.6,
+   "place": "Caelid",
+   "d": "At the base of the golden tree along the path just outside of the Bestial Sanctum where Gurranq resides."
+  },
+  {
+   "x": 5470.4,
+   "y": 1993.1,
+   "place": "Caelid Catacombs",
+   "d": "At the base of a golden tree along the path that leads south to Castle Redmane."
+  },
+  {
+   "x": 3184.1,
+   "y": 2534.9,
+   "place": "Stormveil Castle",
+   "d": "Location: At the foot of a golden tree on the path to Godrick the Grafted near the end of Stormveil Castle."
+  },
+  {
+   "x": 4172.7,
+   "y": 781.5,
+   "place": "Callu Baptismal Church",
+   "d": "Location: At the foot of the golden tree on the ledge overlooking Castle Morne in the Weeping Peninsula."
+  },
+  {
+   "x": 3077.2,
+   "y": 2453.5,
+   "place": "Stormveil Castle",
+   "d": "Location: Dropped by Ulcerated Tree Spirit under Stormveil Castle."
+  },
+  {
+   "x": 2185.8,
+   "y": 3888.3,
+   "place": "Academy Gate Town",
+   "d": "Location: At the foot of the golden tree in the middle of Liurna's sunken town below Raya Lucaria."
+  },
+  {
+   "x": 1929.1,
+   "y": 4501.5,
+   "place": "Tetsu's Rise",
+   "d": "Location: At the foot of a golden tree, at the end of the broken bridge just outside the lift up to the Academy of Raya Lucaria."
+  },
+  {
+   "x": 1896.9,
+   "y": 4219.7,
+   "place": "Academy of Raya Lucaria",
+   "d": "Location: At the foot of a golden tree. In the north-western part of the courtyard, past the Debate Parlor site of grace."
+  },
+  {
+   "x": 5634.3,
+   "y": 2599.1,
+   "place": "Sellia Town of Sorcery",
+   "d": "Location: Up the stairs, at the base of a golden tree near the large door at the north end of Sellia, Town of Sorcery."
+  },
+  {
+   "x": 2507.7,
+   "y": 5465.9,
+   "place": "Ruin-Strewn Precipice",
+   "d": "Location: At the foot of a Golden Tree deep in the northern ravine of Liurnia, surrounded by giant Land Squirts."
+  },
+  {
+   "x": 3052.3,
+   "y": 5742.6,
+   "place": "Stormcaller Church",
+   "d": "Location: At the base of the golden tree on the side of the road when headed North from \"Altus Highway Junction\" Site of Grace."
+  },
+  {
+   "x": 2055.0,
+   "y": 6471.0,
+   "place": "Fort Laiedd",
+   "d": "At the foot of a Golden Tree in the far north of the mountain past a summit with a Fallingstar Beast, on the road down towards the Volcano Manor."
+  },
+  {
+   "x": 2703.3,
+   "y": 5749.0,
+   "place": "Lux Ruins",
+   "d": "Location: At the foot of a Golden Tree on the western side of the Altus Plateau, leading toward the Abandoned Coffins and exit to the Ruin-Strewn Precipice dungeon."
+  },
+  {
+   "x": 3330.1,
+   "y": 6316.8,
+   "place": "Woodfolk Ruins",
+   "d": "Location: At the base of a golden tree in the foggy woods where a Minor Erdtree is located, east of a broken great bridge."
+  },
+  {
+   "x": 1974.9,
+   "y": 5394.5,
+   "place": "Caria Manor",
+   "d": "Near a golden tree after going down the steps from the Manor Upper Level Site of Grace."
+  },
+  {
+   "x": 4281.4,
+   "y": 5679.2,
+   "place": "Subterranean Shunning-Grounds",
+   "d": "Location: Dropped by Ulcerated Tree Spirit in the lower part of Leyndell, the Royal Capital."
+  },
+  {
+   "x": 5415.1,
+   "y": 5816.0,
+   "place": "Mountaintops of the Giants",
+   "d": "Location: At the foot of a Golden Tree on the path through to the Mountaintops of the Giants, just past a Black Blade Kindred."
+  },
+  {
+   "x": 4288.6,
+   "y": 5481.9,
+   "place": "Leyndell, Royal Capital",
+   "d": "Location: At the Gargoyle Boss location under the tree along the ramparts of Leyndell, the Royal Capital."
+  },
+  {
+   "x": 8471.8,
+   "y": 4704.5,
+   "place": "Crumbling Farum Azula",
+   "d": "Location: Under the Golden Tree on a roof of a Dragon Temple accessed by an Imp Seal barrier. The tree is guarded by several skeletal beastmen."
+  },
+  {
+   "x": 4576,
+   "y": 2090,
+   "d": "Near the massive castle-like structure protruding from the rocks along the northern side of the underground Siofra River, below the lift leading up to Caelid. Can be easily accessed from the Below The Well Site of Grace.",
+   "ug": "Siofra River",
+   "place": "вход ↓ Siofra River Well"
+  },
+  {
+   "x": 3649.6,
+   "y": 5493.3,
+   "place": "Minor Erdtree Church",
+   "d": "Location: Directly South of Outer Wall Phantom Tree site of grace. It drops from the Ulcerated Tree Spirit."
+  },
+  {
+   "x": 3676.4,
+   "y": 6321.8,
+   "place": "Dominula, Windmill Village",
+   "d": "Location: At the base of a golden tree guarded by multiple trebuchets near the northern entrance to the Capital Outskirts."
+  },
+  {
+   "x": 8643.6,
+   "y": 4799.0,
+   "place": "Crumbling Farum Azula",
+   "d": "Golden Seed found after defeating a Farum dragon guarding the entrance to the greatbridge. It is located in some nearby ruins where Stormhawks have gathered."
+  },
+  {
+   "x": 5790.7,
+   "y": 6298.3,
+   "place": "Giants' Mountaintop Catacombs",
+   "d": "Reward for defeating Ulcerated Tree Spirit at Giants' Mountaintop Catacombs"
+  },
+  {
+   "x": 5159.1,
+   "y": 7140.9,
+   "place": "Ordina, Liturgical Town",
+   "d": "Location: At the foot of a Golden Tree by a frozen river to the west of Ordina, the Liturgical Town leading to Miquella's Haligtree."
+  },
+  {
+   "x": 6287.7,
+   "y": 2988.8,
+   "place": "War-Dead Catacombs",
+   "d": "Location: Dropped by Putrid Tree Spirit in the War Dead Catacombs."
+  },
+  {
+   "x": 2460.6,
+   "y": 6160.4,
+   "place": "Gelmir Hero's Grave",
+   "d": "Location: At the base of the Golden Tree in the ravine to the south of a burnt up Minor Erdtree."
+  },
+  {
+   "x": 6336.7,
+   "y": 6291.7,
+   "place": "Mountaintops of the Giants",
+   "d": "Base of a Golden Tree across the large chain leading to the southeast portion of the Mountaintops of the Giants, among large frozen corpses."
+  },
+  {
+   "x": 5501.8,
+   "y": 6602.1,
+   "place": "Consecrated Snowfield Catacombs",
+   "d": "Location: In the secret Consecrated Snowfield region, Though hard to see due to the snow, ride north from the dungeon the exits into the snowfield to find a large tree with the seed at the base."
+  },
+  {
+   "x": 2775,
+   "y": 4460,
+   "d": "Found by progressing Ranni the Witch's questline. Access from the north part of Nokstella. Found along the upper river through the city near a lift to the Lake of Rot.",
+   "ug": "Ainsel River",
+   "place": "вход ↓ Ainsel River Well"
+  },
+  {
+   "x": 4576,
+   "y": 2090,
+   "d": "Location: Next to the huge birds in the middle of the lake.",
+   "ug": "Siofra River",
+   "place": "вход ↓ Siofra River Well"
+  },
+  {
+   "x": 6311.8,
+   "y": 7066.3,
+   "place": "Heretical Rise",
+   "d": "Location: Under a golden tree - guarded by a giant Golem by a frozen river in the Mountaintops of the Giants."
+  },
+  {
+   "x": 2775,
+   "y": 4460,
+   "d": "Drops from Ulcerated Tree Spirit found in the Lake of Rot's temple.",
+   "ug": "Ainsel River",
+   "place": "вход ↓ Ainsel River Well"
+  },
+  {
+   "x": 4391.8,
+   "y": 2299.4,
+   "place": "Limgrave",
+   "d": "Dropped by Kenneth Haight if you kill him."
+  },
+  {
+   "x": 5640.4,
+   "y": 8220.8,
+   "place": "Elphael, Brace of the Haligtree",
+   "d": "Dropped by the Ulcerated Tree Spirit in a pond of rot before the Drainage Channel site of grace."
+  },
+  {
+   "x": 4576,
+   "y": 2090,
+   "d": "Location: Behind the structure with the Somber Ancient Dragon Smithing Stone, drop below on some rocks. A corpse is hanging on one of them. Note: the Golden Seed doesn't appear if the other one in the middle of the blood lake has already be",
+   "ug": "Siofra River",
+   "place": "вход ↓ Siofra River Well"
+  }
+ ],
+ "sacred-tear": [
+  {
+   "x": 4646.6,
+   "y": 2406.8,
+   "place": "Third Church of Marika",
+   "d": "Location: Third Church of Marika - at the base of the statue"
+  },
+  {
+   "x": 4141.6,
+   "y": 967.5,
+   "place": "Callu Baptismal Church",
+   "d": "Location: Callu Baptismal Church - at the foot of the statue."
+  },
+  {
+   "x": 2921.4,
+   "y": 2681.1,
+   "place": "Church of Irith",
+   "d": "Location: Church of Irith: At the foot of the statue."
+  },
+  {
+   "x": 3503.5,
+   "y": 1111.8,
+   "place": "Fourth Church of Marika",
+   "d": "Location: Fourth Church of Marika - At the bottom of the statue"
+  },
+  {
+   "x": 3858.6,
+   "y": 1444.1,
+   "place": "Church of Pilgrimage",
+   "d": "Location: Church of Pilgrimage - at the base of the statue."
+  },
+  {
+   "x": 5785.8,
+   "y": 2455.8,
+   "place": "Church of the Plague",
+   "d": "Location: Church of Plague"
+  },
+  {
+   "x": 6767.8,
+   "y": 6747.1,
+   "place": "First Church of Marika",
+   "d": "Location: First Church of Marika - at the base of the statue."
+  },
+  {
+   "x": 5949.7,
+   "y": 6109.4,
+   "place": "Church of Repose",
+   "d": "Location: Church of Repose"
+  },
+  {
+   "x": 2961.3,
+   "y": 5977.6,
+   "place": "Second Church of Marika",
+   "d": "Location: In the middle of the Second Church of Marika."
+  },
+  {
+   "x": 2187.5,
+   "y": 5076.8,
+   "place": "Bellum Church",
+   "d": "Location: Bellum Church - at the base of the statue"
+  },
+  {
+   "x": 2511.5,
+   "y": 5123.6,
+   "place": "Church of Inhibition",
+   "d": "Location: Church of Inhibition - At the base of the statue"
+  },
+  {
+   "x": 3208.6,
+   "y": 5772.4,
+   "place": "Stormcaller Church",
+   "d": "Location: At the base of the statue in Stormcaller Church."
+  }
+ ],
+ "memory-stone": [
+  {
+   "x": 4415.7,
+   "y": 1002.7,
+   "place": "Oridys's Rise",
+   "d": "Location: At the very top of the Oridys's Rise lookout tower. You must solve the puzzle to access the tower. Utility: Increases the number of available spell slots."
+  },
+  {
+   "x": 1953.2,
+   "y": 4099.0,
+   "place": "Academy of Raya Lucaria",
+   "d": "Location: Dropped by Red Wolf of Radagon. Utility: Increases the number of available spell slots."
+  },
+  {
+   "x": 1567.2,
+   "y": 3539.7,
+   "place": "Converted Tower",
+   "d": "Location: At the very top of the Converted Tower. Access by solving the Converted Tower Puzzle. Utility: Increases the number of available spell slots."
+  },
+  {
+   "x": 6396.9,
+   "y": 3059.3,
+   "place": "Lenne's Rise",
+   "d": "Location: Located at the top of Lenne's Rise. To access Lenne's Rise, you'll need to enter through a window using the nearby Sprirtspring Jump. Land on the square roof of the building to the east, then drop down on the southern edge of the"
+  },
+  {
+   "x": 1737.9,
+   "y": 5300.6,
+   "place": "Seluvis's Rise",
+   "d": "Location: At the top of Seluvis's Rise. Utility: Increases the number of available spell slots."
+  },
+  {
+   "x": 1820.9,
+   "y": 4709.2,
+   "place": "Tetsu's Rise",
+   "d": "Location: Tetsu's Rise - in the chest at the top of the tower. Utility: Increases the number of available spell slots."
+  },
+  {
+   "x": 2438.7,
+   "y": 6066.6,
+   "place": "Hermit Village",
+   "d": "Location: Dropped by Demi-Human Queen Maggie Utility: Increases the number of available spell slots."
+  }
+ ],
+ "talisman-pouch": [
+  {
+   "x": 3315.3,
+   "y": 2287.2,
+   "place": "Stormhill Shack",
+   "d": "Location: Dropped by Margit, the Fell Omen Utility: Increases the number of talismans you can carry."
+  },
+  {
+   "x": 4364.3,
+   "y": 5425.4,
+   "place": "Leyndell, Royal Capital",
+   "d": "Location: Dropped by Godfrey, First Elden Lord Utility: Increases the number of talismans you can carry."
+  }
+ ],
+ "smithing-stone-miners-bell-bearing": [
+  {
+   "x": 2331.9,
+   "y": 4652.8,
+   "place": "Raya Lucaria Crystal Tunnel",
+   "d": "Location: Dropped by Crystalian (Ringblade). Utility: Unlocks the following items at the Twin Maiden Husks: - Smithing Stone [1] @ 200 - Smithing Stone [2] @ 400 - Glintstone Scrap @ 300"
+  },
+  {
+   "x": 3904.4,
+   "y": 5464.2,
+   "place": "Sealed Tunnel",
+   "d": "Location: In a chest, in a secret area of Sealed Tunnel. Utility: Unlocks the following items at the Twin Maiden Husks: - Smithing Stone [3] @ 600 - Smithing Stone [4] @ 900 - Explosive Stone @ 300"
+  },
+  {
+   "x": 5592.9,
+   "y": 6093.8,
+   "place": "Zamor Ruins",
+   "d": "Location: In a chest, in a cellar of the Zamor Ruins. Utility: Unlocks the following items at the Twin Maiden Husks: - Smithing Stone [5] @ 1,200 - Smithing Stone [6] @ 1,500"
+  },
+  {
+   "x": 8460.4,
+   "y": 4672.1,
+   "place": "Crumbling Farum Azula",
+   "d": "Location: Dropped by Godskin Duo. Utility: Unlocks the following items at the Twin Maiden Husks: - Smithing Stone [7] @ 2,400 - Smithing Stone [8] @ 3,600"
+  }
+ ],
+ "somberstone-miners-bell-bearing": [
+  {
+   "x": 5545.8,
+   "y": 2732.0,
+   "place": "Sellia Crystal Tunnel",
+   "d": "Location: Dropped by Fallingstar Beast. Utility: Unlocks the following items at the Twin Maiden Husks: - Somber Smithing Stone [1] @ 2,000 - Somber Smithing Stone [2] @ 3,000"
+  },
+  {
+   "x": 3396.3,
+   "y": 5987.6,
+   "place": "Altus Tunnel",
+   "d": "Location: Dropped by Crystalian Spear & Crystalian Ringblade. Utility: Unlocks the following items at the Twin Maiden Husks: - Somber Smithing Stone [3] @ 4,000 - Somber Smithing Stone [4] @ 6,000"
+  },
+  {
+   "x": 6751.1,
+   "y": 6804.0,
+   "place": "First Church of Marika",
+   "d": "Location: On a corpse, just north of the First Church of Marika. Utility: Unlocks the following items at the Twin Maiden Husks: - Somber Smithing Stone [5] @ 9,000 - Somber Smithing Stone [6] @ 12,000"
+  },
+  {
+   "x": 8406.7,
+   "y": 4560.3,
+   "place": "Crumbling Farum Azula",
+   "d": "Location: On a corpse, next to the Tempest-Facing Balcony Site of Grace. Utility: Unlocks the following items at the Twin Maiden Husks: - Somber Smithing Stone [7] @ 16,000 - Somber Smithing Stone [8] @ 20,000"
+  },
+  {
+   "x": 8560.5,
+   "y": 4785.6,
+   "place": "Crumbling Farum Azula",
+   "d": "Location: On a corpse, next to an alter at the bottom of the elevator next to Beside the Great Bridge Site of Grace. Utility: Unlocks the following items at the Twin Maiden Husks: - Somber Smithing Stone [9] @ 25,000"
+  }
+ ],
+ "rock-sling": [
+  {
+   "x": 5283.4,
+   "y": 2477.4,
+   "place": "Street of Sages Ruins",
+   "d": "Location: Found in a chest in an underground cellar just north of the Street of Sages Ruins. Spell"
+  }
+ ],
+ "golden-vow-ash-of-war": [
+  {
+   "x": 3831.2,
+   "y": 2567.4,
+   "place": "Deathtouched Catacombs",
+   "d": "Location: Dropped by the Godrick Spear Knight Rider Granted Affinity: Sacred Appliable to: - All melee weapons"
+  }
+ ]
+}

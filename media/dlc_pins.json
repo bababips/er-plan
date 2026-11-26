@@ -1,0 +1,46 @@
+{
+ "two-headed-turtle-talisman": [
+  {
+   "x": 1653.7,
+   "y": 3163.0,
+   "place": "Rivermouth Cave",
+   "d": "On the corpse inside the cave behind the waterfall below, guarded by three spectral worms Effect: Greatly raises stamina recovery speed",
+   "m": "https://media.mapgenie.io/storage/media/5a4aa98a-4c0b-41cd-bab4-5b52c9593968.jpg"
+  }
+ ],
+ "braided-cord-robe": [
+  {
+   "x": 2427.6,
+   "y": 2564.1,
+   "place": "Shadow Keep",
+   "d": "",
+   "m": ""
+  }
+ ],
+ "dryleaf-robe": [
+  {
+   "x": 2785.7,
+   "y": 3370.2,
+   "place": "Recluses' River",
+   "d": "",
+   "m": "https://media.mapgenie.io/storage/media/93f0d3fc-77d8-4d48-b253-0537c324a65e.png"
+  },
+  {
+   "x": 2764.5,
+   "y": 3274.4,
+   "place": "Recluses' River",
+   "d": "On a corpse, at the base of the waterfall",
+   "m": "https://media.mapgenie.io/storage/media/706acd79-8146-4400-86c1-451b597db977.png"
+  }
+ ],
+ "rellanas-armor": [],
+ "thiolliers-garb": [
+  {
+   "x": 1098.4,
+   "y": 3378.0,
+   "place": "Enir-Ilim",
+   "d": "On Thiollier's dead body near the site of grace after progressing his quest and defeating Radahn Consort. Set : - Thiollier's Mask - Thiollier's Garb - Thiollier's Gloves - Thiollier's Trousers",
+   "m": ""
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+
+:root{
+  --bg:#0b0b0c; --sunk:#131315; --line:#26262a; --ink:#f2f2f3; --dim:#8b8b92; --dimmer:#5e5e66;
+}
+*{box-sizing:border-box}
+html{background:var(--bg); overflow-y:scroll; scrollbar-gutter:stable}
+html.locked, html.locked body{overflow:hidden}
+body{margin:0; background:var(--bg); color:var(--ink);
+  font:15px/1.5 "Segoe UI",system-ui,-apple-system,sans-serif;
+  -webkit-user-select:text; user-select:text; -webkit-tap-highlight-color:transparent}
+.bar, .tile, .ctl, .search, .chip, .vchip, .got, .prog, .mark, .mk{-webkit-user-select:none; user-select:none}
+.card .meta, .card .chip, .card figure, .card .got, .card .vstrip, .card .prog{-webkit-user-select:none; user-select:none}
+img,video{-webkit-user-drag:none; user-drag:none; pointer-events:none}
+.wrap{max-width:1120px; margin:0 auto; padding:26px 24px 64px}
+.bar{display:flex; align-items:center; gap:10px; margin:0 0 26px}
+.bar .count{color:var(--dim); font-size:13px}
+.bar .syncst{color:var(--dimmer); font-size:12px}
+.bar .syncst.on::before{content:"●"; margin-right:6px; font-size:9px; vertical-align:1px; color:#8f8f96}
+.bar .spacer{flex:1}
+.bar-btn{font:inherit; font-size:13px; color:#8f8f96; background:none; border:0; padding:4px 0;
+  cursor:pointer; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px}
+.bar-btn:hover{color:var(--ink)}
+.seg{display:flex; border:1px solid var(--line); border-radius:7px; overflow:hidden}
+.seg[hidden]{display:none}
+.seg button{appearance:none; background:transparent; border:0; color:var(--dim);
+  font:inherit; font-size:13px; padding:7px 13px; cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--ink); color:var(--bg)}
+.maplink{display:inline-flex; align-items:center; gap:7px; text-decoration:none; color:var(--ink);
+  font-size:13px; padding:7px 12px; border:1px solid var(--line); border-radius:7px; background:var(--sunk)}
+.maplink:hover{background:#1b1b1f}
+section{margin:0 0 34px}
+h2{font-size:12px; font-weight:600; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--dimmer); margin:0 0 12px}
+section.zsec h2{color:var(--dimmer); font-size:12px; letter-spacing:.14em; margin-bottom:12px}
+.grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(132px,1fr)); gap:10px}
+.tile{appearance:none; background:var(--sunk); border:1px solid var(--line); border-radius:10px;
+  padding:14px 10px 11px; display:flex; flex-direction:column; align-items:center; gap:9px;
+  cursor:pointer; color:inherit; font:inherit; text-align:center; transition:border-color .12s, background .12s}
+.tile:hover{border-color:#3a3a41; background:#17171a}
+.tile:focus-visible{outline:2px solid var(--ink); outline-offset:2px}
+.tile.done{opacity:.34; filter:grayscale(1)}
+.tile.done .tile-name{text-decoration:line-through; text-decoration-thickness:1px}
+.own{margin-left:10px; font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--dim);
+  border:1px solid var(--line); border-radius:5px; padding:2px 7px; vertical-align:middle}
+.card .pinblock{margin:0 0 18px}
+.card .pinblock .pinlabel{margin:0 0 10px}
+.card .pinshot{display:block; margin:0 0 10px}
+.card .pinshot[hidden]{display:none}
+.card .pinshot img{display:block; width:100%; border-radius:8px; border:1px solid #2a2a30}
+.card .ugshots{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:10px 0 2px}
+.card .ugshots img{display:block; width:100%; border-radius:8px; border:1px solid #2a2a30}
+.card .pinlabel{margin:6px 0 0; font-size:12px; letter-spacing:.12em; text-transform:uppercase;
+  color:var(--dim)}
+.card .pinlabel:empty{display:none}
+.card .pinhow{margin:8px 0 0; font-size:13.5px; color:#e8e8ee}
+.card .pinsrc{margin:4px 0 0; font-size:12.5px; color:#8d8d97}
+.card .note{color:#8d8d97; font-size:12.5px}
+/* Карточка, открытая с метки, отвечает на один вопрос: как найти и как зайти.
+   Тест «зачем» для каждого блока (его формулировка, 22.11.2026):
+   кроп карты — человек и так смотрит на карту с этой точкой; строка региона — регион виден
+   на карте; эффект и клип — это про предмет, а не про место; «On the map» — он на карте;
+   слово «PIN» — подпись для нас, а не для него. Остаётся: что ищу, где это, как выглядит
+   место, как войти, отметка. */
+.card.pincard .pincrop, .card.pincard .meta, .card.pincard .desc,
+.card.pincard .shot-wrap, .card.pincard .vstrip, .card.pincard .onmap,
+.card.pincard .hint, .card.pincard .ugshots, .card.pincard .prog{display:none}
+/* имя места: снимок себя не называет, а маршрут называет примету, не точку */
+.card.pincard .pinlabel{display:block; margin:0 0 8px; color:var(--dim); font-size:12px;
+  letter-spacing:.1em; text-transform:uppercase}
+/* карточка, открытая с метки, отвечает про эту метку: строки про остальные точки предмета
+   (подземный перечень, «x из y») в ней не нужны */
+.card.pincard .where > p, .card.pincard .where > span{display:none}
+.card.pincard .pinshot{display:block; margin:18px 0 0}
+.card.pincard .pinshot img{border-radius:10px}
+.card.pincard .pinhow{margin:8px 0 0; font-size:15px; line-height:1.62}
+.qview{padding:6px 0 40px}
+.qlead{margin:8px 0 16px; font-size:14px; color:var(--dim); line-height:1.6; max-width:760px}
+.qwrap{display:flex; flex-direction:column; gap:18px}
+.quest{background:var(--sunk); border:1px solid var(--line); border-radius:14px; padding:20px 22px}
+.quest h3{margin:0; font-size:17px; font-weight:600; letter-spacing:-.01em}
+.quest .qru{margin-left:10px; font-size:12.5px; color:var(--dim); font-weight:400}
+.quest .qstart{margin:10px 0 0; font-size:13.5px; color:#b9b9bf}
+.quest .qwhy{margin:8px 0 0; font-size:13px; color:var(--dim); line-height:1.6}
+.quest .qsteps{margin:12px 0 0; padding-left:20px; font-size:13.5px; color:#b9b9bf; line-height:1.62}
+.quest .qsteps li{margin:0 0 6px}
+.quest .qgrid{margin:16px 0 0; grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.card .pinhow:empty, .card .pinsrc:empty{display:none}
+.card .hint{margin:10px 0 0; padding:10px 12px; border-left:2px solid var(--line); color:var(--dim);
+  font-size:13.5px; line-height:1.62}
+.card .onmap{margin-left:auto; color:var(--dim); font-size:13px; text-decoration:none;
+  border-bottom:1px solid var(--line); padding-bottom:1px}
+.card .onmap:hover{color:var(--ink)}
+.card .hint b{display:block; color:var(--ink); font-size:11px; letter-spacing:.1em; text-transform:uppercase;
+  margin:0 0 5px}
+.tile-ic{width:72px; height:72px; display:block}
+.tile-ic img{width:100%; height:100%; object-fit:contain}
+.tile-name{font-size:12.5px; line-height:1.25; color:#d9d9dc}
+.overlay{position:fixed; inset:0; background:rgba(6,6,7,.82); display:flex; align-items:flex-start;
+  justify-content:center; padding:max(24px,5vh) 24px; z-index:20; overflow:auto}
+.overlay .card{margin:auto}
+.overlay[hidden]{display:none}
+.card{position:relative; width:min(760px,100%); overflow:hidden;
+  background:#101012; border:1px solid var(--line); border-radius:14px}
+
+.card--object .card-body{padding-top:24px}
+.card .shot{display:block; width:100%; aspect-ratio:16/9; object-fit:contain; background:#000}
+.shot-wrap{position:relative}
+.ytshot{display:block; position:relative; width:100%; padding:0; border:0; background:#000; cursor:pointer}
+.ytshot .shot{filter:brightness(.82); transition:filter .15s ease, transform .3s ease}
+.ytshot:hover .shot{filter:brightness(.95)}
+.playbtn{position:absolute; left:50%; top:50%; width:54px; height:54px; margin:-27px 0 0 -27px;
+  border-radius:50%; background:rgba(12,12,14,.72); border:1px solid rgba(255,255,255,.5);
+  color:#fff; display:flex; align-items:center; justify-content:center}
+.ytshot:hover .playbtn{background:rgba(12,12,14,.9); border-color:#fff}
+.ytframe{display:block; width:100%; height:min(272px,32vh); border:0; background:#000}
+.objhead{display:flex; align-items:flex-start; gap:16px; padding:22px 24px 0}
+.objart{flex:0 0 92px; width:92px; height:92px; border-radius:12px; display:flex;
+  align-items:center; justify-content:center;
+  background:radial-gradient(100% 100% at 50% 35%, #1c1c20 0%, #101012 75%)}
+.objart img{width:74px; height:74px; object-fit:contain}
+.objtext{flex:1; min-width:0}
+.card--object .card-body{padding-top:16px}
+.chip{position:absolute; left:14px; bottom:14px; font-size:11px; letter-spacing:.1em;
+  text-transform:uppercase; color:#e6e6e8; background:rgba(10,10,11,.72);
+  border:1px solid rgba(255,255,255,.16); border-radius:6px; padding:5px 9px; pointer-events:none}
+.vstrip{display:flex; flex-wrap:wrap; gap:6px; padding:10px 22px 0}
+.vchip{appearance:none; font:inherit; font-size:11.5px; letter-spacing:.04em; text-transform:uppercase;
+  color:#8f8f96; background:transparent; border:1px solid var(--line); border-radius:6px;
+  padding:5px 9px; cursor:pointer}
+.vchip:hover{color:var(--ink); border-color:#3a3a41}
+.vchip.on{color:var(--bg); background:var(--ink); border-color:var(--ink)}
+.card-body{padding:22px 24px 20px; -webkit-user-select:text; user-select:text}
+.card{-webkit-user-select:text; user-select:text}
+.card p, .card h3, .card .objtext{-webkit-user-select:text; user-select:text}
+.card .meta, .card .chip, .card figure, .card .got, .card .vstrip{-webkit-user-select:none; user-select:none}
+.card h3{margin:0; font-size:21px; font-weight:600; letter-spacing:-.01em}
+.card .meta{margin:8px 0 0; font-size:11.5px; letter-spacing:.09em; color:#7c7c84;
+  text-transform:uppercase; line-height:1.55; white-space:normal; overflow-wrap:anywhere}
+.card .desc{margin:12px 0 0; font-size:14px; color:#b9b9bf}
+.where{margin:16px 0 0; border-top:1px solid var(--line); padding-top:14px}
+.where p{margin:0; font-size:13.5px; line-height:1.62; color:#a9a9b0}
+.pincrop{display:block; margin:0 0 14px}
+.pincrop img{display:block; width:100%; height:172px; object-fit:cover; object-position:center;
+  border-radius:9px}
+.pincrop:hover img{border-color:#3a3a41}
+.pincrop img{display:block; width:100%; height:300px; object-fit:cover; border-radius:8px;
+  border:1px solid var(--line)}
+
+.card-foot{display:flex; align-items:center; gap:9px; margin:18px 0 0}
+.got{appearance:none; font:inherit; font-size:13px; padding:9px 15px; border-radius:8px;
+  display:inline-flex; align-items:center; gap:7px;
+  border:1px solid var(--line); background:var(--sunk); color:var(--ink); cursor:pointer}
+.got:hover{background:#1e1e23; border-color:#3b3b43}
+.got:active{transform:translateY(1px)}
+.got .box{width:15px; height:15px; border-radius:4px; border:1.5px solid #6a6a73;
+  display:flex; align-items:center; justify-content:center; color:transparent}
+.got .box svg{opacity:0}
+.got:hover .box{border-color:#9a9aa2}
+.got.on{background:var(--ink); color:var(--bg); border-color:var(--ink)}
+.got.on .box{border-color:var(--bg); background:transparent; color:var(--bg)}
+.got.on .box svg{opacity:1}
+  padding:3px 0; display:flex; align-items:center; gap:8px; cursor:pointer; text-align:left}
+.pl .box{width:15px; height:15px; border-radius:4px; border:1.5px solid #6a6a73; flex:0 0 auto;
+  display:flex; align-items:center; justify-content:center; color:transparent}
+.pl .box svg{opacity:0}
+.pl:hover .box{border-color:#9a9aa2}
+.pl.on{color:#6f6f77}
+.pl.on .box{background:var(--ink); border-color:var(--ink); color:var(--bg)}
+.pl.on .box svg{opacity:1}
+.watch{display:inline-flex; align-items:center; gap:8px; font-size:13px; padding:8px 14px 8px 11px;
+  border-radius:8px; border:1px solid var(--line); background:var(--sunk); color:#c9c9cf;
+  text-decoration:none}
+.watch:hover{background:#1b1b1f; color:var(--ink)}
+@media (max-width:560px){
+  .wrap{padding:18px 14px 44px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(104px,1fr)); gap:8px}
+  .tile-ic{width:58px; height:58px}
+  .card-body{padding:16px 16px 14px}
+  .bar{flex-wrap:wrap}
+}
