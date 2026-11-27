@@ -6,6 +6,6 @@ Runbook: D:/Work/Obsidian notes/Main vault/Claude projects/Autonomous runs/elden
 Newest first. This is a journal, not a queue: the queue is `TODO.md`, the gate is
 `python build.py && python verify_pins.py && python verify_icons.py`.
 
-No runs yet.
+STATUS: CLOSED — no runs yet.
 
 — Рейна, 27.11.2026
