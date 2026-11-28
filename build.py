@@ -1338,11 +1338,7 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
     mkl.dataset.pin=''; mkl.dataset.sig='';
     fit(); schedule();
   }}
-  // масштаб st.s всегда в координатах полной карты (1 = пиксель исходника 9645)
-  function setLevel(i){{
-    if(i===lv) return;
-    lv=i; apply();
-  }}
+
   // Карта рисуется куском холста размером с экран. Файлы листов не подменяются
   // у картинки в разметке — они просто источники для рисования, и держит их только память.
   var cw=0, ch=0, pics={{}};
@@ -1389,6 +1385,7 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
     raf=requestAnimationFrame(function(){{
       raf=0;
       // масштаб в координатах полной карты: им же меряются смещения пузырьков
+      pickLevelNow();
       var sf=st.s, k=sf*FULL/LV[lv].w;
       var ready=drawMap(k);
       stage.style.transform='translate3d('+st.x+'px,'+st.y+'px,0) scale('+k+')';
@@ -1399,14 +1396,27 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
       if(ready) firstPaint();
     }});
   }}
-  function pickLevel(){{
+  // уровень выбирается тут же, в том же кадре: подробные плитки должны приходить
+  // по ходу приближения, а не одним прыжком после того, как колесо остановилось
+  function pickLevelNow(){{
     var need=st.s*FULL*(window.devicePixelRatio||1), pick=LV.length-1;
     for(var i=0;i<LV.length;i++){{ if(LV[i].w>=need){{ pick=i; break; }} }}
-    setLevel(pick);
+    if(pick!==lv) lv=pick;
+  }}
+  // следующий уровень грузится, пока он ещё не нужен: иначе первый шаг колеса вглубь
+  // ждёт, пока приедут и распакуются новые плитки
+  function prefetchNext(){{
+    var i=lv+1; if(i>=LV.length) return;
+    var L=LV[i], d=window.devicePixelRatio||1, k=st.s*FULL/L.w, step=512*k*d;
+    if(!(step>8)) return;
+    var ox=st.x*d, oy=st.y*d, n=0;
+    var c0=Math.max(0,Math.floor(-ox/step)-1), c1=Math.min(L.cols-1,Math.floor((cv.width-ox)/step)+1);
+    var r0=Math.max(0,Math.floor(-oy/step)-1), r1=Math.min(L.rows-1,Math.floor((cv.height-oy)/step)+1);
+    for(var c=c0;c<=c1;c++) for(var r=r0;r<=r1;r++){{ pic(L.dir+'/'+c+'_'+r+'.webp'); if(++n>40) return; }}
   }}
   var lvT=0;
   function schedule(){{ clearTimeout(lvT); lvT=setTimeout(function(){{
-    pickLevel();
+    prefetchNext();
   }},80); }}
   function fit(){{ var w=hold.clientWidth,h=hold.clientHeight;
     st.s=Math.min(w/FULL,h/W().h); st.x=(w-FULL*st.s)/2; st.y=(h-W().h*st.s)/2;
