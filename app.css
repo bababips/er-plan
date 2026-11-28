@@ -57,6 +57,17 @@ section.zsec h2{color:var(--dimmer); font-size:12px; letter-spacing:.14em; margi
 .card .pinhow{margin:8px 0 0; font-size:13.5px; color:#e8e8ee}
 .card .pinsrc{margin:4px 0 0; font-size:12.5px; color:#8d8d97}
 .card .note{color:#8d8d97; font-size:12.5px}
+/* как добраться: кадр места из гида и ссылка на ту же секунду. Только там, где места на
+   карточке ещё нет — второй кадр того же места дублировал бы первый. */
+.card .clip{margin:16px 0 0}
+.card .clipshot{display:block; line-height:0; border-radius:10px; overflow:hidden; cursor:pointer}
+.card .clipshot img{display:block; width:100%; height:auto}
+.card .clipline{margin:10px 0 0; font-size:13.5px; display:flex; align-items:baseline;
+  gap:10px; flex-wrap:wrap}
+.card .clipline a{color:#e8e8ee; text-decoration:none; border-bottom:1px solid #3a3a44;
+  padding-bottom:1px}
+.card .clipline a:hover{border-bottom-color:#e8e8ee}
+.card .clipsrc{color:#8d8d97; font-size:12.5px}
 /* Карточка, открытая с метки, отвечает на один вопрос: как найти и как зайти.
    Тест «зачем» для каждого блока (его формулировка, 22.11.2026):
    кроп карты — человек и так смотрит на карту с этой точкой; строка региона — регион виден

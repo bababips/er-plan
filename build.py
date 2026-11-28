@@ -21,6 +21,22 @@ SYNC_API = "https://er-plan-sync.eldenringer.workers.dev/api/marks"
 DEFAULT_ROOM = "lantern"
 SYNC_LAYER = os.path.join(HERE, "sync", "sync_layer.js")
 
+# A guide clip per item: a frame of the spot and a link at the second the thing is picked up.
+# The search parts live in videos/ (SPEC.md there); one entry per item, `video: null` is an honest gap.
+VIDEOS = {}
+_vdir = os.path.join(HERE, "videos")
+if os.path.isdir(_vdir):
+    for _name in sorted(os.listdir(_vdir)):
+        if not (_name.startswith("part-") and _name.endswith(".json")):
+            continue
+        try:
+            with open(os.path.join(_vdir, _name), encoding="utf-8") as _f:
+                for _e in json.load(_f):
+                    if _e.get("video"):
+                        VIDEOS[_e["id"]] = _e
+        except Exception as _exc:
+            print("videos: cannot read", _name, _exc)
+
 
 def sync_js():
     # Слой общей комнаты вставляется после форматирования страницы, поэтому
@@ -492,13 +508,35 @@ def main():
         hint = it.get("hint_ru") or ""
         hinttag = f'<p class="hint"><b>Why the pin is here</b>{esc(hint)}</p>' if hint else ""
         where = (f'<div class="where">{maptag}{offhtml}<p>{esc(ru)}</p>{hinttag}</div>') if (ru or maptag or offhtml) else ""
+        # Как добраться: кадр места и ссылка на видео с нужной секунды. Картинка места уже стоит
+        # на карточке — тогда кадр не дублируем, остаётся только ссылка.
+        clip = ""
+        _v = VIDEOS.get(it["id"])
+        if _v:
+            _vv = _v["video"]
+            _t = int(_vv.get("t") or 0)
+            _link = _vv["url"]
+            if _t:
+                _link += ("&" if "?" in _link else "?") + f"t={_t}"
+            _frame = f"media/shots/video/{slug(it['name'])}.jpg"
+            _pictured = ("src=\"media/shots" in maptag) or ("src=\"media/shots" in offhtml)
+            _img = ""
+            if not _pictured and os.path.exists(os.path.join(HERE, _frame)):
+                _img = (f'<a class="clipshot" href="{esc(_link)}" target="_blank" rel="noopener">'
+                        f'<img alt="" loading="lazy" src="{_frame}"></a>')
+            _mm = f"{_t // 60}:{_t % 60:02d}" if _t else ""
+            _cap = "Как добраться — видео" + (f", {_mm}" if _mm else "")
+            _ch = _vv.get("channel") or ""
+            clip = (f'<div class="clip">{_img}<p class="clipline">'
+                    f'<a href="{esc(_link)}" target="_blank" rel="noopener">{_cap}</a>'
+                    + (f'<span class="clipsrc">{esc(_ch)}</span>' if _ch else "") + "</p></div>")
 
         kt = KILLT.get(slug(it["name"]), "")
         killtag = f'<p class="killline">{esc(kt)}</p>' if kt else ""
         if it["media"]:
-            body = head + f'<div class="card-body">{title}{where}{killtag}__FOOT__</div>'
+            body = head + f'<div class="card-body">{title}{where}{clip}{killtag}__FOOT__</div>'
         else:
-            body = f'{head}{title}</div></div><div class="card-body">{where}{killtag}__FOOT__</div>'
+            body = f'{head}{title}</div></div><div class="card-body">{where}{clip}{killtag}__FOOT__</div>'
 
         onmap = ('' if it["id"] in no_pin else
                  f'<a class="onmap" href="map.html?v={stamp}#k{it["id"]}" target="_blank" '
@@ -823,6 +861,17 @@ section.zsec h2{{color:var(--dimmer); font-size:12px; letter-spacing:.14em; marg
 .card .pinhow{{margin:8px 0 0; font-size:13.5px; color:#e8e8ee}}
 .card .pinsrc{{margin:4px 0 0; font-size:12.5px; color:#8d8d97}}
 .card .note{{color:#8d8d97; font-size:12.5px}}
+/* как добраться: кадр места из гида и ссылка на ту же секунду. Только там, где места на
+   карточке ещё нет — второй кадр того же места дублировал бы первый. */
+.card .clip{{margin:16px 0 0}}
+.card .clipshot{{display:block; line-height:0; border-radius:10px; overflow:hidden; cursor:pointer}}
+.card .clipshot img{{display:block; width:100%; height:auto}}
+.card .clipline{{margin:10px 0 0; font-size:13.5px; display:flex; align-items:baseline;
+  gap:10px; flex-wrap:wrap}}
+.card .clipline a{{color:#e8e8ee; text-decoration:none; border-bottom:1px solid #3a3a44;
+  padding-bottom:1px}}
+.card .clipline a:hover{{border-bottom-color:#e8e8ee}}
+.card .clipsrc{{color:#8d8d97; font-size:12.5px}}
 /* Карточка, открытая с метки, отвечает на один вопрос: как найти и как зайти.
    Тест «зачем» для каждого блока (его формулировка, 22.11.2026):
    кроп карты — человек и так смотрит на карту с этой точкой; строка региона — регион виден
@@ -1669,6 +1718,10 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
           // когда она догрузится
           if(mm.sw && mm.sh){{ psi.setAttribute('width',mm.sw); psi.setAttribute('height',mm.sh); }}
           psi.src=mm.s; ps.hidden=false;
+        }} else if(psi && psi.getAttribute('src')){{
+          // у предмета с одной точкой карточка уже несёт кадр этого места: у метки своего файла
+          // может не быть, и снимок пропадал ровно там, где он и нужен, — на карте (28.11.2026)
+          ps.hidden=false;
         }} else {{ ps.hidden=true; }}
       }}
       // «кто должен умереть» — про ЭТУ точку, а не про предмет: у семян это разные случаи

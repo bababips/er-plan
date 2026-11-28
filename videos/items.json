@@ -1,0 +1,415 @@
+[
+ {
+  "id": "c243457",
+  "name": "Great Épée",
+  "kind": "Оружие",
+  "where_en": "Limgrave Acquired from a treasure chest by a tent in a Campsite by some Fallen Ruins east of the Agheel Lake South Site of Grace. It is guarded by two Kaiden Mercenaries and a particularly eagle-eyed Noble Sorcerer.",
+  "where_ru": "Сундук в палатке на стоянке у Руин падших, восточнее благодати «Юг озера Агхил». Охраняют двое наёмников-кайденов и глазастый колдун-дворянин."
+ },
+ {
+  "id": "c522186",
+  "name": "Misericorde",
+  "kind": "Оружие",
+  "where_en": "Stormveil Castle. Corpses in the large armory room, next to the Fortified Manor where the Grafted Scion is; the door needs a Stonesword Key.",
+  "where_ru": "Замок Штормвейл (Stormveil Castle). Трупы в большом оружейном зале рядом с укреплённой усадьбой, где сидит Привитый отпрыск; дверь открывается Ключом-мечом."
+ },
+ {
+  "id": "c150050",
+  "name": "Dark Moon Greatsword",
+  "kind": "Оружие",
+  "where_en": "Cathedral of Manus Celes (Liurnia of the Lakes) Found at the end of Lunar Princess Ranni's questline, in the spot where she sat underneath the Cathedral of Manus Celes, after giving her the Dark Moon Ring.",
+  "where_ru": "Лунный алтарь: собор Манус Целес, вниз по тоннелю от алтаря — там сидит Ранни."
+ },
+ {
+  "id": "c665933",
+  "name": "Repeating Thrust",
+  "kind": "Пепел войны",
+  "where_en": "Dropped by the Night's Cavalry that rides the bridge near Agheel Lake North (Limgrave). Also the default skill of the Rogier's Rapier and the Scorpion's Stinger.",
+  "where_ru": "Выпадает из Ночного кавалериста (Night's Cavalry) на мосту у северного озера Агхил (Agheel Lake North), Лимгрейв. Также это навык по умолчанию у рапиры Роджера (Rogier's Rapier) и жала скорпиона."
+ },
+ {
+  "id": "c977583",
+  "name": "Hoarfrost Stomp",
+  "kind": "Пепел войны",
+  "where_en": "Liurnia of the Lakes. Dropped by an invisible Teardrop Scarab roaming the shallow water southeast of Caria Manor — follow the glowing footprints.",
+  "where_ru": "Лиурния. Выпадает из невидимого жука-слезы, что бродит по мелководью юго-восточнее усадьбы Кария (Caria Manor) — идите по светящимся следам."
+ },
+ {
+  "id": "c762369",
+  "name": "Carian Grandeur",
+  "kind": "Пепел войны",
+  "where_en": "Caria Manor. High above a large stone structure; also the default skill of the Carian Knight's Sword.",
+  "where_ru": "Усадьба Кария (Caria Manor). Высоко над большой каменной конструкцией. Также навык по умолчанию у меча карийского рыцаря."
+ },
+ {
+  "id": "c92909",
+  "name": "Carian Retaliation",
+  "kind": "Пепел войны",
+  "where_en": "Sold by Preceptor Seluvis at Seluvis' Rise for 9000 runes; after his death, from Seluvis's Bell Bearing.",
+  "where_ru": "Продаёт наставник Селувис (Seluvis) в своей башне за 9000 рун; после его смерти — из его колокольного камня."
+ },
+ {
+  "id": "c421174",
+  "name": "Magic Glintblade",
+  "kind": "Колдунство",
+  "where_en": "Equipped: A starting spell for the Prisoner origin. Purchase: Liurnia of the Lakes / Roundtable Hold Sold for 3,000 Runes by Miriel, Pastor of Vows.",
+  "where_ru": "Стартовое заклинание происхождения «Узник». Покупка: Лиурния / Круглый стол (Roundtable Hold) — 3000 рун у Мириэля, пастора обетов."
+ },
+ {
+  "id": "c671325",
+  "name": "Terra Magica",
+  "kind": "Колдунство",
+  "where_en": "Academy Crystal Cave After defeating the boss, there is an elevator that leads up to the bell tower of the Academy of Raya Lucaria. Ascend the stairs and the spell will be inside a chest.",
+  "where_ru": "Хрустальная пещера Академии (Academy Crystal Cave). После босса лифт поднимает к колокольне Академии Райя Лукария; поднимитесь по лестнице — заклинание в сундуке."
+ },
+ {
+  "id": "c582217",
+  "name": "Thops's Barrier",
+  "kind": "Колдунство",
+  "where_en": "/ Loot: Academy of Raya Lucaria Acquired from the body of Thops located outside the Schoolhouse Classroom after giving him the spare Academy Glintstone Key.",
+  "where_ru": "Академия Райя Лукария: на теле Топса за столом у комнаты с благодатью «Класс-аудитория»."
+ },
+ {
+  "id": "c363898",
+  "name": "Carian Piercer",
+  "kind": "Колдунство",
+  "where_en": "Liurnia of the Lakes Acquired from felling a Scarab in Caria Manor, located in the lowermost courtyard full of fingercreepers northeast of Main Caria Manor Gate, near a crystal formation.",
+  "where_ru": "Лиурния. Выпадает из жука в усадьбе Кария (Caria Manor) — в самом нижнем дворе, полном пальцекрадов, северо-восточнее главных ворот, рядом с кристаллами."
+ },
+ {
+  "id": "c358176",
+  "name": "Glintstone Icecrag",
+  "kind": "Колдунство",
+  "where_en": "Liurnia of the Lakes / Roundtable Hold Sold for 7,500 Runes by Preceptor Seluvis.",
+  "where_ru": "Лиурния / Круглый стол. 7500 рун у наставника Селувиса (Seluvis)."
+ },
+ {
+  "id": "c649881",
+  "name": "Loretta's Greatbow",
+  "kind": "Колдунство",
+  "where_en": "Liurnia of the Lakes Acquired from defeating the apparition of Royal Knight Loretta guarding the Royal Moongazing Grounds of Caria Manor.",
+  "where_ru": "Лиурния. Выпадает за победу над призраком королевского рыцаря Лоретты (Loretta), что охраняет Королевскую площадку лунных наблюдений в усадьбе Кария."
+ },
+ {
+  "id": "c495444",
+  "name": "Eternal Darkness",
+  "kind": "Колдунство",
+  "where_en": "Caelid Acquired from a corpse inside the Swamp Lookout Tower, guarded by a Bloodhound Knight.",
+  "where_ru": "Кейлид. Труп внутри Смотровой башни болота (Swamp Lookout Tower); охраняет рыцарь-ищейка."
+ },
+ {
+  "id": "c549690",
+  "name": "Meteorite Staff",
+  "kind": "Посох",
+  "where_en": "Caelid Found inside a broken tower with Miranda Sprouts in the southwestern part of Street of Sages Ruins, in the northwestern corner of the Swamp of Aeonia.",
+  "where_ru": "Кейлид. В разрушенной башне с ростками Миранды в юго-западной части Руин улицы мудрецов (Street of Sages Ruins), на северо-западе болота Эонии."
+ },
+ {
+  "id": "c140722",
+  "name": "Academy Glintstone Staff",
+  "kind": "Посох",
+  "where_en": "Liurnia of the Lakes Dropped by Thops, either by killing him in the Church of Irith or upon finishing his questline, inside the Academy of Raya Lucaria just before the Schoolhouse Classroom site of grace.",
+  "where_ru": "Лиурния. Выпадает из Топса (Thops) — либо убейте его в церкви Ирит, либо завершите его квест: тело в Академии, перед благодатью у класса-аудитории."
+ },
+ {
+  "id": "c467650",
+  "name": "Azur's Glintstone Staff",
+  "kind": "Посох",
+  "where_en": "Liurnia of the Lakes Found in a secluded room on the highest level of the Church of the Cuckoo, accessed via the rooftops of the Academy of Raya Lucaria.",
+  "where_ru": "Лиурния. Отдельная комната на верхнем уровне церкви Кукушки (Church of the Cuckoo); попасть туда можно по крышам Академии Райя Лукария."
+ },
+ {
+  "id": "c365417",
+  "name": "Carian Regal Scepter",
+  "kind": "Посох",
+  "where_en": "Roundtable Hold Trade the Remembrance of the Full Moon Queen, gained by defeating Rennala, Queen of the Full Moon, with Finger Reader Enia.",
+  "where_ru": "Круглый стол (Roundtable Hold). Обменяйте Воспоминание королевы полной луны (за победу над Ренналой) у чтицы пальцев Энии."
+ },
+ {
+  "id": "c813463",
+  "name": "Green Turtle Talisman",
+  "kind": "Талисман",
+  "where_en": "Summonwater Village (Limgrave) Obtained from a chest in the cellar of Summonwater Village, in northern Limgrave.",
+  "where_ru": "Деревня Саммонуотер (Summonwater Village), север Лимгрейва. Сундук в подвале."
+ },
+ {
+  "id": "c529209",
+  "name": "Graven-School Talisman",
+  "kind": "Талисман",
+  "where_en": "Academy of Raya Lucaria (Liurnia of the Lakes) Obtained from a large pile of crystals in Raya Lucaria Academy.",
+  "where_ru": "Академия Райя Лукария (Academy of Raya Lucaria), Лиурния. Лежит в большой куче кристаллов."
+ },
+ {
+  "id": "c886120",
+  "name": "Radagon Icon",
+  "kind": "Талисман",
+  "where_en": "Obtained from a chest in Raya Lucaria Academy in central Liurnia of the Lakes. From Debate Parlor, head out into the courtyard, and right around the building.",
+  "where_ru": "Академия Райя Лукария, Лиурния. Сундук: из Зала дебатов (Debate Parlor) выйдите во двор и обойдите здание справа."
+ },
+ {
+  "id": "c9439",
+  "name": "Godfrey Icon",
+  "kind": "Талисман",
+  "where_en": "Altus Plateau Obtained from the Golden Lineage Evergaol in southern Altus Plateau, by defeating Godefroy the Grafted.",
+  "where_ru": "Плато Альтус. Вечная темница Золотой линии (Golden Lineage Evergaol) на юге плато — за победу над Годефроем Привитым."
+ },
+ {
+  "id": "c558180",
+  "name": "Graven-Mass Talisman",
+  "kind": "Талисман",
+  "where_en": "Albinauric Rise (Consecrated Snowfield) Obtained from a chest atop the Albinauric Rise.",
+  "where_ru": "Башня альбинавриков (Albinauric Rise), Освящённое снежное поле. Сундук на вершине башни."
+ },
+ {
+  "id": "c941507",
+  "name": "Dragoncrest Greatshield Talisman",
+  "kind": "Талисман",
+  "where_en": "Drainage Channel (Elphael, Brace of the Haligtree) Obtained from inside a chest.",
+  "where_ru": "Дренажный канал (Drainage Channel), Эльфаэль, опора Халигтри. Лежит в сундуке."
+ },
+ {
+  "id": "c637557",
+  "name": "Two-Headed Turtle Talisman",
+  "kind": "Талисман",
+  "where_en": "Rivermouth Cave (Gravesite Plain) Found inside a cave beneath a waterfall guarded by enemies just east of Rivermouth Cave.",
+  "where_ru": "Пещера устья реки (Rivermouth Cave), Равнина курганов. В пещере под водопадом восточнее входа, охраняется врагами."
+ },
+ {
+  "id": "c651388",
+  "name": "Flask of Wondrous Physick",
+  "kind": "Предмет",
+  "where_en": "Found in a basin in the Third Church of Marika, together with one of the two Crimson Crystal Tears. If it hasn't been acquired before defeating two Shardbearers it can instead be bought from the Twin Maiden Husks for 500 Runes.",
+  "where_ru": "Чаша в Третьей церкви Марики (Third Church of Marika) вместе с одной из двух багровых кристальных слёз. Если не забрать её до победы над двумя носителями осколков, продаётся у Двух дев-оболочек за 500 рун."
+ },
+ {
+  "id": "c746214",
+  "name": "Greenburst Crystal Tear",
+  "kind": "Слеза",
+  "where_en": "Minor Erdtree (Caelid) (Caelid) Dropped by the Putrid Avatar at the north-western Minor Erdtree in Caelid, near the Smoldering Church where you fight Anastasia, Tarnished-Eater and along with the Flame-Shrouding Cracked Tear.",
+  "where_ru": "Малый Эрдтри (Minor Erdtree), Кейлид, северо-западный. Выпадает из гниющего аватара у Тлеющей церкви, где вы сражаетесь с Анастасией; вместе с треснувшей слезой пламени."
+ },
+ {
+  "id": "c495565",
+  "name": "Magic-Shrouding Cracked Tear",
+  "kind": "Слеза",
+  "where_en": "Minor Erdtree (Liurnia of the Lakes) Dropped by one of the two Erdtree Avatars in Liurnia of the Lakes, specifically the one found at the northeastern Minor Erdtree, alongside the Lightning-Shrouding Cracked Tear and Holy-Shrouding Cracked Tear.",
+  "where_ru": "Малый Эрдтри (Minor Erdtree), Лиурния, северо-восточный. Выпадает из одного из двух аватаров Эрдтри — того, что у северо-восточного древа, вместе со слезами молнии и святого покрова."
+ },
+ {
+  "id": "c999053",
+  "name": "Azur's Glintstone Robe",
+  "kind": "Броня",
+  "where_en": "Complete Sellen 's questline, then return to the spot where you found Azur on Mt. Gelmir to loot the Azur armor set.",
+  "where_ru": "Гора Гелмир, за деревней Отшельников: там, где сидит первый колдун Азур."
+ },
+ {
+  "id": "c912944",
+  "name": "Black Knife Armor",
+  "kind": "Броня",
+  "where_en": "The entire set can be found on a corpse under the stairway in Ordina, Liturgical Town located in Consecrated Snowfield.",
+  "where_ru": "Весь комплект лежит на трупе под лестницей в Ордине, город литургии (Ordina, Liturgical Town), Освящённое снежное поле."
+ },
+ {
+  "id": "c722726",
+  "name": "Blue Silver Mail Armor",
+  "kind": "Броня",
+  "where_en": "Albinauric Wolfback Archer enemies.",
+  "where_ru": "Выпадает из альбинаврических лучников на волках (Albinauric Wolfback Archer)."
+ },
+ {
+  "id": "c882640",
+  "name": "Braided Cord Robe",
+  "kind": "Броня",
+  "where_en": "from the vengeful Hornsent at either of the following locations: Shadow Keep - If the player chooses to assist Leda in vanquishing him.",
+  "where_ru": "Теневая крепость, Земли теней: падает с мстительного Рогатого при выборе помощи Леде."
+ },
+ {
+  "id": "c79503",
+  "name": "Carian Knight Armor",
+  "kind": "Броня",
+  "where_en": "Can be found in front of a tombstone near the rotating lift inside Raya Lucaria.",
+  "where_ru": "Перед надгробием у вращающегося лифта внутри Райя Лукария."
+ },
+ {
+  "id": "c825552",
+  "name": "Dryleaf Robe",
+  "kind": "Броня",
+  "where_en": "Recluses' River (Scadu Altus) Located at the bottom of a waterfall north of the Recluses' River Downstream Site of Grace, just before the river forks in two different directions.",
+  "where_ru": "Река отшельников (Recluses' River), Скаду Альтус. На дне водопада севернее благодати «Низовье реки отшельников», перед развилкой реки."
+ },
+ {
+  "id": "c42941",
+  "name": "Fia's Robe",
+  "kind": "Броня",
+  "where_en": "Dropped by Fia if you complete her questline and give the Twinned armor to D (NPC) 's twin brother.",
+  "where_ru": "Глубины Глубоких корней: на теле Фии после сна смертного одра."
+ },
+ {
+  "id": "c960326",
+  "name": "Fingerprint Armor",
+  "kind": "Броня",
+  "where_en": "Received after defeating Roundtable Knight Vyke inside the Lord Contender's Evergaol located on Mountaintops of the Giants.",
+  "where_ru": "За победу над рыцарем Круглого стола Вайком (Vyke) в Вечной темнице претендента (Lord Contender's Evergaol), Горы великанов."
+ },
+ {
+  "id": "c88821",
+  "name": "Gravekeeper Cloak",
+  "kind": "Броня",
+  "where_en": "Can only be obtained as a rare drop from Duelist-type enemies in Leyndell, Royal Capital and Altus Plateau. Note that you can not farm the duelist enemies in Leyndell after defeating Maliketh, they won't spawn at the colosseum anymore.",
+  "where_ru": "Только редкое выпадение из дуэлянтов в Лейнделле и на плато Альтус. В Лейнделле они перестают появляться у колизея после победы над Маликетом."
+ },
+ {
+  "id": "c848362",
+  "name": "Greathood",
+  "kind": "Броня",
+  "where_en": "Having seen \"Sorcerer\" Painting is required in order to get that item. Found on the ground after reaching the place that is depicted in the painting, on a bridge west of Mountaintops of the Giants.",
+  "where_ru": "Нужно сначала увидеть картину «Колдун» (Sorcerer). Предмет лежит на земле в месте, изображённом на картине — на мосту западнее Гор великанов."
+ },
+ {
+  "id": "c296527",
+  "name": "Lazuli Robe",
+  "kind": "Броня",
+  "where_en": "Lazuli Sorcerer enemies that wear it.",
+  "where_ru": "Выпадает из колдунов-лазуритов (Lazuli Sorcerer), которые её носят."
+ },
+ {
+  "id": "c914312",
+  "name": "Lord of Blood's Robe",
+  "kind": "Броня",
+  "where_en": "Can be bought from Finger Reader Enia at Roundtable Hold after defeating Mohg, Lord of Blood.",
+  "where_ru": "Продаёт чтица пальцев Эния на Круглом столе после победы над Могом, повелителем крови."
+ },
+ {
+  "id": "c845901",
+  "name": "Lusat's Glintstone Crown",
+  "kind": "Броня",
+  "where_en": "Sellia Hideaway Caelid Can be found on Lusat's body along with the rest of the set, in a pit near the end of the area, after Sellen's questline has been completed.",
+  "where_ru": "Убежище Селлии, Кейлид: на теле Лузата, в яме ближе к концу локации."
+ },
+ {
+  "id": "c695662",
+  "name": "Lusat's Robe",
+  "kind": "Броня",
+  "where_en": "Complete Sellen 's questline, then return to the spot where you found Lusat in the Sellia Hideaway cave to loot the Lusat armor set.",
+  "where_ru": "Убежище Селлии, Кейлид: на теле Лузата, в яме ближе к концу локации."
+ },
+ {
+  "id": "c136410",
+  "name": "Navy Hood",
+  "kind": "Броня",
+  "where_en": "East Windmill Pasture (Altus Plateau) Found on one of the corpses near the East Windmill Pasture.",
+  "where_ru": "Восточное пастбище ветряной мельницы (East Windmill Pasture), плато Альтус. На одном из трупов рядом."
+ },
+ {
+  "id": "c621758",
+  "name": "Preceptor's Big Hat",
+  "kind": "Броня",
+  "where_en": "Seluvis's Rise (Liurnia of the Lakes) Found on Seluvis's body after giving Ranni the Witch the Fingerslayer Blade.",
+  "where_ru": "Башня Селувиса, Лиурния: на теле самого Селувиса."
+ },
+ {
+  "id": "c966576",
+  "name": "Raya Lucarian Robe",
+  "kind": "Броня",
+  "where_en": "Raya Lucarian Sorcerer enemies.",
+  "where_ru": "Выпадает из колдунов Райя Лукария (Raya Lucarian Sorcerer)."
+ },
+ {
+  "id": "c567986",
+  "name": "Rellana's Armor",
+  "kind": "Броня",
+  "where_en": "Roundtable Hold Can be bought for 15000 from Enia, after defeating Rellana, Twin Moon Knight.",
+  "where_ru": "Круглый стол. 15000 рун у Энии после победы над Релланой, рыцарем двойной луны."
+ },
+ {
+  "id": "c668079",
+  "name": "Ruler's Robe",
+  "kind": "Броня",
+  "where_en": "Found on a corpse on a broken caravan near the Abandoned Coffin site of grace in Altus Plateau.",
+  "where_ru": "Труп у сломанного каравана возле благодати «Заброшенный гроб» (Abandoned Coffin), плато Альтус."
+ },
+ {
+  "id": "c350095",
+  "name": "Spellblade's Pointed Hat",
+  "kind": "Броня",
+  "where_en": "Dropped by Sorcerer Rogier at the end of his questline.",
+  "where_ru": "Круглый стол: на теле Роджера, в его комнате."
+ },
+ {
+  "id": "c569538",
+  "name": "Thiollier's Garb",
+  "kind": "Броня",
+  "where_en": "& Loot: Enir-Ilim Recovered from Thiollier 's body at the end of his questline.",
+  "where_ru": "Энир-Илим: на теле Тиолье после двух последних боёв."
+ },
+ {
+  "id": "c900001",
+  "name": "Golden Seed",
+  "kind": "Essentials",
+  "where_en": "Stormhill Shack (Limgrave), on the road beyond Stormgate",
+  "where_ru": "Семя золотого дерева: +1 заряд фляги."
+ },
+ {
+  "id": "c900002",
+  "name": "Sacred Tear",
+  "kind": "Essentials",
+  "where_en": "Third Church of Marika (Limgrave)",
+  "where_ru": "Слеза священного дерева: +1 к силе фляги, всего двенадцать. Каждая лежит в церкви — под землёй их не бывает."
+ },
+ {
+  "id": "c900003",
+  "name": "Memory Stone",
+  "kind": "Essentials",
+  "where_en": "Oridys's Rise (Weeping Peninsula), chest at the top of the tower",
+  "where_ru": "Камень памяти: +1 слот для заклинаний, всего восемь. Все лежат в башнях, сундук на самом верху."
+ },
+ {
+  "id": "c900004",
+  "name": "Talisman Pouch",
+  "kind": "Essentials",
+  "where_en": "Stormveil Castle (Limgrave), dropped by Margit the Fell Omen",
+  "where_ru": "Мешочек для талисманов: +1 слот, всего три. Маргит в замке Штормвейл, Эния после двух полубогов, Годфри в Лейнделле."
+ },
+ {
+  "id": "c900005",
+  "name": "Smithing-Stone Miner's Bell Bearing",
+  "kind": "Essentials",
+  "where_en": "Raya Lucaria Crystal Tunnel (Liurnia of the Lakes), northeastern part of the lake",
+  "where_ru": "Колокольные обвязки рудокопа — открывают у Двойных дев покупку камней ковки. Первая лежит в кристальном тоннеле Академии в Лиурнии, вторая — в Запечатанном тоннеле к северу от столицы, третья — в подвале руин Замор, четвёртая падает с Близнецов-кожи в Разрушенном Фарум Азула."
+ },
+ {
+  "id": "c900006",
+  "name": "Somberstone Miner's Bell Bearing",
+  "kind": "Essentials",
+  "where_en": "Sellia Crystal Tunnel (Caelid), dropped by the Fallingstar Beast",
+  "where_ru": "Обвязки рудокопа для тёмных камней: первый тоннель Селлии в Целиде (падает с падающего зверя), второй — тоннель Альтуса, третий — Первая церковь Марики на Вершине великанов, четвёртый и пятый — Фарум Азула."
+ },
+ {
+  "id": "c900007",
+  "name": "Rock Sling",
+  "kind": "Колдунство",
+  "where_en": "Street of Sages Ruins (Caelid), chest at the top of the ruins",
+  "where_ru": "Гравитационное заклинание, которым бьют по площади: три камня летят вперёд и в стороны. Сундук наверху руин Улицы мудрецов в Целиде — там же, где лежит метеоритный посох."
+ },
+ {
+  "id": "c970001",
+  "name": "Golden Vow (Ash of War)",
+  "kind": "Пепел войны",
+  "where_en": "Limgrave. Dropped by the Godrick Spear Knight Rider, the mounted knight patrolling the road north of the Gatefront Ruins.",
+  "where_ru": "Пепел войны «Золотой обет»: навык поднимает оружие и даёт прибавку к атаке и защите — тебе и всем союзникам рядом. Стоит 40 единиц фокуса, веры не требует. Вешается на любое оружие ближнего боя и меняет его свойство на святое."
+ },
+ {
+  "id": "c901001",
+  "name": "Spectral Steed Regalia: Carian Silver",
+  "kind": "Скакун",
+  "where_en": "Ranni's Rise (Liurnia): chest in the main downstairs room, next to the site of grace. Reaching the rise requires defeating Royal Knight Loretta in Caria Manor.",
+  "where_ru": "Башня Ранни (Ranni's Rise), север Лиурнии: сундук в главном зале на нижнем этаже, вплотную к благодати. Войти можно после Лоретты в поместье Кария."
+ },
+ {
+  "id": "c901002",
+  "name": "Spectral Steed Regalia: Funereal Night",
+  "kind": "Скакун",
+  "where_en": "Altus Plateau, southeast of the Hermit Merchant's Shack site of grace: follow the road southeast to the sword war memorial on the cliff edge; the item lies by a small sword just off the left side of it.",
+  "where_ru": "Плато Альтус, юго-восточнее благодати «Лачуга отшельника-торговца» (Hermit Merchant's Shack): идти по дороге на юго-восток до мемориала с мечом на краю обрыва — скин лежит у малого меча слева от него."
+ }
+]

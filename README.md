@@ -967,3 +967,39 @@ frames, re-derive crops, build contact sheets) where nothing needs taste — onl
 - **The check is the verifier and my eyes, never the report.** `verify_pins.py` and `verify_icons.py` exist
   for this: a sub's claim about 40 frames is worth nothing until the checker is green and the sheet has
   been looked at.
+
+## The card answers «где это» twice: a frame and a video (28.11.2026)
+
+Vlad, on the Academy Glintstone Staff card: «Нет возможности найти скриншот показывающий где он? Инфы
+мало пока что, мне сразу хочется название в гугле вбить, а так быть не должно. Надо объяснить где
+именно он сидит, желательно со скриншотом его местоположения, + прикрепить ссылку на видео с ютуба
+где рассказывают как его найти. И так у всех подобных айтемов должно быть.»
+
+Two faults sat behind that card. First, when a mark had no verified place photo the card hid the whole
+`.pinshot` — even though the item's own card carries the one verified picture of its single point. The
+clone now keeps that picture (`build.py`, the `openCard` pin block): the map card lost the frame exactly
+where it was needed. Second, where no honest photo exists at all, the card had nothing to show and the
+only way to answer was to leave the page.
+
+Now every item carries a clip block: a frame of the spot and a link to the guide that shows it, opening
+at the frame's own second — the picture and the link show the same moment.
+
+- `videos/items.json` — the 59 items that need this (name, kind, the English and Russian `where` line).
+- `video_pick.py search` — one guide per item from a YouTube search, scored by title match (typos
+  tolerated), `location` wording and shortness; a compilation or a boss fight loses.
+- `video_pick.py frames` — six candidate frames per item, cut by ffmpeg at fixed fractions of the run.
+- `video_frames.py` — the frame at the chosen second goes to `media/shots/video/<slug>.jpg`;
+  `videos/part-auto.json` holds url, second, title, channel, duration.
+- `verify_videos.py` — every link answers through oEmbed, the stored title still matches, the second is
+  inside the video, and a frame that is almost black is refused.
+
+The volume is scripted, the verdict is not: the candidate frames were reviewed as contact sheets, six
+items per sheet at 260 px, and the choice of frame was made by eye. A frame that showed an inventory, a
+map, a corpse-run caption or a boss was refused — **51 of 59 cards carry a frame, 8 keep only the link**, and
+that is a stated gap, not a hidden one. Multi-point items (Golden Seed, Sacred Tear, Memory Stone,
+Talisman Pouch, both Miner's Bell Bearings) get no frame on purpose: any single seed spot would claim to
+be *the* spot and lie about the other twenty-four.
+
+**The sub pilot was stopped.** Four items in thirty-five minutes, no timestamp proof — the search is
+mechanical and cheap, so it went into the script; the eye, which is what decides whether a frame is
+honest, cannot be delegated to a worker that cannot see the result at card size.
