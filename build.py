@@ -204,9 +204,9 @@ QUEST_OF = {name: q for q in QUESTS for name in q["items"]}
 _plan_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "plan.json")
 PLAN = json.load(open(_plan_path, encoding="utf-8")) if os.path.exists(_plan_path) else {}
 
-SECTIONS = [("essence", "Essentials"), ("weapon", "Weapons"), ("ash", "Ashes of War"), ("sorcery", "Sorceries"),
-            ("talisman", "Talismans"), ("flask", "Flask"),
-            ("tear", "Crystal Tears"), ("armor", "Armor"), ("steed", "Steed")]
+SECTIONS = [("weapon", "Weapons"), ("ash", "Ashes of War"), ("sorcery", "Sorceries"),
+            ("talisman", "Talismans"), ("flask", "Flask"), ("tear", "Crystal Tears"),
+            ("armor", "Armor"), ("steed", "Steed"), ("essence", "Essentials")]
 
 KIND2SEC = {"Essentials": "essence", "Оружие": "weapon", "Пепел войны": "ash", "Колдунство": "sorcery", "Посох": "weapon",
             "Талисман": "talisman", "Предмет": "flask", "Слеза": "tear", "Броня": "armor",
@@ -584,7 +584,8 @@ def main():
                        + "".join(blocks) + "</div></div>")
     type_sections = []
     for sid, title in SECTIONS:
-        # Essentials идут первыми: фляги важнее всего, квесты — сразу за ними
+        # Essentials — в самом низу списка (его слова, 28.11.2026): это не то, что он ищет,
+        # когда открывает страницу, а то, что дособирается по ходу
         if sid in by_type:
             group = sorted(by_type[sid], key=lambda i: i["order"])
             type_sections.append(section(sid, title, group))
