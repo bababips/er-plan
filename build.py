@@ -669,6 +669,14 @@ def main():
             if t:
                 m["aq"] = {"k": rec.get("k"), "s": rec.get("sign", "skull"), "t": t}
     markers_json = json.dumps(mk, ensure_ascii=False)
+    # листы карты нарезаны на плитки 512 px: браузеру незачем поднимать в память
+    # восьмидесятимегапиксельную текстуру, чтобы показать один экран
+    tiles_path = os.path.join(HERE, "media", "tiles", "manifest.json")
+    if not os.path.exists(tiles_path):
+        raise SystemExit("нет нарезки карты: запусти python tiles.py (одна папка media/tiles на оба листа)")
+    with open(tiles_path, encoding="utf-8") as fh:
+        tiles = json.load(fh)
+    tiles_json = json.dumps(tiles, ensure_ascii=False)
     # почему у предмета нет метки: under (подземье), offsheet (Круглого стола и Мохгвина
     # нет на листе) или none (причина не названа — это ошибка, её ловит verify_pins.py)
     reason = {}
@@ -1141,7 +1149,9 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
 .hold{{position:fixed; inset:0; overflow:hidden; cursor:grab; touch-action:none}}
 .hold.dragging{{cursor:grabbing}}
 .stage{{position:absolute; top:0; left:0; transform-origin:0 0; will-change:transform}}
-.stage img{{display:block; height:auto; pointer-events:none}}
+/* Карта рисуется на холсте размером с экран, а не масштабируется как картинка:
+   браузеру больше не надо пересчитывать пиксели гигантского листа при каждом движении. */
+#mapcv{{position:absolute; top:0; left:0; width:100%; height:100%; display:block}}
 .mkl{{position:absolute; inset:0; pointer-events:none; visibility:hidden}}
 .mkl.ready{{visibility:visible}}
 /* Метки живут внутри того же слоя, что и карта: панорама — одна трансформация слоя,
@@ -1223,7 +1233,7 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
   <button class="bar-btn" type="button" id="exp">Save</button>
   <label class="bar-btn" for="imp">Load</label><input id="imp" type="file" accept=".json,application/json" hidden>
   <a href="index.html?v={stamp}">← Items</a></div>
-<div class="hold" id="hold"><div class="stage" id="stage"><img id="mapimg" alt="" src="media/maps/worldmap.webp"><div class="mkl" id="mkl"></div></div></div>
+<div class="hold" id="hold"><canvas id="mapcv"></canvas><div class="stage" id="stage"><div class="mkl" id="mkl"></div></div></div>
 <div class="overlay" id="ov" hidden></div>
 <div id="cards" hidden>""" + cards + f"""</div>
 <div class="layers"><button type="button" class="laybtn on" data-w="0">The Lands Between</button><button
@@ -1311,32 +1321,67 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
       p.classList.toggle('on', c>=need);
     }});
   }}
-  var hold=document.getElementById('hold'), stage=document.getElementById('stage'), img=document.getElementById('mapimg'),
-      mkl=document.getElementById('mkl');
+  var hold=document.getElementById('hold'), stage=document.getElementById('stage'), mkl=document.getElementById('mkl'),
+      cv=document.getElementById('mapcv'), cx=cv.getContext('2d',{{alpha:false}});
   var st={{x:0,y:0,s:0.3}};
   // три уровня одной карты: издалека лёгкая, вблизи подробная
   // два листа: 0 — Междуземье, 1 — Земли теней. У каждого свои размеры и свои уменьшенные копии
-  var WORLDS=[{{w:9645,h:9119,lv:[{{w:2411,src:'media/maps/world-2411.webp'}},
-                                 {{w:4823,src:'media/maps/world-4823.webp'}},
-                                 {{w:9645,src:'media/maps/worldmap.webp'}}]}},
-              {{w:4879,h:5940,lv:[{{w:1219,src:'media/maps/dlc-1219.webp'}},
-                                 {{w:2439,src:'media/maps/dlc-2439.webp'}},
-                                 {{w:4879,src:'media/maps/realm-of-shadow.webp'}}]}}];
+  var TILEM={tiles_json};
+  var WORLDS=[{{w:TILEM.world[0].w, h:TILEM.world[0].h, lv:TILEM.world}},
+              {{w:TILEM.dlc[0].w, h:TILEM.dlc[0].h, lv:TILEM.dlc}}];
   var cur=0, LV=WORLDS[0].lv, lv=0, FULL=WORLDS[0].w;
   function W(){{ return WORLDS[cur]; }}
   function setWorld(i){{
     if(i===cur) return;
-    cur=i; LV=WORLDS[i].lv; lv=0;
-    img.width=LV[0].w; img.src=LV[0].src; FULL=WORLDS[i].w;
+    cur=i; LV=WORLDS[i].lv; lv=0; FULL=WORLDS[i].w;
     document.querySelectorAll('.laybtn').forEach(function(b){{ b.classList.toggle('on', +b.dataset.w===cur); }});
     mkl.dataset.pin=''; mkl.dataset.sig='';
     fit(); schedule();
   }}
-  img.width=LV[0].w;
   // масштаб st.s всегда в координатах полной карты (1 = пиксель исходника 9645)
   function setLevel(i){{
     if(i===lv) return;
-    lv=i; img.width=LV[i].w; img.src=LV[i].src; apply();
+    lv=i; apply();
+  }}
+  // Карта рисуется куском холста размером с экран. Файлы листов не подменяются
+  // у картинки в разметке — они просто источники для рисования, и держит их только память.
+  var cw=0, ch=0, pics={{}};
+  function pic(src){{
+    var im=pics[src];
+    if(!im){{
+      im=new Image();
+      im.onload=function(){{ apply(); }};
+      im.src=src; pics[src]=im;
+    }}
+    return im;
+  }}
+  function sizeCv(){{
+    var d=window.devicePixelRatio||1, w=hold.clientWidth, h=hold.clientHeight;
+    var nw=Math.round(w*d), nh=Math.round(h*d);
+    if(nw!==cv.width || nh!==cv.height){{ cv.width=nw; cv.height=nh; }}
+    cw=w; ch=h;
+  }}
+  // Рисуем только те плитки, что попали в кадр, плюс по одной в запас со всех сторон,
+  // чтобы при сдвиге не появлялась пустота. Границы плиток округляются одной и той же
+  // формулой — поэтому между ними нет щелей.
+  var TILE=512;
+  function drawMap(k){{
+    sizeCv();
+    cx.setTransform(1,0,0,1,0,0);
+    cx.fillStyle='#0b0b0c'; cx.fillRect(0,0,cv.width,cv.height);
+    var L=LV[lv], d=window.devicePixelRatio||1, step=TILE*k*d;
+    if(!(step>0)) return false;
+    var ox=st.x*d, oy=st.y*d;
+    var c0=Math.max(0, Math.floor(-ox/step)-1), c1=Math.min(L.cols-1, Math.floor((cv.width-ox)/step)+1);
+    var r0=Math.max(0, Math.floor(-oy/step)-1), r1=Math.min(L.rows-1, Math.floor((cv.height-oy)/step)+1);
+    for(var c=c0;c<=c1;c++) for(var r=r0;r<=r1;r++){{
+      var im=pic(L.dir+'/'+c+'_'+r+'.webp');
+      if(!im.complete || !im.naturalWidth) continue;
+      var x0=Math.round(ox+c*step), y0=Math.round(oy+r*step);
+      var x1=Math.round(ox+(c+1)*step), y1=Math.round(oy+(r+1)*step);
+      cx.drawImage(im, x0, y0, x1-x0, y1-y0);
+    }}
+    return true;
   }}
   var raf=0, mkey='';
   function apply(){{
@@ -1345,11 +1390,13 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
       raf=0;
       // масштаб в координатах полной карты: им же меряются смещения пузырьков
       var sf=st.s, k=sf*FULL/LV[lv].w;
+      var ready=drawMap(k);
       stage.style.transform='translate3d('+st.x+'px,'+st.y+'px,0) scale('+k+')';
       // метки внутри слоя двигаются вместе с картой, поэтому на панораме их не трогаем:
       // пересчёт нужен только когда меняется масштаб, уровень картинки или лист
       var key=Math.round(sf*4000)+':'+lv+':'+cur;
       if(key!==mkey){{ mkey=key; placeMarkers(k, sf); }}
+      if(ready) firstPaint();
     }});
   }}
   function pickLevel(){{
@@ -1613,17 +1660,19 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
     if(!h) return false;
     var m=MK.filter(function(x){{return x.id.slice(1)===h;}})[0];
     if(!m) return false;
-    var iw=img.naturalWidth||W().w, ih=img.naturalHeight||W().h;
+    var iw=W().w, ih=W().h;
     st.s=1.1;
     st.x=-(m.x/100)*iw*st.s+window.innerWidth/2;
     st.y=-(m.y/100)*ih*st.s+window.innerHeight/2;
-    apply(); return true;
+    apply(); schedule(); return true;
   }}
-  // подгрузка другого уровня — не повод сбрасывать вид: fit только на первом кадре
+  // первый кадр: как только лист нарисован, ставим вид — fit или точку из ссылки
   var firstLoad=true;
-  function onLoad(){{ if(!firstLoad){{ apply(); return; }} firstLoad=false; if(!focusHash()) fit(); }}
-  img.addEventListener('load', onLoad);
-  if(img.complete){{ onLoad(); }} else setTimeout(onLoad,300);
+  function firstPaint(){{
+    if(!firstLoad) return;
+    firstLoad=false;
+    if(!focusHash()) fit();
+  }}
   // поиск: имя предмета или место, клик ведёт к метке и открывает карточку
   var q=document.getElementById('q'), qres=document.getElementById('qres'), qsel=0;
   function qnorm(t){{
@@ -1674,7 +1723,7 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
     st.s=Math.max(st.s,1.1);
     st.x=-(m.x/100)*FULL*st.s+window.innerWidth/2;
     st.y=-(m.y/100)*W().h*st.s+window.innerHeight/2;
-    apply();
+    apply(); schedule();
     // поиск — это «покажи, где», а не «открой»: карточку человек откроет сам, если захочет
     MK.forEach(function(x){{ if(x.b) x.b.classList.remove('hit'); }});
     if(m.b){{ m.b.classList.add('hit'); setTimeout(function(){{ m.b.classList.remove('hit'); }},1600); }}
@@ -1712,6 +1761,7 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
     }});
   }});
   window.addEventListener('resize',fit);
+  apply();
 }})();
 </script>
 </body>

@@ -1,0 +1,48 @@
+{
+ "world": [
+  {
+   "w": 2411,
+   "h": 2280,
+   "cols": 5,
+   "rows": 5,
+   "dir": "media/tiles/world/2411"
+  },
+  {
+   "w": 4823,
+   "h": 4560,
+   "cols": 10,
+   "rows": 9,
+   "dir": "media/tiles/world/4823"
+  },
+  {
+   "w": 9645,
+   "h": 9119,
+   "cols": 19,
+   "rows": 18,
+   "dir": "media/tiles/world/9645"
+  }
+ ],
+ "dlc": [
+  {
+   "w": 1219,
+   "h": 1484,
+   "cols": 3,
+   "rows": 3,
+   "dir": "media/tiles/dlc/1219"
+  },
+  {
+   "w": 2439,
+   "h": 2969,
+   "cols": 5,
+   "rows": 6,
+   "dir": "media/tiles/dlc/2439"
+  },
+  {
+   "w": 4879,
+   "h": 5940,
+   "cols": 10,
+   "rows": 12,
+   "dir": "media/tiles/dlc/4879"
+  }
+ ]
+}

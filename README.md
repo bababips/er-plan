@@ -782,6 +782,11 @@ Repository `bababips/er-plan`, the **personal** GitHub account — the work acco
 used here, and the repository carries its own local git identity because the machine-wide one is the work
 one. Pages is free because the repository is public.
 
+The map sheet is drawn into a canvas from 512 px tiles (`python tiles.py` writes `media/tiles/` and its
+manifest). A single 9645 x 9119 texture meant uploading 352 MB to move it one screen; tiles make a
+frame a dozen small blits. Rebuilding the tiles is required after any change to the sheet files themselves,
+and `build.py` stops with that sentence when the manifest is missing.
+
 Both machines open the same link with a room code — `…?room=lantern` — and marks travel between them.
 The room code is written into this public repository, so it is a bucket name and never a secret: it
 used to be `412`, the co-op password, and was renamed on 28.11.2026 for exactly that reason.
