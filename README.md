@@ -92,20 +92,19 @@ its stage). That is the design, not a duplicate bug: dedupe by `data-card` gives
 (wheel, drag, +/−/Fit). One marker per item that has coordinates; a marker opens its card; collected
 markers dim. No second state: the same `localStorage` flag drives tiles, cards and markers.
 
-## Build tab: the plan, not the collection (28.11.2026)
+## The plan is data, not a tab (28.11.2026, corrected the same day)
 
-The fourth tab holds Vlad's build — an ice battle mage on Intelligence: stance break, Frostbite,
-criticals, crowd control, and cover for Zhenya in co-op. It is **data**, not markup: `plan.json`
-carries the concept, the groups of rows and the research list; `build.py` renders it, `icons.py`
-reads the same file to fetch an icon for a row that has no catalogue card.
+Vlad's build — an ice battle mage on Intelligence: stance break, Frostbite, criticals, crowd control
+and cover for Zhenya in co-op — lives in `plan.json` as **data**: the concept, the groups of rows and
+the research list. Two states, and the difference is the whole point: **в билде** — decided;
+**кандидат** — something to test, never an obligation. Mechanics and numbers there are unverified on
+purpose (Frostbite on criticals, the stance bonus of the Stonebarb Cracked Tear, FP returned per
+critical) and the research list says so; a candidate moves into the build only on his word.
 
-Two states, and the difference is the whole point: **в билде** — decided; **кандидат** — something to
-test, never an obligation. Mechanics and numbers on that tab are unverified on purpose (Frostbite on
-criticals, the stance bonus of the Stonebarb Cracked Tear, FP returned per critical), and the research
-list under the rows says so. A candidate moves into the build only on his word.
-
-A plan row that has a catalogue card opens that card: one truth about an item, not two. A row that has
-none is plain text — the plan does not grow the collection.
+A fourth "Build" tab was built on top of that data, and removed the same day: he had asked for the new
+items to be added to the page and the map he already had — a separate plan view was my invention, not
+his request. The data stays, the tab does not, and the site keeps exactly two surfaces: the catalogue
+and the map.
 
 Icons for plan-only items live in `media/plan_icons/` with their own `SOURCES.json`: they are not
 catalogue items, so they get no marker on the map. `verify_icons.py` checks both folders — own file,

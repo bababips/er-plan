@@ -212,53 +212,6 @@ def esc(t):
     return html.escape(t or "")
 
 
-def plan_icon(name):
-    """Иконка пункта плана: сначала каталог, потом папка плана — та же картинка, что у плитки."""
-    sl = slug(name)
-    for sub in ("icons", "plan_icons"):
-        rel = "media/%s/%s.png" % (sub, sl)
-        if os.path.exists(os.path.join(HERE, rel)):
-            return rel
-    return ""
-
-
-def plan_view(by_name):
-    """Вкладка плана: концепция, строки «что берём» и «что проверить».
-
-    Строка, у которой есть карточка в каталоге, открывает её: план ведёт к той же карточке,
-    что и плитка, а не заводит вторую правду о предмете.
-    """
-    if not PLAN.get("groups"):
-        return ""
-    def row(r):
-        it = by_name.get(r["name"])
-        tag = "button" if it else "div"
-        attrs = ' type="button" data-card="k%s"' % it["id"] if it else ""
-        ic = plan_icon(r["name"])
-        icon = ('<span class="pic"><img alt="" src="%s" loading="lazy" decoding="async"></span>' % ic
-                if ic else '<span class="pic"></span>')
-        state = "в билде" if r.get("state") == "in" else "кандидат"
-        note = r.get("note") or ""
-        return ('<li><%s class="prow"%s>%s<span class="pbody"><span class="pname">%s</span>'
-                '<span class="pnote">%s</span></span><span class="pstate">%s</span></%s></li>'
-                % (tag, attrs, icon, esc(r["name"]), esc(note), state, tag))
-    groups = "".join('<section class="pgroup"><h2>%s</h2><ul class="prows">%s</ul></section>'
-                     % (esc(g["title"]), "".join(row(r) for r in g["rows"]))
-                     for g in PLAN["groups"] if g.get("rows"))
-    rs = PLAN.get("research") or {}
-    research = ""
-    if rs.get("items"):
-        research = ('<section class="pgroup presearch"><h2>%s</h2><ul class="plist">%s</ul>%s</section>'
-                    % (esc(rs.get("title") or "Что проверить"),
-                       "".join("<li>%s</li>" % esc(x) for x in rs["items"]),
-                       '<p class="pfoot">%s</p>' % esc(rs["note"]) if rs.get("note") else ""))
-    head = '<div class="phead"><h1 class="ptitle">%s</h1>%s</div>%s' % (
-        esc(PLAN.get("title") or ""),
-        '<span class="psub">%s</span>' % esc(PLAN["sub"]) if PLAN.get("sub") else "",
-        '<p class="plead">%s</p>' % esc(PLAN["lead"]) if PLAN.get("lead") else "")
-    return '<div class="pview">%s<div class="pwrap">%s%s</div></div>' % (head, groups, research)
-
-
 _SHOT_WH = {}
 
 
@@ -591,7 +544,6 @@ def main():
                        'Меток на карте у них нет и не будет: на карте только то, что можно прийти '
                        'и взять.</p><div class="qwrap">'
                        + "".join(blocks) + "</div></div>")
-    plan_html = plan_view(by_name)
     type_sections = []
     for sid, title in SECTIONS:
         # Essentials идут первыми: фляги важнее всего, квесты — сразу за ними
@@ -1041,7 +993,6 @@ button.prow:focus-visible{{outline:2px solid var(--ink); outline-offset:2px}}
       <button type="button" data-sort="order" aria-pressed="true">Order</button>
       <button type="button" data-sort="zone" aria-pressed="false">By stage</button>
       <button type="button" data-sort="quest" aria-pressed="false">Quests</button>
-      <button type="button" data-sort="plan" aria-pressed="false">Build</button>
     </div>
     <a class="maplink" href="map.html?v={stamp}" target="_blank" rel="noopener">Map
       <svg viewBox="0 0 14 14" width="12" height="12" aria-hidden="true"><path d="M3.5 10.5L10.5 3.5M5 3.5h5.5V9" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -1050,7 +1001,6 @@ button.prow:focus-visible{{outline:2px solid var(--ink); outline-offset:2px}}
   <div id="typeView">{"".join(type_sections)}</div>
   <div id="zoneView" hidden>{"".join(zone_sections)}</div>
   <div id="questView" hidden>{quests_html}</div>
-  <div id="planView" hidden>{plan_html}</div>
 </div>
 <div class="overlay" id="ov" hidden></div>
 <div id="cards" hidden>{cards}</div>
@@ -1213,11 +1163,10 @@ button.prow:focus-visible{{outline:2px solid var(--ink); outline-offset:2px}}
       b.setAttribute('aria-pressed','true');
       // «order» — это обычный вид по типам, а не пятый режим
       var m=b.dataset.sort;
-      mode = m==='zone' ? 'zone' : (m==='quest' ? 'quest' : (m==='plan' ? 'plan' : 'type'));
+      mode = m==='zone' ? 'zone' : (m==='quest' ? 'quest' : 'type');
       document.getElementById('typeView').hidden=mode!=='type';
       document.getElementById('zoneView').hidden=mode!=='zone';
       document.getElementById('questView').hidden=mode!=='quest';
-      document.getElementById('planView').hidden=mode!=='plan';
       var os=document.getElementById('orderSeg'); if(os) os.hidden=mode!=='zone';
       window.scrollTo(0,0);
     }});
