@@ -1,0 +1,197 @@
+{
+ "title": "Ледяной боевой маг",
+ "sub": "Intelligence",
+ "lead": "Сбивает стойку, копит обморожение, добивает критами и прикрывает Женю в кооперативе. Всё ниже — план, а не обязательство: строки с пометкой «кандидат» ждут проверки.",
+ "groups": [
+  {
+   "id": "weapon",
+   "title": "Оружие",
+   "rows": [
+    {
+     "name": "Claymore",
+     "state": "in",
+     "note": "Cold · Repeating Thrust. Основное оружие."
+    },
+    {
+     "name": "Great Épée",
+     "state": "in",
+     "note": "Cold · Repeating Thrust. Альтернатива ради колющего мувсета."
+    },
+    {
+     "name": "Knight's Greatsword",
+     "state": "in",
+     "note": "Magic · Carian Grandeur; в DLC пепел меняется на Carian Sovereignty."
+    },
+    {
+     "name": "Dark Moon Greatsword",
+     "state": "in",
+     "note": "Меч Ранни. Получить и встроить в билд."
+    },
+    {
+     "name": "Milady",
+     "state": "cand",
+     "note": "DLC. Возможная замена Claymore: Cold · Repeating Thrust."
+    }
+   ]
+  },
+  {
+   "id": "staff",
+   "title": "Посохи",
+   "rows": [
+    {
+     "name": "Meteorite Staff",
+     "state": "in",
+     "note": "Начало. Останется в сумке ради гравитационной магии."
+    },
+    {
+     "name": "Academy Glintstone Staff",
+     "state": "in",
+     "note": "Середина прохождения."
+    },
+    {
+     "name": "Carian Regal Scepter",
+     "state": "in",
+     "note": "Поздняя игра."
+    },
+    {
+     "name": "Azur's Glintstone Staff",
+     "state": "cand",
+     "note": "Скорость каста."
+    },
+    {
+     "name": "Carian Glintstone Staff",
+     "state": "cand",
+     "note": "Усиление карианских мечевых заклинаний."
+    }
+   ]
+  },
+  {
+   "id": "spell",
+   "title": "Заклинания",
+   "rows": [
+    {
+     "name": "Rock Sling",
+     "state": "in",
+     "note": "Сбивает стойку на расстоянии."
+    },
+    {
+     "name": "Greatblade Phalanx",
+     "state": "in",
+     "note": "Готовит слом стойки заранее."
+    },
+    {
+     "name": "Glintstone Icecrag",
+     "state": "in",
+     "note": "Обморожение на расстоянии. Сам стоит в списке на замену."
+    },
+    {
+     "name": "Carian Piercer",
+     "state": "cand",
+     "note": "Самозащита, опрокидывает."
+    },
+    {
+     "name": "Gavel of Haima",
+     "state": "cand",
+     "note": "Ближний контроль."
+    },
+    {
+     "name": "Cannon of Haima",
+     "state": "cand",
+     "note": "Контроль группы противников."
+    },
+    {
+     "name": "Adula's Moonblade",
+     "state": "cand",
+     "note": "Размашистая ледяная атака."
+    },
+    {
+     "name": "Ranni's Dark Moon",
+     "state": "cand",
+     "note": "Обморожение и снижение сопротивления магии."
+    },
+    {
+     "name": "Zamor Ice Storm",
+     "state": "cand",
+     "note": "Обмораживает вокруг."
+    },
+    {
+     "name": "Meteorite",
+     "state": "cand",
+     "note": "Против крупных целей."
+    },
+    {
+     "name": "Meteorite of Astel",
+     "state": "cand",
+     "note": "Против крупных боссов."
+    },
+    {
+     "name": "Shard Spiral",
+     "state": "cand",
+     "note": "Против крупных боссов."
+    },
+    {
+     "name": "Gravity Well",
+     "state": "cand",
+     "note": "Управление позицией противников."
+    },
+    {
+     "name": "Eternal Darkness",
+     "state": "cand",
+     "note": "Против вражеской магии."
+    },
+    {
+     "name": "Gravitational Missile",
+     "state": "cand",
+     "note": "DLC."
+    },
+    {
+     "name": "Blades of Stone",
+     "state": "cand",
+     "note": "DLC."
+    },
+    {
+     "name": "Rellana's Twin Moons",
+     "state": "cand",
+     "note": "DLC."
+    }
+   ]
+  },
+  {
+   "id": "charm",
+   "title": "Талисманы и расходники",
+   "rows": [
+    {
+     "name": "Assassin's Cerulean Dagger",
+     "state": "in",
+     "note": "Восстанавливает FP за критические атаки."
+    },
+    {
+     "name": "Stonebarb Cracked Tear",
+     "state": "in",
+     "note": "Усиливает урон по стойке."
+    },
+    {
+     "name": "Golden Vow (Ash of War)",
+     "state": "in",
+     "note": "Групповой бафф, сейчас записан как пепел войны."
+    },
+    {
+     "name": "Lost Ashes of War",
+     "state": "in",
+     "note": "Дублирует Repeating Thrust."
+    }
+   ]
+  }
+ ],
+ "research": {
+  "title": "Что проверить",
+  "items": [
+   "Чем заменить Rock Sling и Glintstone Icecrag — что сильнее и в каких ситуациях.",
+   "Какие заклинания закрывают слабости основных инструментов.",
+   "Обморожение на критах и порядок расчёта, когда статус срабатывает.",
+   "Как именно Dark Moon Greatsword встаёт в общий план.",
+   "Синергии: слом стойки, обморожение, криты, возврат FP, игра в группе."
+  ],
+  "note": "Механики и числа здесь не проверены — это вопросы, а не выводы."
+ }
+}

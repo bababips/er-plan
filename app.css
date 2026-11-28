@@ -86,6 +86,31 @@ section.zsec h2{color:var(--dimmer); font-size:12px; letter-spacing:.14em; margi
 .quest .qsteps{margin:12px 0 0; padding-left:20px; font-size:13.5px; color:#b9b9bf; line-height:1.62}
 .quest .qsteps li{margin:0 0 6px}
 .quest .qgrid{margin:16px 0 0; grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+/* вкладка плана сборки: строки «что берём» и «что проверить» */
+.pview{padding:6px 0 48px; max-width:780px}
+.phead{display:flex; align-items:baseline; gap:12px; margin:0 0 10px}
+.phead .ptitle{margin:0; font-size:22px; font-weight:600; letter-spacing:-.01em; color:#ececf0}
+.phead .psub{font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--dim)}
+.plead{margin:0 0 28px; font-size:14px; color:var(--dim); line-height:1.62; max-width:640px}
+.pwrap{display:flex; flex-direction:column; gap:26px}
+.pgroup{margin:0}
+.pgroup h2{margin:0 0 10px}
+.prows{list-style:none; margin:0; padding:0; border-top:1px solid var(--line)}
+.prows li{border-bottom:1px solid var(--line)}
+.prow{display:flex; align-items:center; gap:14px; width:100%; padding:9px 2px; background:none; border:0; font:inherit; color:inherit; text-align:left}
+button.prow{cursor:pointer; text-decoration:none}
+button.prow:hover .pname{color:#fff}
+button.prow:focus-visible{outline:2px solid var(--ink); outline-offset:2px}
+.prow .pic{display:block; width:44px; height:44px; flex:0 0 44px}
+.prow .pic img{width:44px; height:44px; object-fit:contain; display:block; transform:scale(1.24)}
+.prow .pbody{display:flex; flex-direction:column; gap:2px; min-width:0; flex:1}
+.prow .pname{font-size:14px; color:#dcdce0}
+.prow .pnote{font-size:12.5px; color:var(--dim); line-height:1.45}
+.prow .pstate{font-size:10.5px; letter-spacing:.09em; text-transform:uppercase; color:#7d7d86; flex:0 0 auto}
+.prow.s-in .pstate{color:#c9c9cf}
+.presearch .plist{margin:0; padding-left:18px; font-size:13.5px; color:#b9b9bf; line-height:1.7}
+.presearch .plist li{margin:0 0 6px}
+.pfoot{margin:12px 0 0; font-size:12.5px; color:var(--dimmer)}
 .card .pinhow:empty, .card .pinsrc:empty{display:none}
 .card .hint{margin:10px 0 0; padding:10px 12px; border-left:2px solid var(--line); color:var(--dim);
   font-size:13.5px; line-height:1.62}

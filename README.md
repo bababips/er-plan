@@ -65,7 +65,10 @@ Run `verify_pins.py` after **any** change to points, crops, zoom or the item lis
 
 Refetch one clip: `python fetch_media.py <slug>`.
 
-## Two views
+## Views: items, map, quests, build
+
+The bar switches four views: **Order / By stage** (the item tiles), **Quests** (quest-gated items, one
+card each) and **Build** (the plan — see the section below).
 
 **Items** — tiles grouped by type or by region, ordered by availability / type / importance.
 Both groupings are always present, so **one item appears twice** on the page (once in its type, once in
@@ -73,6 +76,29 @@ its stage). That is the design, not a duplicate bug: dedupe by `data-card` gives
 **Map** — the full Lands Between (4000 px wide, from the same wiki map file), pannable and zoomable
 (wheel, drag, +/−/Fit). One marker per item that has coordinates; a marker opens its card; collected
 markers dim. No second state: the same `localStorage` flag drives tiles, cards and markers.
+
+## Build tab: the plan, not the collection (28.11.2026)
+
+The fourth tab holds Vlad's build — an ice battle mage on Intelligence: stance break, Frostbite,
+criticals, crowd control, and cover for Zhenya in co-op. It is **data**, not markup: `plan.json`
+carries the concept, the groups of rows and the research list; `build.py` renders it, `icons.py`
+reads the same file to fetch an icon for a row that has no catalogue card.
+
+Two states, and the difference is the whole point: **в билде** — decided; **кандидат** — something to
+test, never an obligation. Mechanics and numbers on that tab are unverified on purpose (Frostbite on
+criticals, the stance bonus of the Stonebarb Cracked Tear, FP returned per critical), and the research
+list under the rows says so. A candidate moves into the build only on his word.
+
+A plan row that has a catalogue card opens that card: one truth about an item, not two. A row that has
+none is plain text — the plan does not grow the collection.
+
+Icons for plan-only items live in `media/plan_icons/` with their own `SOURCES.json`: they are not
+catalogue items, so they get no marker on the map. `verify_icons.py` checks both folders — own file,
+recorded origin, no shared art, no orphans.
+
+**`app.css` is generated.** The stylesheet lives inside `build.py` (`css_source`, doubled braces);
+a hand edit of `app.css` is gone at the next build. Learned the hard way: the plan rows rendered
+unstyled twice before the source was found.
 
 ## The card, top to bottom
 

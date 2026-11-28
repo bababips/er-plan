@@ -24,6 +24,8 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 ICONS = os.path.join(HERE, "media", "icons")
 SOURCES = os.path.join(ICONS, "SOURCES.json")
+PLAN_ICONS = os.path.join(HERE, "media", "plan_icons")
+PLAN_SOURCES = os.path.join(PLAN_ICONS, "SOURCES.json")
 API = "https://eldenring.wiki.gg/api.php?"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                     "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
@@ -152,6 +154,45 @@ def main():
         time.sleep(0.2)
     json.dump(src, open(SOURCES, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
     print(f"иконок: скачано {made}, уже было {skipped}, не нашлось {failed}; записей о источнике: {len(src)}")
+
+    # Пункты плана сборки (plan.json) — отдельная папка: в каталоге их нет, метки на карте
+    # им не положено, но иконка на странице плана нужна та же, что у плитки.
+    plan_path = os.path.join(HERE, "plan.json")
+    plan = json.load(open(plan_path, encoding="utf-8")) if os.path.exists(plan_path) else {}
+    pnames = [r["name"] for g in plan.get("groups", []) for r in g.get("rows", [])]
+    psrc = json.load(open(PLAN_SOURCES, encoding="utf-8")) if os.path.exists(PLAN_SOURCES) else {}
+    os.makedirs(PLAN_ICONS, exist_ok=True)
+    pmade = pskipped = pfailed = 0
+    for name in pnames:
+        sl = slug(name)
+        if os.path.exists(os.path.join(ICONS, sl + ".png")):
+            continue                    # у предмета есть карточка — иконка уже своя
+        if only and sl not in only:
+            continue
+        dst = os.path.join(PLAN_ICONS, sl + ".png")
+        if not force and os.path.exists(dst) and psrc.get(sl, {}).get("item") == name:
+            pskipped += 1
+            continue
+        title, generic, why = find_icon_file(name)
+        if not title:
+            pfailed += 1
+            print("  нет иконки для плана:", name, "—", why)
+            continue
+        info = api(titles=title, prop="imageinfo", iiprop="url")["query"]["pages"]
+        url = list(info.values())[0]["imageinfo"][0]["url"]
+        im = fetch(url)
+        if im.size != (SIZE, SIZE):
+            im = im.resize((SIZE, SIZE), Image.LANCZOS)
+        im.save(dst, "PNG", optimize=True)
+        psrc[sl] = {"item": name, "file": title, "url": url}
+        if generic:
+            psrc[sl]["generic"] = True
+        pmade += 1
+        print("  иконка плана:", name, "←", title)
+        time.sleep(0.2)
+    if pmade or os.path.exists(PLAN_SOURCES):
+        json.dump(psrc, open(PLAN_SOURCES, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+    print(f"иконок плана: скачано {pmade}, уже было {pskipped}, не нашлось {pfailed}")
 
 
 if __name__ == "__main__":

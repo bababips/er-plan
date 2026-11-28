@@ -21,6 +21,9 @@ import unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 ICONS = os.path.join(HERE, "media", "icons")
 SOURCES = os.path.join(ICONS, "SOURCES.json")
+PLAN = os.path.join(HERE, "plan.json")
+PLAN_ICONS = os.path.join(HERE, "media", "plan_icons")
+PLAN_SOURCES = os.path.join(PLAN_ICONS, "SOURCES.json")
 
 
 def slug(n):
@@ -39,6 +42,7 @@ def norm(s):
 def main():
     items = json.load(open(os.path.join(HERE, "er_items.json"), encoding="utf-8"))
     src = json.load(open(SOURCES, encoding="utf-8")) if os.path.exists(SOURCES) else {}
+    plan = json.load(open(PLAN, encoding="utf-8")) if os.path.exists(PLAN) else {}
     bad, warn = [], []
     seen = {}
 
@@ -71,8 +75,41 @@ def main():
     for o in orphans:
         bad.append((o, "файл иконки, за которым нет предмета"))
 
+    # Пункты плана сборки: у них своя папка, потому что в каталоге их нет и метки на карте
+    # им не положено. Правило то же: файл без записанного происхождения — ошибка.
+    plan_names = [r["name"] for g in plan.get("groups", []) for r in g.get("rows", [])]
+    pslugs = {slug(n) for n in plan_names if slug(n) not in slugs}
+    psrc = json.load(open(PLAN_SOURCES, encoding="utf-8")) if os.path.exists(PLAN_SOURCES) else {}
+    for n in plan_names:
+        sl = slug(n)
+        if sl in slugs:
+            continue
+        p = os.path.join(PLAN_ICONS, sl + ".png")
+        if not os.path.exists(p):
+            bad.append((n, "нет иконки пункта плана media/plan_icons/%s.png" % sl))
+            continue
+        rec = psrc.get(sl)
+        if not rec:
+            bad.append((n, "у иконки пункта плана нет записи о происхождении"))
+            continue
+        if rec.get("item") != n:
+            bad.append((n, "иконка пункта плана записана на другой предмет: %r" % rec.get("item")))
+        fname = rec.get("file", "")
+        if not rec.get("generic") and norm(n) not in norm(fname.replace("File:", "")):
+            bad.append((n, "файл иконки не называет предмет: %r" % fname))
+        h = hashlib.md5(open(p, "rb").read()).hexdigest()
+        if h in seen:
+            bad.append((n, "та же самая иконка, что у %r" % seen[h]))
+        seen.setdefault(h, n)
+    porphans = sorted(f[:-4] for f in os.listdir(PLAN_ICONS)
+                      if f.endswith(".png") and not f.startswith("_") and f[:-4] not in pslugs)
+    for o in porphans:
+        bad.append((o, "файл в папке плана, за которым нет пункта"))
+
     print("иконок проверено: %d | записей о происхождении: %d | лишних файлов: %d"
           % (len(items), len(src), len(orphans)))
+    print("пунктов плана с иконками: %d | записей: %d | лишних файлов: %d"
+          % (len(pslugs), len(psrc), len(porphans)))
     for name, why in bad:
         print("ОШИБКА:", name, "—", why)
     for name, why in warn[:10]:
