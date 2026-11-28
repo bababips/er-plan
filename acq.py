@@ -27,6 +27,10 @@ OUT = os.path.join(HERE, "media", "acq.json")
 
 SEED_ALT = "Семян на карте 35, а нужно 30 — это можно пропустить."
 STONE_ALT = "Камней памяти на карте семь — можно взять другие."
+SMITH_ALT = ("Всего таких обвязок четыре, по одной на каждый уровень камней ковки — "
+             "нужны все, одна другую не заменяет.")
+SOMBER_ALT = ("Всего таких обвязок пять, по одной на каждый уровень тёмных камней — "
+              "нужны все, одна другую не заменяет.")
 
 # --- предмет целиком -------------------------------------------------------
 ITEMS = {
@@ -49,10 +53,12 @@ ITEMS = {
     "braided-cord-robe": ("boss", "мстительный Рогатый у Шэдоу-Кип", {
         "alt": "Есть выбор стороны: поможешь Леде — Рогатый нападает; встанешь за него — "
                "одеяние не выпадет вовсе."}),
+    # обвязки не взаимозаменяемы: каждая открывает свой уровень камней у близнецов-дев,
+    # поэтому «можно не брать» — неправда, и знак у них черепок, а не вопрос
     "smithing-stone-miners-bell-bearing": ("boss", "кристаллит в тоннеле Райя Лукария", {
-        "alt": "Таких обвязок на карте четыре — эту можно не брать."}),
+        "note": SMITH_ALT}),
     "somberstone-miners-bell-bearing": ("boss", "падающий зверь в тоннеле Селлии", {
-        "alt": "Таких обвязок на карте пять — эту можно не брать."}),
+        "note": SOMBER_ALT}),
     "lord-of-bloods-robe": ("shop", "Эния за поминание Мога"),
     "rellanas-armor": ("shop", "Эния за 15 000 рун после Релланы"),
     "carian-regal-scepter": ("shop", "Эния за поминание Ренналы"),
@@ -79,10 +85,11 @@ POINTS = {
     "memory-stone@Hermit Village": ("boss", "королева полулюдей в деревне отшельников", {"alt": STONE_ALT}),
     "talisman-pouch@Stormhill Shack": ("boss", "Маргит, падший предвестник"),
     "talisman-pouch@Leyndell, Royal Capital": ("boss", "Годфри, первый эльденский лорд"),
-    "smithing-stone-miners-bell-bearing@Raya Lucaria Crystal Tunnel": ("boss", "кристаллический клинок-кольцо", {"alt": "Таких обвязок на карте четыре — эту можно не брать."}),
-    "smithing-stone-miners-bell-bearing@Crumbling Farum Azula": ("boss", "дуэт божественных кож", {"alt": "Таких обвязок на карте четыре — эту можно не брать."}),
-    "somberstone-miners-bell-bearing@Sellia Crystal Tunnel": ("boss", "падающий зверь", {"alt": "Таких обвязок на карте пять — эту можно не брать."}),
-    "somberstone-miners-bell-bearing@Altus Tunnel": ("boss", "кристаллические копьё и клинок-кольцо", {"alt": "Таких обвязок на карте пять — эту можно не брать."}),
+    # источник у этих точек уже назван в строке маршрута — второй раз его не повторяем
+    "smithing-stone-miners-bell-bearing@Raya Lucaria Crystal Tunnel": ("boss", "", {"note": SMITH_ALT}),
+    "smithing-stone-miners-bell-bearing@Crumbling Farum Azula": ("boss", "", {"note": SMITH_ALT}),
+    "somberstone-miners-bell-bearing@Sellia Crystal Tunnel": ("boss", "", {"note": SOMBER_ALT}),
+    "somberstone-miners-bell-bearing@Altus Tunnel": ("boss", "", {"note": SOMBER_ALT}),
     "sacred-tear@Stormcaller Church": ("corpse", "", {"note": "У подножия статуи — просто лежит."}),
 }
 

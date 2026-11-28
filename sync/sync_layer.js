@@ -7,12 +7,16 @@
     var API = '__SYNC_API__';
     var DEFAULT_ROOM = '__DEFAULT_ROOM__';
     var RAW = localStorage.setItem.bind(localStorage);
+    // код комнаты, под которым страницу открывали раньше; ведёт в ту же комнату, что и все,
+    // иначе два открытых адреса копят две разные истории отметок
+    var ALIAS = { '412': 'lantern' };
     var ROOM = (function () {
       var m = /[?&]room=([a-z0-9._-]{1,32})/i.exec(location.search);
       var v = m ? m[1] : '';
       if (!v) { try { v = localStorage.getItem(KEY + '.room.v2') || ''; } catch (e) {} }
       if (!v && DEFAULT_ROOM.indexOf('__') !== 0) v = DEFAULT_ROOM;
-      return (v || '').toLowerCase();
+      v = (v || '').toLowerCase();
+      return ALIAS[v] || v;
     })();
     if (!ROOM || !API) return { on: false, room: '' };
 

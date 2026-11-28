@@ -38,8 +38,12 @@ AQ = json.load(open(AQ_PATH, encoding="utf-8")) if os.path.exists(AQ_PATH) else 
 AQ_POINTS, AQ_ITEMS = AQ.get("points", {}), AQ.get("items", {})
 
 
-def aq_text(rec):
-    """Одна строка правды: убить или есть другой путь."""
+def aq_text(rec, generic=False):
+    """Одна строка правды: убить или есть другой путь.
+
+    generic — у предмета несколько точек, и назвать одну из них источником было бы враньём
+    на всех остальных: говорим только «с босса», без конкретного места.
+    """
     k, w = rec.get("k"), (rec.get("w") or "").strip()
     alt = (rec.get("alt") or "").strip()
     note = (rec.get("note") or "").strip()
@@ -51,7 +55,11 @@ def aq_text(rec):
     if k == "npc":
         return note or f'Мирный NPC: {w}. Убьёшь — его квест и лавка исчезнут.'
     if k in ("boss", "enemy"):
-        return f'Источник — {w}; на земле этого не лежит.'
+        # пустое место и есть пояснение — источник уже назван строкой маршрута в карточке
+        if not w and note:
+            return note
+        head = 'Выпадает с босса в этом месте.' if generic else f'Источник — {w}; на земле этого не лежит.'
+        return head + (" " + note if note else "")
     if k == "corpse":
         return note or 'С тела: убивать никого не нужно.'
     if k == "shop":
@@ -661,11 +669,16 @@ def main():
                    "x": round(info["x"] / W * 100, 3), "y": round((H - info["y"]) / H * 100, 3),
                    "ap": 1 if info.get("approx") else 0})
     # кто умирает ради этой точки: запись точки важнее записи предмета
+    spots = {}
     for m in mk:
-        rec = (AQ_POINTS.get(slug(m["n"]) + "@" + (m.get("pl") or ""))
-               or AQ_ITEMS.get(slug(m["n"])))
+        spots[slug(m["n"])] = spots.get(slug(m["n"]), 0) + 1
+    for m in mk:
+        own = AQ_POINTS.get(slug(m["n"]) + "@" + (m.get("pl") or ""))
+        rec = own or AQ_ITEMS.get(slug(m["n"]))
         if rec:
-            t = aq_text(rec)
+            # предмет лежит в нескольких местах, а своей записи у точки нет — не выдаём
+            # одно место за источник всех остальных
+            t = aq_text(rec, generic=(not own and spots.get(slug(m["n"]), 0) > 1))
             if t:
                 m["aq"] = {"k": rec.get("k"), "s": rec.get("sign", "skull"), "t": t}
     markers_json = json.dumps(mk, ensure_ascii=False)
@@ -1226,6 +1239,15 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
 .ctl button{{min-width:38px; height:38px; padding:0 12px; border-radius:8px; border:1px solid var(--line);
   background:rgba(16,16,18,.92); color:var(--ink); font:inherit; font-size:15px; cursor:pointer}}
 .ctl button:hover{{background:#1d1d21}}
+/* знаки на метках читаются только если помнить, что они значат */
+.legend{{position:fixed; left:24px; bottom:24px; display:flex; gap:16px; align-items:center;
+  font-size:12.5px; color:var(--dim); z-index:9; pointer-events:none;
+  background:rgba(16,16,18,.92); border:1px solid var(--line); border-radius:8px; padding:7px 11px}}
+.legend span{{display:flex; align-items:center; gap:6px}}
+.legend i{{width:18px; height:18px; border-radius:50%; background:#101013; box-sizing:border-box;
+  border:1px solid rgba(255,255,255,.62); display:flex; align-items:center; justify-content:center;
+  color:#f4f4f7; font:600 13px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-style:normal}}
+.legend i svg{{width:13px; height:13px; display:block}}
 </style>
 </head>
 <body>
@@ -1240,6 +1262,7 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
   type="button" class="laybtn" data-w="1">Realm of Shadow</button></div>
 <div class="search"><input id="q" type="search" placeholder="Find item or place…" autocomplete="off"
   spellcheck="false"><div class="qres" id="qres" hidden></div></div>
+<div class="legend" id="legend"></div>
 <div class="ctl"><button type="button" data-zoom="in">+</button><button type="button" data-zoom="out">−</button><button type="button" data-zoom="reset">Fit</button><button type="button" id="num">Next</button></div>
 <script>
 (function(){{
@@ -1425,6 +1448,9 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
     st.x=mx-(mx-st.x)*(ns/st.s); st.y=my-(my-st.y)*(ns/st.s); st.s=ns; apply(); schedule(); }}
   // черепок нарисован линией, а не взят эмодзи: эмодзи в системе разный и в 22 px кашеобразный
   var SKULL='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.6C7.4 2.6 3.7 6 3.7 10.3c0 2.6 1.3 4.8 3.3 6.1v2.3c0 1 .9 1.9 1.9 1.9h.9v-1.5h1.1v1.5h1.1v-1.5h1.1v1.5h1.1v-1.5h1.1v1.5h.9c1 0 1.9-.9 1.9-1.9v-2.3c2-1.3 3.3-3.5 3.3-6.1 0-4.3-3.7-7.7-8.3-7.7z"/><ellipse cx="9.2" cy="9.8" rx="1.65" ry="1.9" fill="#101013"/><ellipse cx="14.8" cy="9.8" rx="1.65" ry="1.9" fill="#101013"/><path fill="#101013" d="M12 12.5l.95 1.85h-1.9z"/><path stroke="#101013" stroke-width="1.1" d="M10.7 17.2v1.5M13.3 17.2v1.5"/></svg>';
+  var lg=document.getElementById('legend');
+  if(lg) lg.innerHTML='<span><i>'+SKULL+'</i>только убить</span>'
+    + '<span><i>?</i>есть путь без убийства</span>';
   MK.forEach(function(m){{
     var b=document.createElement('button'); b.type='button'; b.className='mk';
     m.kk=m.k||m.id.slice(1);
