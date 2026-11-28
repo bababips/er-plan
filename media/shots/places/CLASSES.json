@@ -5,9 +5,9 @@
   "note": "Academy of Raya Lucaria · ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png"
  },
  "azurs-glintstone-robe__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Hermit Village · ER_Hermit_Village.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "azurs-glintstone-staff__0.jpg": {
   "place": true,
@@ -16,8 +16,8 @@
  },
  "black-knife-armor__0.jpg": {
   "place": false,
-  "by": "",
-  "note": "A robed figure in white and blue holds a large, blood‑spiked sword amid a snowy ruin with stone arches and fallen bodies"
+  "by": "review",
+  "note": "точки не видно"
  },
  "blue-silver-mail-armor__0.jpg": {
   "place": true,
@@ -31,18 +31,18 @@
  },
  "carian-knight-armor__0.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Academy of Raya Lucaria · ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png"
+  "by": "mapgenie",
+  "note": "Academy of Raya Lucaria"
  },
  "carian-piercer__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Caria Manor · ER_Site_of_Grace_Main_Caria_Manor_Gate.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "carian-retaliation__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Seluvis's Rise · Seluvis_Rise.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "dark-moon-greatsword__0.jpg": {
   "place": true,
@@ -60,9 +60,9 @@
   "note": "solitary figure near a glowing campfire in a misty, grassy hillside"
  },
  "dlc__dryleaf-robe__1.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Recluses' River · ER_Location_Recluses'_River_Panorama.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "dlc__thiolliers-garb__0.jpg": {
   "place": true,
@@ -75,49 +75,49 @@
   "note": "Rivermouth Cave · ER_Site_of_Grace_Rivermouth_Cave.png"
  },
  "dragoncrest-greatshield-talisman__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Elphael, Brace of the Haligtree · ER_Site_of_Grace_Elphael_Inner_Wall.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "eternal-darkness__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Swamp Lookout Tower · ER_Swamp_Lookout_Tower.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "fingerprint-armor__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Lord Contender's Evergaol · ER_Lord_Contender's_Evergaol.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "flask-of-wondrous-physick__0.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Third Church of Marika · ER_Site_of_Grace_Third_Church_of_Marika.png"
+  "by": "mapgenie",
+  "note": "Third Church of Marika"
  },
  "glintstone-icecrag__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Seluvis's Rise · Seluvis_Rise.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "godfrey-icon__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Golden Lineage Evergaol · ER_Golden_Lineage_Evergaol.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__0.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Stormhill Shack · ER_Site_of_Grace_Stormhill_Shack.png"
+  "by": "mapgenie",
+  "note": "Dominula, Windmill Village"
  },
  "golden-seed__1.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Fringefolk Hero's Grave · ER_Poison_Swamp_Fringefolk_Hero's_Grave.png"
+  "by": "mapgenie",
+  "note": "Dominula, Windmill Village"
  },
  "golden-seed__10.jpg": {
-  "place": false,
-  "by": "",
-  "note": "An armored knight stands among bright yellow flowers on a stone terrace, gazing at a luminous white tree with a distant "
+  "place": true,
+  "by": "mapgenie",
+  "note": "Tetsu's Rise"
  },
  "golden-seed__11.jpg": {
   "place": true,
@@ -125,9 +125,9 @@
   "note": "Academy of Raya Lucaria · ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png"
  },
  "golden-seed__12.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Sellia Town of Sorcery · ER_Sellia,_Town_of_Sorcery.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__13.jpg": {
   "place": true,
@@ -136,33 +136,33 @@
  },
  "golden-seed__14.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Stormcaller Church · ER_Stormcaller_Church.png"
+  "by": "mapgenie",
+  "note": "Stormveil Castle"
  },
  "golden-seed__15.jpg": {
-  "place": true,
-  "by": "vision",
-  "note": "A cloaked figure gazes at a massive gothic castle under a twilight sky, with a luminous white tree in the foreground."
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__16.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Lux Ruins · ER_Lux_Ruins.png"
+  "by": "mapgenie",
+  "note": "Academy Gate Town"
  },
  "golden-seed__17.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Woodfolk Ruins · ER_Woodfolk_Ruins.png"
+  "by": "mapgenie",
+  "note": "Stormveil Castle"
  },
  "golden-seed__18.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Caria Manor · ER_Site_of_Grace_Main_Caria_Manor_Gate.png"
+  "by": "mapgenie",
+  "note": "Academy Gate Town"
  },
  "golden-seed__19.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Subterranean Shunning-Grounds · ER_Subterranean_Shunning-Grounds.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__2.jpg": {
   "place": true,
@@ -175,14 +175,14 @@
   "note": "Mountaintops of the Giants · ER_Site_of_Grace_Giants'_Mountaintops_Catacombs.png"
  },
  "golden-seed__21.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Leyndell, Royal Capital · ER_Leyndell,_Royal_Capital.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__22.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Crumbling Farum Azula · ER_Crumbling_Farum_Azula.png"
+  "by": "mapgenie",
+  "note": "Crumbling Farum Azula"
  },
  "golden-seed__23.jpg": {
   "place": true,
@@ -190,14 +190,14 @@
   "note": "Minor Erdtree Church · ER_Site_of_Grace_Minor_Erdtree_Church.png"
  },
  "golden-seed__24.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Dominula, Windmill Village · ER_Dominula,_Windmill_Village.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__25.jpg": {
   "place": true,
-  "by": "vision",
-  "note": "Ancient stone columns and broken architecture surround a luminous skeletal tree with yellow foliage."
+  "by": "mapgenie",
+  "note": "Crumbling Farum Azula"
  },
  "golden-seed__26.jpg": {
   "place": true,
@@ -221,8 +221,8 @@
  },
  "golden-seed__3.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Stormhill Shack · ER_Site_of_Grace_Stormhill_Shack.png"
+  "by": "mapgenie",
+  "note": "Dominula, Windmill Village"
  },
  "golden-seed__30.jpg": {
   "place": true,
@@ -236,8 +236,8 @@
  },
  "golden-seed__32.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Heretical Rise · ER_Heretical_Rise.png"
+  "by": "mapgenie",
+  "note": "Caelid Catacombs"
  },
  "golden-seed__33.jpg": {
   "place": true,
@@ -246,8 +246,8 @@
  },
  "golden-seed__34.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Elphael, Brace of the Haligtree · ER_Site_of_Grace_Elphael_Inner_Wall.png"
+  "by": "mapgenie",
+  "note": "Caelid Catacombs"
  },
  "golden-seed__4.jpg": {
   "place": true,
@@ -261,23 +261,23 @@
  },
  "golden-seed__6.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Stormveil Castle · Eldenringstormveilcastle2.jpg"
+  "by": "mapgenie",
+  "note": "Woodfolk Ruins"
  },
  "golden-seed__7.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Callu Baptismal Church · Eldenringcallu.jpeg"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__8.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Stormveil Castle · Eldenringstormveilcastle2.jpg"
+  "by": "mapgenie",
+  "note": "Woodfolk Ruins"
  },
  "golden-seed__9.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Academy Gate Town · ER_Site_of_Grace_Academy_Gate_Town.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-vow-ash-of-war__0.jpg": {
   "place": true,
@@ -290,29 +290,29 @@
   "note": "Consecrated Snowfield Catacombs · ER_Site_of_Grace_Consecrated_Snowfield_Catacombs.png"
  },
  "graven-mass-talisman__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Albinauric Rise · ER_Albinauric's_Rise.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "graven-school-talisman__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Academy of Raya Lucaria · ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "great-epee__0.jpg": {
-  "place": true,
-  "by": "vision",
-  "note": "A hooded figure in simple robes stands in tall grass before a rustic camp with tattered canvas tents, a wooden cart, and"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "greathood__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Shack of the Lofty · ER_Shack_of_the_Lofty.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "green-turtle-talisman__0.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Summonwater Village · ER_Site_of_Grace_Summonwater_Village_Outskirts.png"
+  "by": "mapgenie",
+  "note": "Summonwater Village"
  },
  "greenburst-crystal-tear__0.jpg": {
   "place": true,
@@ -345,54 +345,54 @@
   "note": "Sellia Hideaway · ER_Sellia_Hideaway_Site_of_Grace.png"
  },
  "magic-glintblade__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Church of Vows · Eldenringchurchofvows.jpg"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "magic-shrouding-cracked-tear__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Frenzied Flame Village · Frenzied_Flame_Village_Outskirts.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "memory-stone__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Oridys's Rise · Eldenringoridys.jpeg"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "memory-stone__1.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Academy of Raya Lucaria · ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "memory-stone__2.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Converted Tower · ER_Converted_Tower.jpeg"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "memory-stone__3.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Lenne's Rise · ER_Lenne's_Rise_Grace.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "memory-stone__4.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Seluvis's Rise · Seluvis_Rise.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "memory-stone__6.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Hermit Village · ER_Hermit_Village.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "meteorite-staff__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Street of Sages Ruins · ER_Street_of_Sages_Ruins.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "misericorde__0.jpg": {
-  "place": true,
-  "by": "vision",
-  "note": "A hooded figure stands in a cluttered medieval study filled with weapons, books, and a skeleton."
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "preceptors-big-hat__0.jpg": {
   "place": true,
@@ -410,9 +410,9 @@
   "note": "Murkwater Cave · ER_Site_of_Grace_Murkwater_Cave.png"
  },
  "rock-sling__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Street of Sages Ruins · ER_Street_of_Sages_Ruins.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "rulers-robe__0.jpg": {
   "place": true,
@@ -421,33 +421,33 @@
  },
  "sacred-tear__0.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Third Church of Marika · ER_Site_of_Grace_Third_Church_of_Marika.png"
+  "by": "mapgenie",
+  "note": "Church of Repose"
  },
  "sacred-tear__1.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Callu Baptismal Church · Eldenringcallu.jpeg"
+  "by": "mapgenie",
+  "note": "Second Church of Marika"
  },
  "sacred-tear__10.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Church of Inhibition · Church_Inhibition.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "sacred-tear__11.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Stormcaller Church · ER_Stormcaller_Church.png"
+  "by": "mapgenie",
+  "note": "Church of Irith"
  },
  "sacred-tear__2.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Church of Irith · Eldenringirith.jpeg"
+  "by": "mapgenie",
+  "note": "Second Church of Marika"
  },
  "sacred-tear__3.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Fourth Church of Marika · ER_Site_of_Grace_Fourth_Church_of_Marika.png"
+  "by": "mapgenie",
+  "note": "Second Church of Marika"
  },
  "sacred-tear__4.jpg": {
   "place": true,
@@ -471,8 +471,8 @@
  },
  "sacred-tear__8.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Second Church of Marika · ER_Second_Church_of_Marika.png"
+  "by": "mapgenie",
+  "note": "Church of Irith"
  },
  "sacred-tear__9.jpg": {
   "place": true,
@@ -491,13 +491,13 @@
  },
  "smithing-stone-miners-bell-bearing__2.jpg": {
   "place": true,
-  "by": "vision",
-  "note": "a red-haired armored figure stands on a stone ledge overlooking a snowy ruin with distant enemies"
+  "by": "mapgenie",
+  "note": "Sealed Tunnel"
  },
  "smithing-stone-miners-bell-bearing__3.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Crumbling Farum Azula · ER_Crumbling_Farum_Azula.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "somberstone-miners-bell-bearing__0.jpg": {
   "place": true,
@@ -510,29 +510,29 @@
   "note": "Altus Tunnel · ER_Site_of_Grace_Altus_Tunnel.png"
  },
  "somberstone-miners-bell-bearing__2.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "First Church of Marika · ER_Site_of_Grace_First_Church_of_Marika.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "somberstone-miners-bell-bearing__3.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Crumbling Farum Azula · ER_Crumbling_Farum_Azula.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "somberstone-miners-bell-bearing__4.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Crumbling Farum Azula · ER_Crumbling_Farum_Azula.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "talisman-pouch__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Stormhill Shack · ER_Site_of_Grace_Stormhill_Shack.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "talisman-pouch__1.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Leyndell, Royal Capital · ER_Leyndell,_Royal_Capital.png"
+  "by": "mapgenie",
+  "note": "Leyndell, Royal Capital"
  },
  "terra-magica__0.jpg": {
   "place": true,

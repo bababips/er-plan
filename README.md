@@ -31,6 +31,7 @@ hand-edited. `build.py` writes it from `er_items.json` (data) + `media/` (clips)
 | `acq.py` | how each item is obtained — pickup / boss / enemy / corpse / shop / **peaceful NPC** — writes `media/acq.json`; read by `build.py` and `verify_pins.py` |
 | `quests.json` | the quests that gate items: start, why, steps, which items they unlock — read by `build.py` and `verify_pins.py` |
 | `classify_places.py` | the vision verdict — which downloads really show a place → `CLASSES.json`, read by `build.py` |
+| `shots_pins.py` | **the last word on a pin frame**: a MapGenie shot of the exact point where the wiki frame shows only a grace or a region; frames that show neither go to `_wiki_backup/` and off the page |
 | `icons.py` | item icon from the item's **own** wiki page → `media/icons/`, provenance in `SOURCES.json` |
 | `verify_icons.py` | the icon checker: own icon, recorded origin, no shared art, no orphan files |
 | `posters.py` | clip posters at 45 % of the clip — the frame where the skill is actually on screen |
@@ -51,6 +52,7 @@ Order matters: each step consumes the previous step's output.
     python places_wiki.py  # place photos from the place's own wiki page (only what is missing)
     node D:\Tools\image-vision\describe.cjs --dir media\shots\places --out <tmp>\places-vision
     python classify_places.py <tmp>\places-vision\descriptions.jsonl  # the eye → CLASSES.json
+    python shots_pins.py   # the frame must show the item: point shots in, region views out
     python icons.py       # item icons from their wiki pages (force with -f, one item by slug)
     python posters.py     # clip posters from the middle of each clip (force with -f)
     python acq.py         # how each item is obtained -> media/acq.json (before build)
@@ -758,6 +760,33 @@ Results: 100 files proven from the wiki, 9 accepted by the eye, 4 dropped, 109 u
 photo and each has a named reason (Ordina Evergaol and Tetsu's Rise have no usable page, East Windmill
 Pasture and one Raya Lucaria robe are still old MapGenie shots). Nine Raya Lucaria markers share the Grand
 Library picture — honest, but dull; a per-point frame is in `TODO.md`.
+
+## The frame must be the spot, not the place (28.11.2026)
+
+Vlad, on the Carian Knight Armor card: «Скриншот неинформативен… лучше найти нормальный который
+показывает суть, показывает реальное место. Место — это реально скриншот точки, где айтем лежит,
+чтобы его видно было (огонек)». He is right about what the old frames were: a grace or a panorama
+taken from the place's page proves *which building* and never *where the thing lies*. A pretty frame
+that shows nothing is worse than no frame — he said so himself: «лучше тогда без него».
+
+`shots_pins.py` re-decides every pin frame against one question: **is the item, its glow or its
+container visible in this frame?** The MapGenie location card carries a player's own shot of the exact
+point (`media[]` in `mg_pins.json`), matched to our marker by item name and nearest coordinates.
+Frames were reviewed as contact sheets, twelve per page, and split three ways — a MapGenie point shot,
+the wiki frame kept, or no frame at all. 50 point shots replaced views; 42 frames were moved to
+`media/shots/places/_wiki_backup/` instead of being shown. 60 of 106 cards carry a photo now, and every
+one of them shows fire, a chest or a body — the thing you walk up to.
+
+Rules this brought:
+
+- **A clean wiki frame wins when it shows the spot.** It has no HUD. A MapGenie shot carries the HP bar
+  and the pickup card, and that is acceptable only when the alternative is a panorama — the glow still
+  answers the question.
+- **Nothing at all is a valid answer.** A frame that shows the arena, the hallway or the region is a lie
+  about knowing where the item is; the card keeps its text and drops its picture.
+- **Two sources, one decision file.** The verdicts live in `shots_pins.py` (`MG_KEYS`, `NONE_KEYS`), not
+  in the cards: a tone applied by hand to fifty cards is a tone lost at the next build. Moved frames stay
+  in `_wiki_backup/` — a rejected frame is evidence, not garbage.
 
 ## Text on the page is selectable
 
