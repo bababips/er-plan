@@ -1,4 +1,19 @@
-# er-plan — the Elden Ring collection page
+# er-plan — the build site (билд-сайт): the build page and the map page
+
+## Names: the build site and the wiki map (28.11.2026)
+
+Vlad's naming, to be used everywhere — chat, code, docs, commit messages:
+
+- **the build site** (билд-сайт) — this project, `D:\Tools\er-plan`. It has two pages and they are the
+  same project: **the build page** (`index.html` — the catalogue of cards and the Build tab) and **the
+  map page** (`map.html` — the two sheets with his marks).
+- **the wiki map of the Elden Ring** (вики-карта Элдена) — `D:\Tools\elden-map`, a **side project**:
+  Fextralife's own map widget proxied to a clean page, published on GitHub + Cloudflare, two public
+  addresses (all marks / build-filtered). It is not part of the build site and never borrows its name.
+
+Before this: I called the two public worker addresses «the site» and the local catalogue «the
+catalogue», which made one project sound like two and two projects sound like one.
+
 
 READY-MADE: no ready-made tracker was adopted, and the reason is recorded rather than remembered:
 MapGenie (https://mapgenie.io/elden-ring/maps/the-lands-between) knows every location and is the source of
