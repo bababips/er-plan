@@ -1003,3 +1003,26 @@ be *the* spot and lie about the other twenty-four.
 **The sub pilot was stopped.** Four items in thirty-five minutes, no timestamp proof — the search is
 mechanical and cheap, so it went into the script; the eye, which is what decides whether a frame is
 honest, cannot be delegated to a worker that cannot see the result at card size.
+
+## Twenty plan rows became cards and pins (28.11.2026)
+
+`plan.json` had recorded a ChatGPT list: accepted rows («в билде») and candidates («кандидат»). The last
+message of that chat said the list was collected and the map should be updated; the tab went in, the
+rows did not — and he noticed: «Я не вижу ни одного из айтемов… Ни одного». The rows were in the file,
+so nothing had to be asked: every row without a card became a card.
+
+How a row becomes an item, in this order. `icons.py` — the icon from the item's own wiki page, with
+provenance. `mgpins.py` — coordinates from MapGenie, matched by exact title, then `Ash of War:` prefix,
+then normalized title. `dlc.py` — for the four that live on the Shadow sheet, where `TITLES` says which
+MapGenie title and place label they take. `build.py` — section from `kind`, zone from `REGION`, Russian
+label from `RU`. Then the two checks. A missing name in `RU` or `REGION` is silent: the page falls back
+to Limgrave and to the English name, which looks like a design choice and is a typo.
+
+Two traps this pass found. **Ids are not free real estate**: the first run reused `c900001`–`c900020`,
+which already belonged to the essentials, and each new marker inherited the essentials' places — 36
+markers for Claymore, all of them Golden Seeds. The verifier caught it as one line; the page looked
+plausible. Use ids above every existing number. **A random drop has no place**: `Knight's Greatsword`
+falls from a whole class of knights, so a pin would claim one spot. It now carries `pin: anywhere` —
+no marker, and `build.py` writes that reason into the page so `verify_pins.py` accepts it instead of
+reading a named gap as an oversight.
+

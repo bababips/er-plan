@@ -4,6 +4,16 @@
   "item": "Academy Glintstone Staff",
   "url": "https://eldenring.wiki.gg/images/ER_Icon_weapon_Academy_Glintstone_Staff.png?c3f9ae"
  },
+ "adulas-moonblade": {
+  "file": "File:ER Icon Spell Adula's Moonblade.png",
+  "item": "Adula's Moonblade",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Spell_Adula%27s_Moonblade.png?ee0a8b"
+ },
+ "assassins-cerulean-dagger": {
+  "file": "File:ER Icon Talisman Assassin's Cerulean Dagger.png",
+  "item": "Assassin's Cerulean Dagger",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Talisman_Assassin%27s_Cerulean_Dagger.png?4777bd"
+ },
  "azurs-glintstone-robe": {
   "file": "File:ER Icon Armor Azur's Glintstone Robe.png",
   "item": "Azur's Glintstone Robe",
@@ -19,6 +29,11 @@
   "item": "Black Knife Armor",
   "url": "https://eldenring.wiki.gg/images/ER_Icon_Armor_Black_Knife_Armor.png?81538d"
  },
+ "blades-of-stone": {
+  "file": "File:ER Icon Spell Blades of Stone.png",
+  "item": "Blades of Stone",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Spell_Blades_of_Stone.png?fc758a"
+ },
  "blue-silver-mail-armor": {
   "file": "File:ER Icon Armor Blue Silver Mail Armor.png",
   "item": "Blue Silver Mail Armor",
@@ -28,6 +43,16 @@
   "file": "File:ER Icon Armor Braided Cord Robe.png",
   "item": "Braided Cord Robe",
   "url": "https://eldenring.wiki.gg/images/ER_Icon_Armor_Braided_Cord_Robe.png?fe0a53"
+ },
+ "cannon-of-haima": {
+  "file": "File:ER Icon Spell Cannon of Haima.png",
+  "item": "Cannon of Haima",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Spell_Cannon_of_Haima.png?e3bf45"
+ },
+ "carian-glintstone-staff": {
+  "file": "File:ER Icon weapon Carian Glintstone Staff.png",
+  "item": "Carian Glintstone Staff",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_weapon_Carian_Glintstone_Staff.png?770a76"
  },
  "carian-grandeur": {
   "file": "File:ERN Icon skill Carian Grandeur.png",
@@ -53,6 +78,11 @@
   "file": "File:ER Icon Spell Carian Retaliation.png",
   "item": "Carian Retaliation",
   "url": "https://eldenring.wiki.gg/images/ER_Icon_Spell_Carian_Retaliation.png?eab747"
+ },
+ "claymore": {
+  "file": "File:ER Icon weapon Claymore.png",
+  "item": "Claymore",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_weapon_Claymore.png?65cc2c"
  },
  "dark-moon-greatsword": {
   "file": "File:ER Icon weapon Dark Moon Greatsword.png",
@@ -89,6 +119,11 @@
   "item": "Flask of Wondrous Physick",
   "url": "https://eldenring.wiki.gg/images/ER_Icon_Tool_Flask_of_Wondrous_Physick.png?36d8e2"
  },
+ "gavel-of-haima": {
+  "file": "File:ER Icon Spell Gavel of Haima.png",
+  "item": "Gavel of Haima",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Spell_Gavel_of_Haima.png?dc428f"
+ },
  "glintstone-icecrag": {
   "file": "File:ER Icon Spell Glintstone Icecrag.png",
   "item": "Glintstone Icecrag",
@@ -124,10 +159,25 @@
   "item": "Graven-School Talisman",
   "url": "https://eldenring.wiki.gg/images/ER_Icon_Talisman_Graven-School_Talisman.png?8aa9fd"
  },
+ "gravitational-missile": {
+  "file": "File:ER Icon Spell Gravitational Missile.png",
+  "item": "Gravitational Missile",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Spell_Gravitational_Missile.png?1e4766"
+ },
+ "gravity-well": {
+  "file": "File:ER Icon Spell Gravity Well.png",
+  "item": "Gravity Well",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Spell_Gravity_Well.png?8aaf4b"
+ },
  "great-epee": {
   "file": "File:ER Icon weapon Great Épée.png",
   "item": "Great Épée",
   "url": "https://eldenring.wiki.gg/images/ER_Icon_weapon_Great_%C3%89p%C3%A9e.png?18b8a5"
+ },
+ "greatblade-phalanx": {
+  "file": "File:ER Icon Spell Greatblade Phalanx.png",
+  "item": "Greatblade Phalanx",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Spell_Greatblade_Phalanx.png?9568c4"
  },
  "greathood": {
   "file": "File:ER Icon Armor Greathood.png",
@@ -149,6 +199,11 @@
   "item": "Hoarfrost Stomp",
   "url": "https://eldenring.wiki.gg/images/ERN_Icon_skill_Hoarfrost_Stomp.png?19a892"
  },
+ "knights-greatsword": {
+  "file": "File:ER Icon weapon Knight's Greatsword.png",
+  "item": "Knight's Greatsword",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_weapon_Knight%27s_Greatsword.png?1bf7cd"
+ },
  "lazuli-robe": {
   "file": "File:ER Icon Armor Lazuli Robe.png",
   "item": "Lazuli Robe",
@@ -163,6 +218,11 @@
   "file": "File:ER Icon Spell Loretta's Greatbow.png",
   "item": "Loretta's Greatbow",
   "url": "https://eldenring.wiki.gg/images/ER_Icon_Spell_Loretta%27s_Greatbow.png?b359a1"
+ },
+ "lost-ashes-of-war": {
+  "file": "File:ER Icon Key Item Lost Ashes of War.png",
+  "item": "Lost Ashes of War",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Key_Item_Lost_Ashes_of_War.png?3ae45b"
  },
  "lusats-glintstone-crown": {
   "file": "File:ER Icon Armor Lusat's Glintstone Crown.png",
@@ -189,10 +249,25 @@
   "item": "Memory Stone",
   "url": "https://eldenring.wiki.gg/images/ER_Icon_Key_Item_Memory_Stone.png?862305"
  },
+ "meteorite": {
+  "file": "ER Icon Spell Meteorite.png",
+  "item": "Meteorite",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Spell_Meteorite.png?2d4e67"
+ },
+ "meteorite-of-astel": {
+  "file": "File:ER Icon Spell Meteorite of Astel.png",
+  "item": "Meteorite of Astel",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Spell_Meteorite_of_Astel.png?b276d1"
+ },
  "meteorite-staff": {
   "file": "File:ER Icon weapon Meteorite Staff.png",
   "item": "Meteorite Staff",
   "url": "https://eldenring.wiki.gg/images/ER_Icon_weapon_Meteorite_Staff.png?2d9d31"
+ },
+ "milady": {
+  "file": "File:ER Icon Weapon Milady.png",
+  "item": "Milady",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Weapon_Milady.png?aedb93"
  },
  "misericorde": {
   "file": "File:ER Icon weapon Miséricorde.png",
@@ -214,6 +289,11 @@
   "item": "Radagon Icon",
   "url": "https://eldenring.wiki.gg/images/ER_Icon_Talisman_Radagon_Icon.png?7939f6"
  },
+ "rannis-dark-moon": {
+  "file": "File:ER Icon Spell Ranni's Dark Moon.png",
+  "item": "Ranni's Dark Moon",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Spell_Ranni%27s_Dark_Moon.png?d5b5ad"
+ },
  "raya-lucarian-robe": {
   "file": "File:ER Icon Armor Raya Lucarian Robe.png",
   "item": "Raya Lucarian Robe",
@@ -223,6 +303,11 @@
   "file": "File:ER Icon Armor Rellana's Armor.png",
   "item": "Rellana's Armor",
   "url": "https://eldenring.wiki.gg/images/ER_Icon_Armor_Rellana%27s_Armor.png?dc8b94"
+ },
+ "rellanas-twin-moons": {
+  "file": "File:ER Icon Spell Rellana's Twin Moons.png",
+  "item": "Rellana's Twin Moons",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Spell_Rellana%27s_Twin_Moons.png?b480eb"
  },
  "repeating-thrust": {
   "file": "File:ERN Icon skill Repeating Thrust.png",
@@ -243,6 +328,11 @@
   "file": "File:ER Icon Bolstering Material Sacred Tear.png",
   "item": "Sacred Tear",
   "url": "https://eldenring.wiki.gg/images/ER_Icon_Bolstering_Material_Sacred_Tear.png?262431"
+ },
+ "shard-spiral": {
+  "file": "File:ER Icon Spell Shard Spiral.png",
+  "item": "Shard Spiral",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Spell_Shard_Spiral.png?81b21f"
  },
  "smithing-stone-miners-bell-bearing": {
   "file": "File:ER Icon Key Item Light Horned Bell Bearing.png",
@@ -271,6 +361,11 @@
   "item": "Spellblade's Pointed Hat",
   "url": "https://eldenring.wiki.gg/images/ER_Icon_Armor_Spellblade%27s_Pointed_Hat.png?7cbfe8"
  },
+ "stonebarb-cracked-tear": {
+  "file": "File:ER Icon Key Item Stonebarb Cracked Tear.png",
+  "item": "Stonebarb Cracked Tear",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Key_Item_Stonebarb_Cracked_Tear.png?e11a6a"
+ },
  "talisman-pouch": {
   "file": "File:ER Icon Key Item Talisman Pouch.png",
   "item": "Talisman Pouch",
@@ -295,5 +390,10 @@
   "file": "File:ER Icon Talisman Two-Headed Turtle Talisman.png",
   "item": "Two-Headed Turtle Talisman",
   "url": "https://eldenring.wiki.gg/images/ER_Icon_Talisman_Two-Headed_Turtle_Talisman.png?7a4d81"
+ },
+ "zamor-ice-storm": {
+  "file": "File:ER Icon Spell Zamor Ice Storm.png",
+  "item": "Zamor Ice Storm",
+  "url": "https://eldenring.wiki.gg/images/ER_Icon_Spell_Zamor_Ice_Storm.png?3af1f2"
  }
 }

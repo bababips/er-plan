@@ -38,6 +38,11 @@ TITLES = {
     "Braided Cord Robe": [("Shadow Keep", "Shadow Keep")],
     "Dryleaf Robe": [("Recluses' River Downstream", "Recluses' River"), ("Dryleaf Set", "Recluses' River")],
     "Rellana's Armor": [],                      # продаётся у Энии, вне карты
+    "Milady": [("Milady", "Castle Ensis")],
+    "Gravitational Missile": [("Gravitational Missile", "Finger Ruins of Dheo")],
+    # память обменивается у Энии, но сам босс другой: метка ведёт к боссу, не к столу
+    "Blades of Stone": [("Commander Gaius", "Scaduview")],
+    "Rellana's Twin Moons": [("Rellana, Twin Moon Knight", "Castle Ensis")],
     "Thiollier's Garb": [("Thiollier's Set", "Enir-Ilim")],
 }
 

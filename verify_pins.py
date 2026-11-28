@@ -64,7 +64,8 @@ def main():
         ms = by_id.get(iid) or []
         if not ms:
             why = nopin.get(iid)
-            expect = ("quest" if it["name"] in quest_of else
+            expect = ("anywhere" if it.get("pin") == "anywhere" else
+                      "quest" if it["name"] in quest_of else
                       "under" if sl in off_items else
                       "offsheet" if (extra.get(sl) or {}).get("place", "").startswith(("Круглый стол", "Mohgwyn"))
                       else None)

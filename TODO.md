@@ -1,5 +1,24 @@
 # TODO — Elden Ring collection page
 
+## Двадцать предметов из плана — на странице и на карте — 28.11.2026
+
+Его слова: «Я не вижу ни одного из айтемов который был в списке облачного чата гпт… Добавь их».
+Он прав: список лёг в `plan.json`, но ни один его пункт не стал карточкой.
+
+**Сделано.** Каталог 79 предметов: Claymore, Knight's Greatsword, Milady, Carian Glintstone Staff,
+Greatblade Phalanx, Gavel of Haima, Cannon of Haima, Adula's Moonblade, Ranni's Dark Moon,
+Zamor Ice Storm, Meteorite, Meteorite of Astel, Shard Spiral, Gravity Well, Gravitational Missile,
+Blades of Stone, Rellana's Twin Moons, Assassin's Cerulean Dagger, Stonebarb Cracked Tear, Lost Ashes of War.
+Иконки — со страницы предмета (`media/icons`, провенанс записан), координаты — MapGenie: 16 предметов
+на основном листе, 4 DLC — на листе Тени через `dlc.py`. Русские подписи — в `RU`, регионы — в `REGION`.
+Кадров на карточках 39, меток 135; `verify_pins.py` и `verify_icons.py` проходят.
+
+**Новый честный отказ от метки.** Knight's Greatsword падает случайно с целого класса рыцарей — одна
+метка соврала бы, что место одно. Появилось поле `pin: anywhere`: карточка есть, метки нет, причина
+записана генератором и проверяется в `verify_pins.py`.
+
+**Что осталось.** У этих двадцати нет ни кадра места, ни ссылки на видео — карточка отвечает только
+текстом. Это следующий проход по тому же конвейеру, что и для прежних 59.
 ## Кадр и видео на каждой карточке — что осталось — 28.11.2026
 
 Его слова: «Надо объяснить где именно он сидит, желательно со скриншотом его местоположения, +

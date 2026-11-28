@@ -846,5 +846,219 @@
    "d": "Location: Leyndell Outskirts Utility: Allows the player to alter Torrent's appearance at a site of grace Only Available in the Tarnished Pack DLC",
    "m": "https://media.mapgenie.io/storage/media/bf3a6c86-5f9f-4d3a-9358-4a687fd0548a.jpeg"
   }
+ ],
+ "claymore": [
+  {
+   "x": 3987.9,
+   "y": 525.3,
+   "place": "Castle Morne",
+   "d": "Location: Castle Morne - In a chest in the armory. Accessible from the main courtyard by climbing the mountain of rubble and entering the area behind.",
+   "m": "https://media.mapgenie.io/storage/media/ad7f48d8-b518-42bb-aa1a-707389bf9460.jpg"
+  }
+ ],
+ "knights-greatsword": [
+  {
+   "x": 2765.8,
+   "y": 3938.8,
+   "place": "Carian Study Hall",
+   "d": "Location: Randomly dropped by Godrick Knight, Cuckoo Knight, Redmane Knight, Leyndell Knight, or Mausoleum Knight enemies.",
+   "m": "https://media.mapgenie.io/storage/media/8bcf02bb-39c1-4f96-9000-c1cb57f383bb.jpg"
+  }
+ ],
+ "carian-glintstone-staff": [
+  {
+   "x": 2940.1,
+   "y": 3894.4,
+   "place": "Carian Study Hall",
+   "d": "Location: In the back of the 2nd floor room.",
+   "m": "https://media.mapgenie.io/storage/media/89c83b5a-9002-4ba4-a99d-526604f29f1c.jpg"
+  }
+ ],
+ "greatblade-phalanx": [
+  {
+   "x": 1389.0,
+   "y": 4096.5,
+   "place": "Cuckoo's Evergaol",
+   "d": "Location: Dropped by Bols, Carian Knight in the Cuckoo's Evergaol. Spell",
+   "m": ""
+  }
+ ],
+ "gavel-of-haima": [
+  {
+   "x": 2906.5,
+   "y": 4939.3,
+   "place": "Converted Fringe Tower",
+   "d": "Location: In a chest at the top of the Converted Fringe Tower. Solve the Converted Fringe Tower Puzzle to access. Spell",
+   "m": ""
+  }
+ ],
+ "cannon-of-haima": [
+  {
+   "x": 2931.8,
+   "y": 4944.0,
+   "place": "Converted Fringe Tower",
+   "d": "Location: In a chest at the top of the Converted Fringe Tower. Solve the Converted Fringe Tower Puzzle to access. Spell",
+   "m": ""
+  }
+ ],
+ "adulas-moonblade": [
+  {
+   "x": 1769.1,
+   "y": 3343.1,
+   "place": "Village of the Albinaurics",
+   "d": "Location: Dropped by Glintstone Dragon Adula (2nd Location) Spell",
+   "m": ""
+  }
+ ],
+ "rannis-dark-moon": [
+  {
+   "x": 1382.9,
+   "y": 2842.9,
+   "place": "Chelona's Rise",
+   "d": "Location: In a chest, at the top of Chelona's Rise. Solve the Chelona's Rise Puzzle to access. Spell",
+   "m": "https://media.mapgenie.io/storage/media/04da27a2-1bf4-490a-a068-13f29d4667e3.png"
+  }
+ ],
+ "zamor-ice-storm": [
+  {
+   "x": 5609.3,
+   "y": 6116.1,
+   "place": "Zamor Ruins",
+   "d": "Location: Zamor Ruins - on a corpse in the large ruined building. Spell",
+   "m": "https://media.mapgenie.io/storage/media/45f800cd-816e-4656-99e9-310f49c38328.png"
+  }
+ ],
+ "meteorite": [
+  {
+   "x": 2266.9,
+   "y": 5435.8,
+   "place": "Royal Grave Evergaol",
+   "d": "Location: Dropped by Onyx Lord. Spell",
+   "m": ""
+  }
+ ],
+ "meteorite-of-astel": [
+  {
+   "x": 5040.3,
+   "y": 6612.9,
+   "place": "Yelough Anix Tunnel",
+   "d": "Location: Dropped by Astel, Stars of Darknessé Spell",
+   "m": ""
+  }
+ ],
+ "shard-spiral": [
+  {
+   "x": 1809.0,
+   "y": 4303.4,
+   "place": "Academy Crystal Cave",
+   "d": "Location: Sold by Sorceress Sellen for 8,000 Runes.",
+   "m": ""
+  }
+ ],
+ "gravity-well": [
+  {
+   "x": 1942.1,
+   "y": 4128.5,
+   "place": "Academy of Raya Lucaria",
+   "d": "Location: Dropped by Alabaster Lord. Spell",
+   "m": ""
+  }
+ ],
+ "assassins-cerulean-dagger": [
+  {
+   "x": 2857.4,
+   "y": 5027.1,
+   "place": "Black Knife Catacombs",
+   "d": "Location: Dropped by the Black Knife Assassin boss found in Black Knife Catacombs",
+   "m": "https://media.mapgenie.io/storage/media/699fdf41-34b0-436c-99cc-94fc4089df32.png"
+  }
+ ],
+ "stonebarb-cracked-tear": [
+  {
+   "x": 6028.8,
+   "y": 2886.3,
+   "place": "Dragonbarrow Cave",
+   "d": "Location: Dropped by the Putrid Avatar. Effect granted: Raises the player's Stance damage by 30%. Only lasts 30 seconds.",
+   "m": ""
+  }
+ ],
+ "lost-ashes-of-war": [
+  {
+   "x": 1840.2,
+   "y": 4178.6,
+   "place": "Academy of Raya Lucaria",
+   "d": "Location: In front of a small building, in the underground area. Access by taking the lift all the way down. Utility: Give to Smithing Master Hewg to duplicate any Ash of War.",
+   "m": "https://media.mapgenie.io/storage/media/36fc653d-aa60-4d2c-857a-6091dea14bf4.png"
+  },
+  {
+   "x": 3994.7,
+   "y": 5780.9,
+   "place": "Altus Plateau",
+   "d": "Location: On a corpse in front of the door. Utility: Give to Smithing Master Hewg to duplicate any Ash of War.",
+   "m": ""
+  },
+  {
+   "x": 2487.9,
+   "y": 5486.1,
+   "place": "Ruin-Strewn Precipice",
+   "d": "Location: On the cliff behind the 2 Singing Bats. Go down the elevator at Ruin-Strewn Precipice Overlook. Utility: Give to Smithing Master Hewg to duplicate any Ash of War.",
+   "m": "https://media.mapgenie.io/storage/media/453d743f-e5ad-4905-9700-fe3042387e91.png"
+  },
+  {
+   "x": 5792.9,
+   "y": 6509.5,
+   "place": "Consecrated Snowfield Catacombs",
+   "d": "Location: On a corpse, in a chair on the stone bridge. Utility: Give to Smithing Master Hewg to duplicate any Ash of War.",
+   "m": ""
+  },
+  {
+   "x": 4321.3,
+   "y": 5539.8,
+   "place": "Leyndell, Royal Capital",
+   "d": "Location: On a corpse in the sewer (accessible by Lower Capital Church Site of Grace area), guarded by a Giant Hand. Utility: Give to Smithing Master Hewg to duplicate any Ash of War.",
+   "m": ""
+  },
+  {
+   "x": 4312.9,
+   "y": 5661.9,
+   "place": "Subterranean Shunning-Grounds",
+   "d": "Location: On a corpse in Subterranean Shunning Grounds, in a sewer room after a corridor with three Poison Miranda Flower. Guarded by a Giant Hand and three Hands. Utility: Give to Smithing Master Hewg to duplicate any Ash of War.",
+   "m": ""
+  },
+  {
+   "x": 5843.8,
+   "y": 2680.3,
+   "place": "Sellia Hideaway",
+   "d": "Location: In the pool on the bottom level of Sellia Hideaway, with the Royal Revenant. Utility: Give to Smithing Master Hewg to duplicate any Ash of War.",
+   "m": ""
+  },
+  {
+   "x": 2505.1,
+   "y": 5881.4,
+   "place": "Sage's Cave",
+   "d": "Location: Inside of the chest past the hidden wall after the waterfall. Utility: Give to Smithing Master Hewg to duplicate any Ash of War.",
+   "m": "https://media.mapgenie.io/storage/media/117ca42b-6b1f-4c42-9176-d6d160ea96e3.png"
+  },
+  {
+   "x": 5671.2,
+   "y": 7944.2,
+   "place": "Miquella's Haligtree",
+   "d": "Location: On a circular platform located beyond the Giant Envoy (the one located above as you enter Haligtree Town proper). Utility: Give to Smithing Master Hewg to duplicate any Ash of War.",
+   "m": ""
+  },
+  {
+   "x": 3425.5,
+   "y": 883.8,
+   "place": "Witchbane Ruins",
+   "d": "Location: Sold by Isolated Merchant (Weeping Peninsula) for 3,000 Runes. Utility: Give to Smithing Master Hewg to dupliate any other Ash of War.",
+   "m": ""
+  },
+  {
+   "x": 2034.9,
+   "y": 4202.1,
+   "place": "Academy of Raya Lucaria",
+   "d": "Location: Sold by Isolated Merchant (Raya Academy) for 4,000 Runes. Utility: Give to Smithing Master Hewg to duplicate any Ash of War.",
+   "m": ""
+  }
  ]
 }

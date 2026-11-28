@@ -34,6 +34,42 @@
   }
  ],
  "rellanas-armor": [],
+ "milady": [
+  {
+   "x": 1946.3,
+   "y": 3344.6,
+   "place": "Castle Ensis",
+   "d": "In the chest in the tower",
+   "m": "https://media.mapgenie.io/storage/media/ec4cb779-25d6-4e18-8772-0bd3725eca58.jpg"
+  }
+ ],
+ "gravitational-missile": [
+  {
+   "x": 3285.2,
+   "y": 2246.8,
+   "place": "Finger Ruins of Dheo",
+   "d": "Dropped by Fallingstar Beast Spell",
+   "m": ""
+  }
+ ],
+ "blades-of-stone": [
+  {
+   "x": 2529.9,
+   "y": 2374.6,
+   "place": "Scaduview",
+   "d": "In the plains, beyond the Black Gate. Loot: - 230,000 Runes - Remembrance of the Wild Boar",
+   "m": "https://media.mapgenie.io/storage/media/c0a9a721-d24d-4aed-a5d5-2db714f0bacd.jpeg"
+  }
+ ],
+ "rellanas-twin-moons": [
+  {
+   "x": 2152.7,
+   "y": 3343.2,
+   "place": "Castle Ensis",
+   "d": "In the final room of Castle Ensis. Loot: - 240,000 Runes - Remembrance of the Twin Moon Knight",
+   "m": ""
+  }
+ ],
  "thiolliers-garb": [
   {
    "x": 1098.4,

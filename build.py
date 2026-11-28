@@ -143,6 +143,26 @@ RU = {"Golden Seed": "Золотое семя", "Sacred Tear": "Священна
  "Ruler's Robe": "Мантия правителя",
  "Spellblade's Pointed Hat": "Остроконечная шляпа заклинателя клинков",
  "Thiollier's Garb": "Одеяние Тиолье",
+ "Claymore": "Клеймор",
+ "Knight's Greatsword": "Рыцарский двуручник",
+ "Milady": "Миледи",
+ "Carian Glintstone Staff": "Карийский посох блистания",
+ "Greatblade Phalanx": "Фаланга больших клинков",
+ "Gavel of Haima": "Молот Хаймы",
+ "Cannon of Haima": "Пушка Хаймы",
+ "Adula's Moonblade": "Лунный клинок Адулы",
+ "Ranni's Dark Moon": "Тёмная луна Ранни",
+ "Zamor Ice Storm": "Ледяная буря Замора",
+ "Meteorite": "Метеорит",
+ "Meteorite of Astel": "Метеорит Астела",
+ "Shard Spiral": "Спираль осколков",
+ "Gravity Well": "Гравитационный колодец",
+ "Gravitational Missile": "Гравитационный снаряд",
+ "Blades of Stone": "Каменные клинки",
+ "Rellana's Twin Moons": "Двойные луны Релланы",
+ "Assassin's Cerulean Dagger": "Лазурный кинжал убийцы",
+ "Stonebarb Cracked Tear": "Треснувшая слеза каменного шипа",
+ "Lost Ashes of War": "Утраченный пепел войны",
 }
 
 # progression order of the world; index = how late the area is reached
@@ -189,6 +209,17 @@ REGION = {"Rock Sling": "Caelid", "Golden Seed": "All regions", "Sacred Tear": "
  "Dragoncrest Greatshield Talisman": "Miquella's Haligtree",
  "Two-Headed Turtle Talisman": "Land of Shadow", "Braided Cord Robe": "Land of Shadow",
  "Dryleaf Robe": "Land of Shadow", "Rellana's Armor": "Land of Shadow", "Thiollier's Garb": "Land of Shadow",
+ "Claymore": "Limgrave", "Knight's Greatsword": "All regions",
+ "Carian Glintstone Staff": "Liurnia of the Lakes", "Greatblade Phalanx": "Liurnia of the Lakes",
+ "Gavel of Haima": "Liurnia of the Lakes", "Cannon of Haima": "Liurnia of the Lakes",
+ "Adula's Moonblade": "Liurnia of the Lakes", "Ranni's Dark Moon": "Liurnia of the Lakes",
+ "Meteorite": "Liurnia of the Lakes", "Shard Spiral": "Liurnia of the Lakes",
+ "Gravity Well": "Liurnia of the Lakes", "Assassin's Cerulean Dagger": "Liurnia of the Lakes",
+ "Stonebarb Cracked Tear": "Caelid",
+ "Zamor Ice Storm": "Mountaintops of the Giants", "Meteorite of Astel": "Consecrated Snowfield",
+ "Milady": "Land of Shadow", "Gravitational Missile": "Land of Shadow",
+ "Blades of Stone": "Land of Shadow", "Rellana's Twin Moons": "Land of Shadow",
+ "Lost Ashes of War": "All regions",
 }
 
 QUESTS = []
@@ -671,6 +702,10 @@ def main():
 
     offsheet_place = {}
     for it in items:
+        # предмет падает случайно с целого класса врагов: одна метка соврёт, что место одно
+        if it.get("pin") == "anywhere":
+            no_pin.add(it["id"])
+            continue
         if it["name"] in QUEST_OF:
             no_pin.add(it["id"])
             continue
@@ -768,7 +803,9 @@ def main():
     for it in items:
         if it["id"] not in no_pin:
             continue
-        if it["name"] in QUEST_OF:
+        if it.get("pin") == "anywhere":
+            reason[it["id"]] = "anywhere"
+        elif it["name"] in QUEST_OF:
             reason[it["id"]] = "quest"
         elif off_by_item.get(slug(it["name"])):
             reason[it["id"]] = "under"

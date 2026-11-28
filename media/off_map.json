@@ -46,5 +46,21 @@
   "m": "https://media.mapgenie.io/storage/media/4dfbc48c-d616-4128-8ec7-725fe6050b38.jpg",
   "entry": "Siofra River Well",
   "entry_pl": 4576
+ },
+ {
+  "item": "lost-ashes-of-war",
+  "ug": "Siofra River",
+  "d": "Location: Sold by the Imprisoned Merchant for 5,000 Runes. Utility: Give to Smithing Master Hewg to duplicate any Ash of War.",
+  "m": "",
+  "entry": "Siofra River Well",
+  "entry_pl": 4576
+ },
+ {
+  "item": "lost-ashes-of-war",
+  "ug": "Ainsel River",
+  "d": "Location: Sold by Hermit Merchant (Ainsel River) for 3,000 Runes Utility: Give to Smithing Master Hewg to duplicate any Ash of War.",
+  "m": "",
+  "entry": "Ainsel River Well",
+  "entry_pl": 2775
  }
 ]
