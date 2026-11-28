@@ -39,7 +39,7 @@ AQ_POINTS, AQ_ITEMS = AQ.get("points", {}), AQ.get("items", {})
 
 
 def aq_text(rec, generic=False):
-    """Одна строка правды: убить или есть другой путь.
+    """Одна строка правды: кто умирает и есть ли подвох.
 
     generic — у предмета несколько точек, и назвать одну из них источником было бы враньём
     на всех остальных: говорим только «с босса», без конкретного места.
@@ -47,18 +47,23 @@ def aq_text(rec, generic=False):
     k, w = rec.get("k"), (rec.get("w") or "").strip()
     alt = (rec.get("alt") or "").strip()
     note = (rec.get("note") or "").strip()
-    # есть другой путь — говорим о нём, а не о том, кого можно убить
-    if alt:
-        if k == "npc":
-            return alt + (" " + note if note else "")
-        return "Убить можно, но не обязательно. " + alt
+    if k == "boss":
+        # черепок: это босс, выбора нет — говорим не «когда брать», а «что придётся сделать»
+        head = ('Босс в этом месте — без боя не забрать.' if (generic or not w)
+                else f'Босс: {w}. Без боя не забрать.')
+        return head + (" " + note if note else "")
     if k == "npc":
-        return note or f'Мирный NPC: {w}. Убьёшь — его квест и лавка исчезнут.'
-    if k in ("boss", "enemy"):
-        # пустое место и есть пояснение — источник уже назван строкой маршрута в карточке
-        if not w and note:
-            return note
-        head = 'Выпадает с босса в этом месте.' if generic else f'Источник — {w}; на земле этого не лежит.'
+        # вопрос: убить можно, но это выбор — и вот чем он обойдётся
+        if alt:
+            return alt + (" " + note if note else "")
+        return note or f'Мирный NPC: {w}. Убьёшь — его цепочка оборвётся.'
+    if k == "quest":
+        # восклицательный: награда за просьбу, убивать никого не надо
+        head = f'Награда за просьбу: {w}.' if w else 'Награда за просьбу.'
+        return head + (" " + note if note else "")
+    if k == "enemy":
+        # обычный враг — ни выбора, ни подвоха, поэтому и знака нет
+        head = 'Падает с обычного врага в этом месте.' if (generic or not w) else f'Падает с {w}.'
         return head + (" " + note if note else "")
     if k == "corpse":
         return note or 'С тела: убивать никого не нужно.'
@@ -703,7 +708,7 @@ def main():
             # одно место за источник всех остальных
             t = aq_text(rec, generic=(not own and spots.get(slug(m["n"]), 0) > 1))
             if t:
-                m["aq"] = {"k": rec.get("k"), "s": rec.get("sign", "skull"), "t": t}
+                m["aq"] = {"k": rec.get("k"), "s": rec.get("sign") or "", "t": t}
     markers_json = json.dumps(mk, ensure_ascii=False)
     # листы карты нарезаны на плитки 512 px: браузеру незачем поднимать в память
     # восьмидесятимегапиксельную текстуру, чтобы показать один экран
@@ -1473,8 +1478,9 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
   // черепок нарисован линией, а не взят эмодзи: эмодзи в системе разный и в 22 px кашеобразный
   var SKULL='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.6C7.4 2.6 3.7 6 3.7 10.3c0 2.6 1.3 4.8 3.3 6.1v2.3c0 1 .9 1.9 1.9 1.9h.9v-1.5h1.1v1.5h1.1v-1.5h1.1v1.5h1.1v-1.5h1.1v1.5h.9c1 0 1.9-.9 1.9-1.9v-2.3c2-1.3 3.3-3.5 3.3-6.1 0-4.3-3.7-7.7-8.3-7.7z"/><ellipse cx="9.2" cy="9.8" rx="1.65" ry="1.9" fill="#101013"/><ellipse cx="14.8" cy="9.8" rx="1.65" ry="1.9" fill="#101013"/><path fill="#101013" d="M12 12.5l.95 1.85h-1.9z"/><path stroke="#101013" stroke-width="1.1" d="M10.7 17.2v1.5M13.3 17.2v1.5"/></svg>';
   var lg=document.getElementById('legend');
-  if(lg) lg.innerHTML='<span><i>'+SKULL+'</i>только убить</span>'
-    + '<span><i>?</i>есть путь без убийства</span>';
+  if(lg) lg.innerHTML='<span><i>'+SKULL+'</i>босс, без боя не забрать</span>'
+    + '<span><i>?</i>убить можно, но с последствиями</span>'
+    + '<span><i>!</i>награда за просьбу</span>';
   MK.forEach(function(m){{
     var b=document.createElement('button'); b.type='button'; b.className='mk';
     m.kk=m.k||m.id.slice(1);
@@ -1484,8 +1490,13 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
     var pn=m.pl||'';
     b.setAttribute('aria-label',pn?m.n+' · '+pn:m.n); b.setAttribute('data-id',m.id);
     if(m.aq) b.className='mk'+(m.aq.k==='npc'?' kdnpc':'');
-    var kd=m.aq?('<i class="kd kd-'+m.aq.s+'" aria-hidden="true">'
-                 +(m.aq.s==='q'?'?':SKULL)+'</i>'):'';
+    // знак — это вопрос «что меня ждёт», а не степень нужности: босс, выбор с подвохом,
+    // награда за просьбу. Обычный враг, тело и лавка остаются без знака
+    var kd='';
+    if(m.aq && m.aq.s){{
+      var gl = m.aq.s==='q' ? '?' : (m.aq.s==='quest' ? '!' : SKULL);
+      kd='<i class="kd kd-'+m.aq.s+'" aria-hidden="true">'+gl+'</i>';
+    }}
     b.innerHTML=kd+'<span class="nxt">NEXT</span><span class="stem"></span><span class="bub"><img alt="" src="'+m.i+'"></span><span class="dot"><img alt="" src="'+m.i+'"></span><span class="lbl"><b>'+m.n+'</b>'+(m.pl?'<i>'+m.pl+'</i>':'')+'</span>';
     b.addEventListener('click',function(e){{ e.stopPropagation(); openCard(m.id,m.kk); }});
     m.b=b; mkl.appendChild(b);

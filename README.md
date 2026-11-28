@@ -552,40 +552,44 @@ Boss drops and shop goods keep their pins: you can walk to a boss or a merchant 
 route line already says what has to die first. The line between the two is *can I go there now and pick it
 up*, not *is it easy*.
 
-## Two signs: «only by killing» and «there is another way» (22.11.2026)
+## Three signs: a boss, a choice with a price, a reward (28.11.2026)
 
-Vlad: «Есть семена, которые требуют кого-то убить, типа обычного мирного NPC. Можем ли мы к ним приставить
-иконку вопросика или черепочка?» — and after the first version: «Если единственный путь это убийство, то
-делаем черепок. Если можно сделать квест, то вопросительный знак. И мне не нравится твой дизайн иконки
-черепа.» On the map a seed lying by a tree and a seed that drops from Kennet Haight if you kill him looked
-identical, and those are not the same decision.
+Vlad: «Я правильно понимаю, что ты вопросительный знак к каждому семени привязала? Это тупо. Суть не в том
+"нужно/ненужно" ли, а в том, есть ли подвох… А иногда нужно прям босса убить, и тогда уместна иконка
+черепка. Или например награда за просьбу — это можно отметить иконкой восклицательного знака, типа
+символизируя квест».
 
-**The rule as it stands now — two signs, one meaning each:**
+The first version said «there is another way», and that made a question mark mean *optional*: every Golden
+Seed got one because 35 exist and 30 are needed, and a seed in a cave with an Ulcerated Tree Spirit got one
+too. In his terms that is not what the sign is for. The sign answers **what waits there**, not how much the
+thing is worth.
 
-| sign | meaning | how it is decided |
+| sign | meaning | decided by |
 |---|---|---|
-| skull (drawn, 22 px, in the pin corner) | the only way is to kill | `acq.json` record with **no** `alt` field |
-| question mark | killing is possible, but there is another way | record **with** an `alt` sentence: a quest, a choice of side, or other copies of the same item |
+| skull | a boss: the fight cannot be walked around | `k: "boss"` |
+| question mark | a peaceful NPC can be killed for it, and it costs something: a chain ends, a side is chosen | `k: "npc"` |
+| exclamation mark | a reward for a favour: nobody has to die | `k: "quest"` |
 
-`media/acq.json` (written by `acq.py`) is the single source: `k` is `npc` / `boss` / `enemy` / `corpse` /
-`shop`, `alt` is the other path in words, `sign` is derived from `alt` and never typed by hand. A point beats
-its item, because one Golden Seed lies on a hill and another falls from a man.
+A common enemy, a corpse and a shop carry **no sign**: there is nothing to weigh. `media/acq.json` (written by
+`acq.py`) is the single source — `k` is `boss` / `npc` / `quest` / `enemy` / `corpse` / `shop`, `alt` is the
+price of killing, and `sign` is derived from `k`, never typed by hand. A point beats its item, because one
+Golden Seed lies on a hill and another falls from a man.
 
-- **39 of 106 pins carry a sign: 18 skulls, 21 questions.** The questions are the honest ones: 35 seeds exist
-  and 30 are needed («это можно пропустить»), seven Memory Stones, four Smithing-Stone bearings, five
-  Somberstone ones, and Thops, who hands his staff over at the end of his chain instead of being killed.
-- **The card says it in words**, in both modes: «Источник — Лоретта, королевский рыцарь; на земле этого не
-  лежит.» or «Семян на карте 35, а нужно 30 — это можно пропустить. Мирный NPC и начало его цепочки:
-  убьёшь — она оборвётся.» No emoji in the text — the sign is on the pin, the sentence is in the card.
+- **31 signs on 39 signed pins: 27 skulls, 2 questions, 2 exclamation marks** (two seeds stand at Stormhill
+  Shack). The other eight are ordinary enemies, a corpse and three shop goods — text, no sign.
+- **The card says it in words**, in both modes: «Босс: язвенный древесный дух. Без боя не забрать.»,
+  «Кеннета можно просто убить и забрать семя. Но он ведёт цепочку до Лейнделла: убьёшь — она оборвётся.»,
+  «Награда за просьбу: Родерика.» No emoji in the text — the sign is on the pin, the sentence is in the card.
+- **The legend on the map names all three**, bottom left: skull, question mark, exclamation mark, one line each.
 - **The skull is drawn, not typed.** `☠` exists as an emoji, and every system draws it differently; at 22 px
   the first version turned into porridge. It is now an inline SVG (cranium, two eye sockets, nose, two teeth
   lines) in white on a 22 px near-black disc with a 1 px white edge — legible on both the parchment map and
-  the dark water. No colour: the red for peaceful NPCs is gone, because the *question* mark now carries that
+  the dark water. No colour: the red for peaceful NPCs is gone, because the *question* mark carries that
   distinction better than a colour ever did.
 - **`verify_pins.py` enforces the rule**: a pin whose route says «падает с» must have a record; a record must
-  point at an existing pin; a peaceful NPC must carry a warning; and the sign must follow `alt` — `sign: "q"`
-  with an empty `alt` is an error. Broken on purpose: emptying `alt` on `golden-seed@Limgrave` gives
-  «знак 'q', а по данным нужен 'skull'» and exit 1.
+  point at an existing pin; a peaceful NPC must carry a warning; and the sign must follow `k` — `sign: "q"`
+  on a `boss` is an error. Broken on purpose: setting `k: "boss"` on `golden-seed@Limgrave` gives
+  «знак 'q', а по k='boss' нужен 'skull'» and exit 1.
 
 Two defects this work exposed and closed: the badge was first added to **every** marker and only shown by a
 CSS class, so 103 pins grew a skull instead of 34 (caught by counting rendered signs against classified

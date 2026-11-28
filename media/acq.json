@@ -1,5 +1,5 @@
 {
- "_note": "как достаётся предмет и есть ли путь кроме убийства. alt есть -> знак «?», alt нет -> «☠». Правится здесь, не в build.py.",
+ "_note": "как достаётся предмет. boss -> черепок, npc -> вопрос (есть подвох), quest -> восклицательный; обычный враг, тело и лавка без знака. Правится здесь, не в build.py.",
  "items": {
   "academy-glintstone-staff": {
    "alt": "Топса убивать не нужно: закончи его цепочку — он отдаст посох сам.",
@@ -10,23 +10,23 @@
   },
   "blue-silver-mail-armor": {
    "k": "enemy",
-   "sign": "skull",
+   "sign": "",
    "w": "альбинаурские лучники на волках"
   },
   "braided-cord-robe": {
-   "alt": "Есть выбор стороны: поможешь Леде — Рогатый нападает; встанешь за него — одеяние не выпадет вовсе.",
-   "k": "boss",
+   "alt": "Выбор стороны: поможешь Леде — Рогатый нападает; встанешь за него — одеяние не выпадет вовсе.",
+   "k": "npc",
    "sign": "q",
    "w": "мстительный Рогатый у Шэдоу-Кип"
   },
   "carian-piercer": {
    "k": "enemy",
-   "sign": "skull",
+   "sign": "",
    "w": "жук во дворе с пальцекрысами в поместье Кария"
   },
   "carian-regal-scepter": {
    "k": "shop",
-   "sign": "skull",
+   "sign": "",
    "w": "Эния за поминание Ренналы"
   },
   "fingerprint-armor": {
@@ -41,12 +41,12 @@
   },
   "golden-vow-ash-of-war": {
    "k": "enemy",
-   "sign": "skull",
+   "sign": "",
    "w": "рыцарь-копейщик Годрика в катакомбах Смерти"
   },
   "gravekeeper-cloak": {
    "k": "enemy",
-   "sign": "skull",
+   "sign": "",
    "w": "дуэлянты в Лейнделле и на плато Альтус"
   },
   "greenburst-crystal-tear": {
@@ -56,17 +56,17 @@
   },
   "hoarfrost-stomp": {
    "k": "enemy",
-   "sign": "skull",
+   "sign": "",
    "w": "невидимый жук в мелкой воде юго-восточнее поместья Кария"
   },
   "lazuli-robe": {
    "k": "enemy",
-   "sign": "skull",
+   "sign": "",
    "w": "колдуны-лазуриты"
   },
   "lord-of-bloods-robe": {
    "k": "shop",
-   "sign": "skull",
+   "sign": "",
    "w": "Эния за поминание Мога"
   },
   "lorettas-greatbow": {
@@ -81,12 +81,12 @@
   },
   "raya-lucarian-robe": {
    "k": "enemy",
-   "sign": "skull",
+   "sign": "",
    "w": "колдуны Райя Лукария"
   },
   "rellanas-armor": {
    "k": "shop",
-   "sign": "skull",
+   "sign": "",
    "w": "Эния за 15 000 рун после Релланы"
   },
   "repeating-thrust": {
@@ -109,76 +109,66 @@
  },
  "points": {
   "golden-seed@Elphael, Brace of the Haligtree": {
-   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
    "k": "boss",
-   "sign": "q",
+   "sign": "skull",
    "w": "язвенный древесный дух в гнилом пруду"
   },
   "golden-seed@Fringefolk Hero's Grave": {
-   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
    "k": "boss",
-   "sign": "q",
+   "sign": "skull",
    "w": "язвенный древесный дух"
   },
   "golden-seed@Giants' Mountaintop Catacombs": {
-   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
    "k": "boss",
-   "sign": "q",
+   "sign": "skull",
    "w": "язвенный древесный дух в катакомбах"
   },
   "golden-seed@Limgrave": {
-   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
+   "alt": "Кеннета можно просто убить и забрать семя.",
    "k": "npc",
-   "note": "Мирный NPC и начало его цепочки: убьёшь — она оборвётся.",
+   "note": "Но он ведёт цепочку до Лейнделла: убьёшь — она оборвётся.",
    "sign": "q",
    "w": "Кеннет Хейт"
   },
   "golden-seed@Minor Erdtree Church": {
-   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
    "k": "boss",
-   "sign": "q",
+   "sign": "skull",
    "w": "язвенный древесный дух у внешней стены"
   },
   "golden-seed@Stormhill Shack": {
-   "k": "corpse",
-   "note": "Награда за просьбу Родерики — никого убивать не нужно.",
-   "sign": "skull",
-   "w": ""
+   "k": "quest",
+   "sign": "quest",
+   "w": "Родерика"
   },
   "golden-seed@Stormveil Castle": {
-   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
    "k": "boss",
-   "sign": "q",
+   "sign": "skull",
    "w": "язвенный древесный дух под замком"
   },
   "golden-seed@Subterranean Shunning-Grounds": {
-   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
    "k": "boss",
-   "sign": "q",
+   "sign": "skull",
    "w": "язвенный древесный дух в нижней части Лейнделла"
   },
   "golden-seed@War-Dead Catacombs": {
-   "alt": "Семян на карте 35, а нужно 30 — это можно пропустить.",
    "k": "boss",
-   "sign": "q",
+   "sign": "skull",
    "w": "гнилой древесный дух в катакомбах павших воинов"
   },
   "memory-stone@Academy of Raya Lucaria": {
-   "alt": "Камней памяти на карте семь — можно взять другие.",
    "k": "boss",
-   "sign": "q",
+   "sign": "skull",
    "w": "красный волк Радагона"
   },
   "memory-stone@Hermit Village": {
-   "alt": "Камней памяти на карте семь — можно взять другие.",
    "k": "boss",
-   "sign": "q",
+   "sign": "skull",
    "w": "королева полулюдей в деревне отшельников"
   },
   "sacred-tear@Stormcaller Church": {
    "k": "corpse",
    "note": "У подножия статуи — просто лежит.",
-   "sign": "skull",
+   "sign": "",
    "w": ""
   },
   "smithing-stone-miners-bell-bearing@Crumbling Farum Azula": {

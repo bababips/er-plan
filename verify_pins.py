@@ -159,17 +159,19 @@ def main():
         for rec_key, rec in list(acq.get("points", {}).items()) + list(acq.get("items", {}).items()):
             if rec.get("k") == "npc" and not ((rec.get("note") or rec.get("alt") or "").strip()):
                 bad.append((rec_key, "мирный NPC без предупреждения"))
-            # знак обязан следовать правилу: есть другой путь — вопрос, нет — черепок
-            want = "q" if (rec.get("alt") or "").strip() else "skull"
+            # знак обязан следовать k: босс — черепок, мирный NPC — вопрос (подвох),
+            # награда за просьбу — восклицательный, обычный враг/тело/лавка — без знака
+            want = {"boss": "skull", "npc": "q", "quest": "quest"}.get(rec.get("k"), "")
             if rec.get("sign") != want:
-                bad.append((rec_key, f'знак {rec.get("sign")!r}, а по данным нужен {want!r}'))
+                bad.append((rec_key, f'знак {rec.get("sign")!r}, а по k={rec.get("k")!r} нужен {want!r}'))
         for m in markers:
             a = m.get("aq") or {}
-            if a and a.get("s") not in ("q", "skull"):
+            if a and a.get("s") not in ("q", "skull", "quest", ""):
                 bad.append((m["n"], "у метки неизвестный знак: " + str(a.get("s"))))
-        print("знаков на метках:", sum(1 for m in markers if m.get("aq")),
-              "| черепок (иначе никак):", sum(1 for m in markers if (m.get("aq") or {}).get("s") == "skull"),
-              "| вопрос (есть путь):", sum(1 for m in markers if (m.get("aq") or {}).get("s") == "q"))
+        print("знаков на метках:", sum(1 for m in markers if (m.get("aq") or {}).get("s")),
+              "| черепок (босс):", sum(1 for m in markers if (m.get("aq") or {}).get("s") == "skull"),
+              "| вопрос (подвох):", sum(1 for m in markers if (m.get("aq") or {}).get("s") == "q"),
+              "| восклицательный (просьба):", sum(1 for m in markers if (m.get("aq") or {}).get("s") == "quest"))
 
     # кадр места не может быть снят со страницы региона: это кадр региона, а не точки
     wpath = os.path.join(HERE, "media", "shots", "places", "WIKI_SOURCES.json")

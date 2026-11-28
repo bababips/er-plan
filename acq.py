@@ -1,20 +1,25 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
-Как предмет достаётся и есть ли путь, кроме убийства.
+Как предмет достаётся и есть ли подвох.
 
-Два знака на карте:
-    черепок  — единственный путь убить: квест, лавка и другое место отсутствуют;
-    вопрос   — убить можно, но есть другой путь (квест, выбор стороны, другое место).
+Три знака на карте:
+    черепок  — босс: без боя не забрать, выбора нет;
+    вопрос   — убить можно (мирный NPC), но это выбор с последствиями: оборвётся цепочка,
+               пропадёт лавка, разойдётся сторона;
+    восклицательный — награда за просьбу: убивать никого не нужно.
+
+Обычный враг, тело и лавка знака не получают: там не о чем думать.
+Знак следует из k, а не из текста: boss -> ☠, npc -> ?, quest -> !.
 
 Запуск: python acq.py  ->  media/acq.json
-        {"items": {slug: {k, w, alt?, note?}}, "points": {"slug@Place": {k, w, alt?, note?}}}
+        {"items": {slug: {k, w, alt?, note?, sign}}, "points": {"slug@Place": {...}}}
 
-k:   npc | boss | enemy | corpse | shop
-alt: предложение о другом пути; есть alt — знак «?», нет alt — «☠»
+k:   boss | npc | quest | enemy | corpse | shop
+alt: подвох при убийстве мирного NPC (последствия, а не «можно не брать»)
 
 `verify_pins.py` проверяет, что каждая точка с «падает с» размечена, что запись без метки
-не висит и что знак соответствует данным (alt есть — вопрос, alt нет — черепок).
+не висит и что знак соответствует k.
 """
 import json
 import os
@@ -25,12 +30,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 MAP = os.path.join(HERE, "map.html")
 OUT = os.path.join(HERE, "media", "acq.json")
 
-SEED_ALT = "Семян на карте 35, а нужно 30 — это можно пропустить."
-STONE_ALT = "Камней памяти на карте семь — можно взять другие."
 SMITH_ALT = ("Всего таких обвязок четыре, по одной на каждый уровень камней ковки — "
              "нужны все, одна другую не заменяет.")
 SOMBER_ALT = ("Всего таких обвязок пять, по одной на каждый уровень тёмных камней — "
               "нужны все, одна другую не заменяет.")
+
+SIGN_OF = {"boss": "skull", "npc": "q", "quest": "quest"}
 
 # --- предмет целиком -------------------------------------------------------
 ITEMS = {
@@ -50,11 +55,11 @@ ITEMS = {
     "blue-silver-mail-armor": ("enemy", "альбинаурские лучники на волках"),
     "raya-lucarian-robe": ("enemy", "колдуны Райя Лукария"),
     "golden-vow-ash-of-war": ("enemy", "рыцарь-копейщик Годрика в катакомбах Смерти"),
-    "braided-cord-robe": ("boss", "мстительный Рогатый у Шэдоу-Кип", {
-        "alt": "Есть выбор стороны: поможешь Леде — Рогатый нападает; встанешь за него — "
+    # не босс-файт, а выбор стороны: встанешь за Рогатого — одеяние не выпадет вовсе
+    "braided-cord-robe": ("npc", "мстительный Рогатый у Шэдоу-Кип", {
+        "alt": "Выбор стороны: поможешь Леде — Рогатый нападает; встанешь за него — "
                "одеяние не выпадет вовсе."}),
-    # обвязки не взаимозаменяемы: каждая открывает свой уровень камней у близнецов-дев,
-    # поэтому «можно не брать» — неправда, и знак у них черепок, а не вопрос
+    # обвязки не взаимозаменяемы: каждая открывает свой уровень камней у близнецов-дев
     "smithing-stone-miners-bell-bearing": ("boss", "кристаллит в тоннеле Райя Лукария", {
         "note": SMITH_ALT}),
     "somberstone-miners-bell-bearing": ("boss", "падающий зверь в тоннеле Селлии", {
@@ -71,20 +76,20 @@ ITEMS = {
 # --- отдельные точки --------------------------------------------------------
 POINTS = {
     "golden-seed@Limgrave": ("npc", "Кеннет Хейт", {
-        "alt": SEED_ALT,
-        "note": "Мирный NPC и начало его цепочки: убьёшь — она оборвётся."}),
-    "golden-seed@Fringefolk Hero's Grave": ("boss", "язвенный древесный дух", {"alt": SEED_ALT}),
-    "golden-seed@Stormveil Castle": ("boss", "язвенный древесный дух под замком", {"alt": SEED_ALT}),
-    "golden-seed@Subterranean Shunning-Grounds": ("boss", "язвенный древесный дух в нижней части Лейнделла", {"alt": SEED_ALT}),
-    "golden-seed@Minor Erdtree Church": ("boss", "язвенный древесный дух у внешней стены", {"alt": SEED_ALT}),
-    "golden-seed@Giants' Mountaintop Catacombs": ("boss", "язвенный древесный дух в катакомбах", {"alt": SEED_ALT}),
-    "golden-seed@War-Dead Catacombs": ("boss", "гнилой древесный дух в катакомбах павших воинов", {"alt": SEED_ALT}),
-    "golden-seed@Elphael, Brace of the Haligtree": ("boss", "язвенный древесный дух в гнилом пруду", {"alt": SEED_ALT}),
-    "golden-seed@Stormhill Shack": ("corpse", "", {"note": "Награда за просьбу Родерики — никого убивать не нужно."}),
-    "memory-stone@Academy of Raya Lucaria": ("boss", "красный волк Радагона", {"alt": STONE_ALT}),
-    "memory-stone@Hermit Village": ("boss", "королева полулюдей в деревне отшельников", {"alt": STONE_ALT}),
-    "talisman-pouch@Stormhill Shack": ("boss", "Маргит, падший предвестник"),
-    "talisman-pouch@Leyndell, Royal Capital": ("boss", "Годфри, первый эльденский лорд"),
+        "alt": "Кеннета можно просто убить и забрать семя.",
+        "note": "Но он ведёт цепочку до Лейнделла: убьёшь — она оборвётся."}),
+    "golden-seed@Fringefolk Hero's Grave": ("boss", "язвенный древесный дух", {}),
+    "golden-seed@Stormveil Castle": ("boss", "язвенный древесный дух под замком", {}),
+    "golden-seed@Subterranean Shunning-Grounds": ("boss", "язвенный древесный дух в нижней части Лейнделла", {}),
+    "golden-seed@Minor Erdtree Church": ("boss", "язвенный древесный дух у внешней стены", {}),
+    "golden-seed@Giants' Mountaintop Catacombs": ("boss", "язвенный древесный дух в катакомбах", {}),
+    "golden-seed@War-Dead Catacombs": ("boss", "гнилой древесный дух в катакомбах павших воинов", {}),
+    "golden-seed@Elphael, Brace of the Haligtree": ("boss", "язвенный древесный дух в гнилом пруду", {}),
+    "golden-seed@Stormhill Shack": ("quest", "Родерика", {}),
+    "memory-stone@Academy of Raya Lucaria": ("boss", "красный волк Радагона", {}),
+    "memory-stone@Hermit Village": ("boss", "королева полулюдей в деревне отшельников", {}),
+    "talisman-pouch@Stormhill Shack": ("boss", "Маргит, падший предвестник", {}),
+    "talisman-pouch@Leyndell, Royal Capital": ("boss", "Годфри, первый эльденский лорд", {}),
     # источник у этих точек уже назван в строке маршрута — второй раз его не повторяем
     "smithing-stone-miners-bell-bearing@Raya Lucaria Crystal Tunnel": ("boss", "", {"note": SMITH_ALT}),
     "smithing-stone-miners-bell-bearing@Crumbling Farum Azula": ("boss", "", {"note": SMITH_ALT}),
@@ -110,11 +115,12 @@ def main():
         for f in ("alt", "note"):
             if extra.get(f):
                 rec[f] = extra[f]
-        rec["sign"] = "q" if rec.get("alt") else "skull"
+        rec["sign"] = SIGN_OF.get(k, "")
         return rec
 
-    out = {"_note": "как достаётся предмет и есть ли путь кроме убийства. "
-                    "alt есть -> знак «?», alt нет -> «☠». Правится здесь, не в build.py.",
+    out = {"_note": "как достаётся предмет. boss -> черепок, npc -> вопрос (есть подвох), "
+                    "quest -> восклицательный; обычный враг, тело и лавка без знака. "
+                    "Правится здесь, не в build.py.",
            "items": {}, "points": {}}
     for sl, v in ITEMS.items():
         if v:
@@ -134,9 +140,11 @@ def main():
 
     json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
     all_rec = list(out["items"].values()) + list(out["points"].values())
-    print(f'записей: предметов {len(out["items"])}, точек {len(out["points"])}; '
-          f'черепок: {sum(1 for r in all_rec if r["sign"] == "skull")}, '
-          f'вопрос: {sum(1 for r in all_rec if r["sign"] == "q")}')
+    tally = {}
+    for r in all_rec:
+        tally[r["sign"] or "нет"] = tally.get(r["sign"] or "нет", 0) + 1
+    print(f'записей: предметов {len(out["items"])}, точек {len(out["points"])}; ' +
+          ", ".join(f"{k}: {v}" for k, v in sorted(tally.items())))
     if missing:
         print("БЕЗ ЗАПИСИ (" + str(len(missing)) + "):")
         for x in missing:
