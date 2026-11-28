@@ -1141,10 +1141,12 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
 .hold.dragging{{cursor:grabbing}}
 .stage{{position:absolute; top:0; left:0; transform-origin:0 0; will-change:transform}}
 .stage img{{display:block; height:auto; pointer-events:none}}
-.mkl{{position:absolute; inset:0; pointer-events:none; will-change:transform; visibility:hidden}}
+.mkl{{position:absolute; inset:0; pointer-events:none; visibility:hidden}}
 .mkl.ready{{visibility:visible}}
+/* Метки живут внутри того же слоя, что и карта: панорама — одна трансформация слоя,
+   а не сто шесть отдельных. Отсюда origin в углу и обратный масштаб в transform. */
 .mk{{position:absolute; top:0; left:0; width:var(--msz,24px); height:var(--msz,24px); margin:0; padding:0; border:0;
-  background:none; cursor:pointer; pointer-events:auto; will-change:transform}}
+  background:none; cursor:pointer; pointer-events:auto; transform-origin:0 0}}
 /* «здесь кто-то должен умереть»: черепок в углу метки */
 .mk .kd{{position:absolute; right:-10px; top:-10px; width:22px; height:22px; border-radius:50%;
   background:#101013; border:1px solid rgba(255,255,255,.62); box-sizing:border-box; z-index:4;
@@ -1220,7 +1222,7 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
   <button class="bar-btn" type="button" id="exp">Save</button>
   <label class="bar-btn" for="imp">Load</label><input id="imp" type="file" accept=".json,application/json" hidden>
   <a href="index.html?v={stamp}">← Items</a></div>
-<div class="hold" id="hold"><div class="stage" id="stage"><img id="mapimg" alt="" src="media/maps/worldmap.webp"></div><div class="mkl" id="mkl"></div></div>
+<div class="hold" id="hold"><div class="stage" id="stage"><img id="mapimg" alt="" src="media/maps/worldmap.webp"><div class="mkl" id="mkl"></div></div></div>
 <div class="overlay" id="ov" hidden></div>
 <div id="cards" hidden>""" + cards + f"""</div>
 <div class="layers"><button type="button" class="laybtn on" data-w="0">The Lands Between</button><button
@@ -1335,14 +1337,18 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
     if(i===lv) return;
     lv=i; img.width=LV[i].w; img.src=LV[i].src; apply();
   }}
-  var raf=0;
+  var raf=0, mkey='';
   function apply(){{
     if(raf) return;
     raf=requestAnimationFrame(function(){{
       raf=0;
-      var k=st.s*FULL/LV[lv].w;
+      // масштаб в координатах полной карты: им же меряются смещения пузырьков
+      var sf=st.s, k=sf*FULL/LV[lv].w;
       stage.style.transform='translate3d('+st.x+'px,'+st.y+'px,0) scale('+k+')';
-      placeMarkers();
+      // метки внутри слоя двигаются вместе с картой, поэтому на панораме их не трогаем:
+      // пересчёт нужен только когда меняется масштаб, уровень картинки или лист
+      var key=Math.round(sf*4000)+':'+lv+':'+cur;
+      if(key!==mkey){{ mkey=key; placeMarkers(k, sf); }}
     }});
   }}
   function pickLevel(){{
@@ -1376,11 +1382,14 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
     b.addEventListener('click',function(e){{ e.stopPropagation(); openCard(m.id,m.kk); }});
     m.b=b; mkl.appendChild(b);
   }});
-  function placeMarkers(){{
-    var k=st.s, ox=st.x, oy=st.y;
+  function placeMarkers(stageK, sf){{
+    var k=sf;
     // метка крупнее по мере приближения: издалека точка, вблизи читаемая иконка
-    var eff=img.getBoundingClientRect().width/FULL;
-    var msz=eff>0.22?26:38, h=msz/2, pin=eff>0.5;
+    var eff=sf;
+    var msz=eff>0.22?26:38, pin=eff>0.5;
+    // положения считаются в пикселях текущего файла картинки, обратный масштаб держит
+    // метку одного размера на экране при любом приближении
+    var f=LV[lv].w/FULL, inv=1/stageK;
     if(mkl.dataset.sz!==String(msz)){{ mkl.style.setProperty('--msz',msz+'px'); mkl.dataset.sz=msz; }}
     if(mkl.dataset.pin!==String(pin)+':'+cur){{
       mkl.dataset.pin=String(pin)+':'+cur;
@@ -1397,8 +1406,8 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
       if(!m.b) return;
       m.b.style.display = (m.lay===cur) ? '' : 'none';
       if(m.lay!==cur) return;
-      m.sx=m.wx*k+ox-h; m.sy=m.wy*k+oy-h;
-      m.b.style.transform='translate3d('+m.sx+'px,'+m.sy+'px,0)';
+      m.b.style.transform='translate3d('+(m.wx*f).toFixed(1)+'px,'+(m.wy*f).toFixed(1)+'px,0)'
+                        +' scale('+inv.toFixed(4)+') translate(-50%,-50%)';
       var bxs=(m.bx||0)*k, bys=(m.by||0)*k;
       m.b.style.setProperty('--bx', bxs.toFixed(1)+'px');
       m.b.style.setProperty('--by', bys.toFixed(1)+'px');
