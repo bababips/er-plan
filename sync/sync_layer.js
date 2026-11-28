@@ -1,6 +1,6 @@
   /* --- одна комната на двоих -------------------------------------------------
      Отметки лежат в маленьком хранилище на Cloudflare (worker /api/marks).
-     Ссылка с ?room=412 включает обмен: страница раз в 8 секунд спрашивает
+     Ссылка с ?room=код включает обмен: страница раз в 8 секунд спрашивает
      чужое и отдаёт своё. Снятие отметки — тоже изменение, поэтому оно доезжает.
      Чья правка ключа последняя, решает время сервера, а не часы ноутбука. */
   var SYNC = (function () {
@@ -10,7 +10,7 @@
     var ROOM = (function () {
       var m = /[?&]room=([a-z0-9._-]{1,32})/i.exec(location.search);
       var v = m ? m[1] : '';
-      if (!v) { try { v = localStorage.getItem(KEY + '.room') || ''; } catch (e) {} }
+      if (!v) { try { v = localStorage.getItem(KEY + '.room.v2') || ''; } catch (e) {} }
       if (!v && DEFAULT_ROOM.indexOf('__') !== 0) v = DEFAULT_ROOM;
       return (v || '').toLowerCase();
     })();
@@ -115,7 +115,7 @@
       }
     }
 
-    try { localStorage.setItem(KEY + '.room', ROOM); } catch (e) {}
+    try { localStorage.setItem(KEY + '.room.v2', ROOM); } catch (e) {}
     fixLinks();
     pull();
     setInterval(function () { if (!document.hidden) pull(); }, 8000);

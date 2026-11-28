@@ -782,7 +782,9 @@ Repository `bababips/er-plan`, the **personal** GitHub account — the work acco
 used here, and the repository carries its own local git identity because the machine-wide one is the work
 one. Pages is free because the repository is public.
 
-Both machines open the same link with a room code — `…?room=412` — and marks travel between them.
+Both machines open the same link with a room code — `…?room=lantern` — and marks travel between them.
+The room code is written into this public repository, so it is a bucket name and never a secret: it
+used to be `412`, the co-op password, and was renamed on 28.11.2026 for exactly that reason.
 The code is the default now (`DEFAULT_ROOM` in `build.py`), so a page opened from disk, from
 `localhost` or from Pages joins the same room without any query string: the browser copy of the marks
 is a cache, the room is the copy that survives clearing site data. Everything below exists to keep

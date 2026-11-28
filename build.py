@@ -16,8 +16,9 @@ OUT = os.path.join(HERE, 'index.html')
 # Пусто — синхронизации в странице нет вовсе, Save/Load работают как раньше.
 SYNC_API = "https://er-plan-sync.eldenringer.workers.dev/api/marks"
 # A page opened without ?room= still joins this room: the browser copy of marks
-# is a cache, the room is the copy that survives clearing site data.
-DEFAULT_ROOM = "412"
+# is a cache, the room is the copy that survives clearing site data. The code is
+# printed in this repository, so it can never be a secret — it only names a bucket.
+DEFAULT_ROOM = "lantern"
 SYNC_LAYER = os.path.join(HERE, "sync", "sync_layer.js")
 
 
