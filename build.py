@@ -1256,11 +1256,12 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
 .mk.pin .dot img{{opacity:0}}
 .mk.pin .bub{{opacity:1; transform:translate(var(--bx,0px),var(--by,0px)) scale(1);
   pointer-events:auto; cursor:pointer}}
+/* гасит пузырёк только в режиме пина; вне него пузырька нет вовсе —
+   правило «.mk.done .bub» без .pin красило второй круг над каждой собранной меткой */
 .mk.pin.done .bub{{opacity:.55}}
 .mk:hover .dot{{border-color:#de2d2d}}
 .mk.done:hover .dot{{border-color:#6a6a73}}
 .mk.done{{opacity:.55}}
-.mk.done .bub{{opacity:.55}}
 .mk.done .dot{{border-color:#9a9aa2}}
 .mk .nxt{{position:absolute; left:50%; top:-11px; transform:translate(-50%,-100%); white-space:nowrap;
   font-family:Georgia,'Times New Roman',serif; font-size:10px; letter-spacing:.26em; text-indent:.26em;

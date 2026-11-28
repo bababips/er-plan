@@ -80,10 +80,10 @@ Run `verify_pins.py` after **any** change to points, crops, zoom or the item lis
 
 Refetch one clip: `python fetch_media.py <slug>`.
 
-## Views: items, map, quests, build
+## Views: items and quests
 
-The bar switches four views: **Order / By stage** (the item tiles), **Quests** (quest-gated items, one
-card each) and **Build** (the plan — see the section below).
+The bar switches three views: **Order / By stage** (the item tiles) and **Quests** (quest-gated items,
+one card each). The map is a separate page.
 
 **Items** — tiles grouped by type or by region, ordered by availability / type / importance.
 Both groupings are always present, so **one item appears twice** on the page (once in its type, once in
@@ -91,6 +91,12 @@ its stage). That is the design, not a duplicate bug: dedupe by `data-card` gives
 **Map** — the full Lands Between (4000 px wide, from the same wiki map file), pannable and zoomable
 (wheel, drag, +/−/Fit). One marker per item that has coordinates; a marker opens its card; collected
 markers dim. No second state: the same `localStorage` flag drives tiles, cards and markers.
+
+**One marker is one circle.** Far out it is a circle with the icon inside; close up (the pin zoom) the
+icon lifts into a bubble above a small dot, so the point itself stays visible. The bubble exists only
+in that mode — the collected state dims the whole marker and must never paint a second circle above
+it. Learned the hard way: a lone `.mk.done .bub` rule, written to dim the bubble, showed a large ghost
+circle over every collected item at every zoom (28.11.2026).
 
 ## The plan is data, not a tab (28.11.2026, corrected the same day)
 
