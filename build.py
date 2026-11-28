@@ -15,6 +15,9 @@ OUT = os.path.join(HERE, 'index.html')
 # Общие отметки: маленький worker на Cloudflare (sync/worker.js + KV).
 # Пусто — синхронизации в странице нет вовсе, Save/Load работают как раньше.
 SYNC_API = "https://er-plan-sync.eldenringer.workers.dev/api/marks"
+# A page opened without ?room= still joins this room: the browser copy of marks
+# is a cache, the room is the copy that survives clearing site data.
+DEFAULT_ROOM = "412"
 SYNC_LAYER = os.path.join(HERE, "sync", "sync_layer.js")
 
 
@@ -24,7 +27,8 @@ def sync_js():
     if not SYNC_API or not os.path.exists(SYNC_LAYER):
         return ""
     src = open(SYNC_LAYER, encoding="utf-8").read()
-    return src.replace("__SYNC_API__", SYNC_API).rstrip()
+    src = src.replace("__SYNC_API__", SYNC_API)
+    return src.replace("__DEFAULT_ROOM__", DEFAULT_ROOM).rstrip()
 
 # Как достаётся предмет: media/acq.json. Точка важнее предмета — одно семя лежит у дерева,
 # другое падает с мирного NPC, и это разные решения для человека.

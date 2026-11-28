@@ -5,11 +5,13 @@
      Чья правка ключа последняя, решает время сервера, а не часы ноутбука. */
   var SYNC = (function () {
     var API = '__SYNC_API__';
+    var DEFAULT_ROOM = '__DEFAULT_ROOM__';
     var RAW = localStorage.setItem.bind(localStorage);
     var ROOM = (function () {
       var m = /[?&]room=([a-z0-9._-]{1,32})/i.exec(location.search);
       var v = m ? m[1] : '';
       if (!v) { try { v = localStorage.getItem(KEY + '.room') || ''; } catch (e) {} }
+      if (!v && DEFAULT_ROOM.indexOf('__') !== 0) v = DEFAULT_ROOM;
       return (v || '').toLowerCase();
     })();
     if (!ROOM || !API) return { on: false, room: '' };

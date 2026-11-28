@@ -783,7 +783,10 @@ used here, and the repository carries its own local git identity because the mac
 one. Pages is free because the repository is public.
 
 Both machines open the same link with a room code — `…?room=412` — and marks travel between them.
-Everything below exists to keep that one sentence true.
+The code is the default now (`DEFAULT_ROOM` in `build.py`), so a page opened from disk, from
+`localhost` or from Pages joins the same room without any query string: the browser copy of the marks
+is a cache, the room is the copy that survives clearing site data. Everything below exists to keep
+that one sentence true.
 
 | piece | where | role |
 |---|---|---|
