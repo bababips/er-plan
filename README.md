@@ -932,3 +932,18 @@ door) and a room is one value, so two simultaneous edits of different keys can l
 Durable Object for two people. Writing to GitHub from the browser is **not** an option at all: the token
 would leak into the page.
 
+
+## Work routing: the volume goes to a sub, the check stays here (28.11.2026)
+
+Vlad: «Тебе надо научиться пользоваться сабагентами… воркфлоу быстрее так будет… Для этого проекта думаю
+так надо». This page is exactly the shape that benefits: long mechanical passes (download a hundred
+frames, re-derive crops, build contact sheets) where nothing needs taste — only the verdict does.
+
+- **To a sub:** batch downloads and re-downloads, contact sheets built from a written criterion, a sweep
+  over every mark against one rule, a script written to a spec. The spec says what is needed, what is
+  not, and what to return as evidence.
+- **Stays with me:** which frame is a lie, how a card reads at its real size, his wording, the commit
+  message, and every decision that changes the page he looks at.
+- **The check is the verifier and my eyes, never the report.** `verify_pins.py` and `verify_icons.py` exist
+  for this: a sub's claim about 40 frames is worth nothing until the checker is green and the sheet has
+  been looked at.
