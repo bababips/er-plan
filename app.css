@@ -47,7 +47,8 @@ section.zsec h2{color:var(--dimmer); font-size:12px; letter-spacing:.14em; margi
 .card .pinblock .pinlabel{margin:0 0 10px}
 .card .pinshot{display:block; margin:0 0 10px}
 .card .pinshot[hidden]{display:none}
-.card .pinshot img{display:block; width:100%; border-radius:8px; border:1px solid #2a2a30}
+.card .pinshot img{display:block; width:100%; height:auto; border-radius:8px; border:1px solid #2a2a30;
+  background:#0c0c0e}
 .card .ugshots{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:10px 0 2px}
 .card .ugshots img{display:block; width:100%; border-radius:8px; border:1px solid #2a2a30}
 .card .pinlabel{margin:6px 0 0; font-size:12px; letter-spacing:.12em; text-transform:uppercase;

@@ -202,6 +202,25 @@ def esc(t):
     return html.escape(t or "")
 
 
+_SHOT_WH = {}
+
+
+def shot_wh(rel):
+    """Ширина и высота кадра в пикселях. Браузеру они нужны заранее: по ним он держит место,
+    пока картинка грузится, и карточка не прыгает вверх-вниз на «до/после»."""
+    if rel in _SHOT_WH:
+        return _SHOT_WH[rel]
+    wh = (0, 0)
+    try:
+        from PIL import Image
+        with Image.open(os.path.join(HERE, rel)) as im:
+            wh = im.size
+    except Exception:
+        pass
+    _SHOT_WH[rel] = wh
+    return wh
+
+
 def split_meta(item, sec):
     """Splits the wiki 'effect' blob into a short stat line and a description sentence."""
     eff = (item.get("effect") or "").strip()
@@ -406,10 +425,12 @@ def main():
             place0 = p0.get("place", "")
             # тот же глаз, что и у метки: файл без вердикта «это место» на странице не появляется
             has_shot = bool(show_shot(shot0))
+            sw, sh = shot_wh(shot0) if has_shot else (0, 0)
+            dims = f' width="{sw}" height="{sh}"' if sw and sh else ""
             maptag = (f'<div class="pinblock">'
                       f'<p class="pinlabel">{("PIN · " + esc(place0)) if place0 else ""}</p>'
                       f'<span class="pinshot"{"" if has_shot else " hidden"}>'
-                      f'<img alt="" loading="lazy"'
+                      f'<img alt="" loading="lazy"{dims}'
                       f'{(" src=\"" + shot0 + "\"") if has_shot else ""}></span>'
                       f'<span class="pincrop"><img alt="" loading="lazy" '
                       f'src="media/pins/{slugname}.jpg"></span>'
@@ -612,12 +633,13 @@ def main():
             for i, p in enumerate(dpts):
                 crop = f"media/pins/dlc__{sl}__{i}.jpg"
                 shot = show_shot(f"media/shots/places/dlc__{sl}__{i}.jpg")
+                sw, sh = shot_wh(shot) if shot else (0, 0)
                 mk.append({"id": "k" + it["id"], "n": it["name"], "r": RU.get(it["name"], ""),
                            "k": it["id"] + "@" + p["place"], "pl": p["place"], "pd": p.get("d", ""),
                            "rt": (route_dlc.get(sl, [])[i] if i < len(route_dlc.get(sl, [])) else ""),
                            "w": 1, "i": icon,
                            "c": crop if os.path.exists(os.path.join(HERE, crop)) else "",
-                           "s": shot,
+                           "s": shot, "sw": sw, "sh": sh,
                            "x": round(p["x"] / DW * 100, 3), "y": round((DH - p["y"]) / DH * 100, 3)})
             continue
         pts = mg_pins.get(sl)
@@ -634,12 +656,13 @@ def main():
                 if not os.path.exists(os.path.join(HERE, crop)):
                     crop = f"media/pins/{sl}.jpg"
                 shot = show_shot(f"media/shots/places/{sl}__{i}.jpg")
+                sw, sh = shot_wh(shot) if shot else (0, 0)
                 mk.append({"id": "k" + it["id"], "n": it["name"], "r": RU.get(it["name"], ""),
                            "k": key, "pl": p["place"], "pd": p.get("d", ""),
                            "rt": (route_pts.get(sl, [])[i] if i < len(route_pts.get(sl, [])) else ""),
                            "i": icon,
                            "c": crop if os.path.exists(os.path.join(HERE, crop)) else "",
-                           "s": shot,
+                           "s": shot, "sw": sw, "sh": sh,
                            "x": round(p["x"] / W * 100, 3), "y": round((H - p["y"]) / H * 100, 3)})
             continue
         # квест: предмет не берётся с земли, метка наведёт на пустое место
@@ -780,7 +803,8 @@ section.zsec h2{{color:var(--dimmer); font-size:12px; letter-spacing:.14em; marg
 .card .pinblock .pinlabel{{margin:0 0 10px}}
 .card .pinshot{{display:block; margin:0 0 10px}}
 .card .pinshot[hidden]{{display:none}}
-.card .pinshot img{{display:block; width:100%; border-radius:8px; border:1px solid #2a2a30}}
+.card .pinshot img{{display:block; width:100%; height:auto; border-radius:8px; border:1px solid #2a2a30;
+  background:#0c0c0e}}
 .card .ugshots{{display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:10px 0 2px}}
 .card .ugshots img{{display:block; width:100%; border-radius:8px; border:1px solid #2a2a30}}
 .card .pinlabel{{margin:6px 0 0; font-size:12px; letter-spacing:.12em; text-transform:uppercase;
@@ -1594,7 +1618,12 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
       var ps=node.querySelector('.pinshot');
       if(ps){{
         var psi=ps.querySelector('img');
-        if(mm.s){{ psi.src=mm.s; ps.hidden=false; }} else {{ ps.hidden=true; }}
+        if(mm.s){{
+          // размеры ставим до src: картинка займёт своё место заранее, и карточка не прыгнет,
+          // когда она догрузится
+          if(mm.sw && mm.sh){{ psi.setAttribute('width',mm.sw); psi.setAttribute('height',mm.sh); }}
+          psi.src=mm.s; ps.hidden=false;
+        }} else {{ ps.hidden=true; }}
       }}
       // «кто должен умереть» — про ЭТУ точку, а не про предмет: у семян это разные случаи
       var kl=node.querySelector('.killline');
