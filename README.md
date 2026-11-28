@@ -361,7 +361,13 @@ Sanity check for any future map: `map.getStyle()` in the page console gives the 
 
 `WORLDS` in `map.html` holds both: the Lands Between (9645 × 9119) and the Realm of Shadow (4879 × 5940),
 each with its own thumbnail levels and a full-resolution level for deep zoom. Every marker carries `w`
-(its sheet) and coordinates as **percent of its own sheet**. Switching the sheet resets the view, hides the
+(its sheet) and coordinates as **percent of its own sheet**.
+
+**`w` and `h` must be the full sheet, not its first (smallest) tile level** — the zoom ceiling is
+`1.6 × w`, so taking 2411 instead of 9645 silently cut deep zoom by four: fit still looked right,
+and the map simply stopped zooming at a quarter of the old depth. Found 28.11.2026 after Vlad said
+«пропала возможность сильно зумить карту». Measured: the distance between two pins at the ceiling went
+591 → 2365 px, which is the pre-canvas value. Switching the sheet resets the view, hides the
 other sheet's markers, and the bubble fan-out and "Next" only ever see the current one. Search switches the
 sheet by itself.
 

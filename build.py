@@ -1379,8 +1379,11 @@ html,body{{margin:0; height:100%; background:var(--bg); color:var(--ink);
   // три уровня одной карты: издалека лёгкая, вблизи подробная
   // два листа: 0 — Междуземье, 1 — Земли теней. У каждого свои размеры и свои уменьшенные копии
   var TILEM={tiles_json};
-  var WORLDS=[{{w:TILEM.world[0].w, h:TILEM.world[0].h, lv:TILEM.world}},
-              {{w:TILEM.dlc[0].w, h:TILEM.dlc[0].h, lv:TILEM.dlc}}];
+  // w/h — полный размер листа, а не первый (самый мелкий) уровень: от него считается и посадка
+  // карты, и предел приближения. С первым уровнем потолок зума падал вчетверо, и «сильно зумить»
+  // пропадало — ровно это и случилось при переходе на плитки
+  var WORLDS=[{{w:TILEM.world[TILEM.world.length-1].w, h:TILEM.world[TILEM.world.length-1].h, lv:TILEM.world}},
+              {{w:TILEM.dlc[TILEM.dlc.length-1].w, h:TILEM.dlc[TILEM.dlc.length-1].h, lv:TILEM.dlc}}];
   var cur=0, LV=WORLDS[0].lv, lv=0, FULL=WORLDS[0].w;
   function W(){{ return WORLDS[cur]; }}
   function setWorld(i){{
