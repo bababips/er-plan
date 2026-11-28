@@ -187,6 +187,21 @@ def main():
             if shot and (wsrc.get(os.path.basename(shot)) or {}).get("page") in regions:
                 bad.append((m["n"], "кадр места снят со страницы региона: " + shot))
 
+    # одно фото — одна точка. Один и тот же файл на карточках разных мест значит, что хотя бы
+    # одно из них врёт: так у Golden Seed на Stormhill стоял кадр из Fringefolk Hero's Grave.
+    # Проверка появилась после разбора 28.11.2026, когда «ближайшая точка MapGenie» отдала
+    # одну и ту же фотографию двум десяткам мест.
+    shots_by_file = {}
+    for m in markers:
+        shot = m.get("s") or ""
+        if shot:
+            shots_by_file.setdefault(shot, []).append(m["n"] + " @ " + (m.get("pl") or ""))
+    for shot, who in shots_by_file.items():
+        if len(who) > 1:
+            bad.append((who[0], "один кадр на разные точки: %s — %s" % (shot, "; ".join(who))))
+    print("кадров на карточках:", sum(len(v) for v in shots_by_file.values()),
+          "| разных файлов:", len(shots_by_file))
+
     print("меток на карте:", len(markers), "| предметов:", len(items), "| сверено:", ok)
     for row in bad:
         print("ОШИБКА:", row[0], "—", row[1])

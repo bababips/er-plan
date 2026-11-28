@@ -1,8 +1,8 @@
 {
  "academy-glintstone-staff__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Academy of Raya Lucaria · ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "azurs-glintstone-robe__0.jpg": {
   "place": false,
@@ -10,14 +10,14 @@
   "note": "вид региона, точки не видно"
  },
  "azurs-glintstone-staff__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Academy of Raya Lucaria · ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "black-knife-armor__0.jpg": {
   "place": false,
   "by": "review",
-  "note": "точки не видно"
+  "note": "вид региона, точки не видно"
  },
  "blue-silver-mail-armor__0.jpg": {
   "place": true,
@@ -25,9 +25,9 @@
   "note": "Ordina, Liturgical Town · ER_Site_of_Grace_Ordina_Liturgical_Town_Day.png"
  },
  "carian-grandeur__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Caria Manor · ER_Site_of_Grace_Main_Caria_Manor_Gate.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "carian-knight-armor__0.jpg": {
   "place": true,
@@ -110,9 +110,9 @@
   "note": "Dominula, Windmill Village"
  },
  "golden-seed__1.jpg": {
-  "place": true,
-  "by": "mapgenie",
-  "note": "Dominula, Windmill Village"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__10.jpg": {
   "place": true,
@@ -121,8 +121,8 @@
  },
  "golden-seed__11.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Academy of Raya Lucaria · ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png"
+  "by": "mapgenie",
+  "note": "Tetsu's Rise"
  },
  "golden-seed__12.jpg": {
   "place": false,
@@ -131,8 +131,8 @@
  },
  "golden-seed__13.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Ruin-Strewn Precipice · ER_Site_of_Grace_Ruin-Strewn_Precipice.png"
+  "by": "mapgenie",
+  "note": "Academy Gate Town"
  },
  "golden-seed__14.jpg": {
   "place": true,
@@ -155,9 +155,9 @@
   "note": "Stormveil Castle"
  },
  "golden-seed__18.jpg": {
-  "place": true,
-  "by": "mapgenie",
-  "note": "Academy Gate Town"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__19.jpg": {
   "place": false,
@@ -166,13 +166,13 @@
  },
  "golden-seed__2.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Fort Haight · ER_Site_of_Grace_Fort_Haight_West.png"
+  "by": "mapgenie",
+  "note": "Ordina, Liturgical Town"
  },
  "golden-seed__20.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Mountaintops of the Giants · ER_Site_of_Grace_Giants'_Mountaintops_Catacombs.png"
+  "by": "mapgenie",
+  "note": "Caelid"
  },
  "golden-seed__21.jpg": {
   "place": false,
@@ -186,8 +186,8 @@
  },
  "golden-seed__23.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Minor Erdtree Church · ER_Site_of_Grace_Minor_Erdtree_Church.png"
+  "by": "mapgenie",
+  "note": "Stormveil Castle"
  },
  "golden-seed__24.jpg": {
   "place": false,
@@ -200,24 +200,24 @@
   "note": "Crumbling Farum Azula"
  },
  "golden-seed__26.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Giants' Mountaintop Catacombs · ER_Site_of_Grace_Giants'_Mountaintops_Catacombs.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__27.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Ordina, Liturgical Town · ER_Site_of_Grace_Ordina_Liturgical_Town_Day.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__28.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "War-Dead Catacombs · ER_War-Dead_Catacombs_Grace.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__29.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Gelmir Hero's Grave · ER_Site_of_Grace_Gelmir_Hero's_Grave.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__3.jpg": {
   "place": true,
@@ -226,13 +226,13 @@
  },
  "golden-seed__30.jpg": {
   "place": true,
-  "by": "vision",
-  "note": "A desolate snow-covered landscape features a massive stone monolith, twisted dead trees, and scattered glowing embers un"
+  "by": "mapgenie",
+  "note": "War-Dead Catacombs"
  },
  "golden-seed__31.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Consecrated Snowfield Catacombs · ER_Site_of_Grace_Consecrated_Snowfield_Catacombs.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__32.jpg": {
   "place": true,
@@ -240,24 +240,24 @@
   "note": "Caelid Catacombs"
  },
  "golden-seed__33.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Limgrave · ER_Site_of_Grace_Limgrave_Tunnels.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__34.jpg": {
-  "place": true,
-  "by": "mapgenie",
-  "note": "Caelid Catacombs"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__4.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Caelid · ER_Site_of_Grace_Caelid_Highway_South.png"
+  "by": "mapgenie",
+  "note": "Mountaintops of the Giants"
  },
  "golden-seed__5.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Caelid Catacombs · ER_Caelid_Catacombs_Grace.png"
+  "by": "mapgenie",
+  "note": "Ordina, Liturgical Town"
  },
  "golden-seed__6.jpg": {
   "place": true,
@@ -270,9 +270,9 @@
   "note": "вид региона, точки не видно"
  },
  "golden-seed__8.jpg": {
-  "place": true,
-  "by": "mapgenie",
-  "note": "Woodfolk Ruins"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "golden-seed__9.jpg": {
   "place": false,
@@ -326,13 +326,13 @@
  },
  "lazuli-robe__0.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Academy of Raya Lucaria · ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png"
+  "by": "mapgenie",
+  "note": "Academy of Raya Lucaria"
  },
  "lorettas-greatbow__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Caria Manor · ER_Site_of_Grace_Main_Caria_Manor_Gate.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "lusats-glintstone-crown__0.jpg": {
   "place": true,
@@ -401,8 +401,8 @@
  },
  "radagon-icon__0.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Academy of Raya Lucaria · ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png"
+  "by": "mapgenie",
+  "note": "Academy of Raya Lucaria"
  },
  "repeating-thrust__0.jpg": {
   "place": true,
@@ -415,9 +415,9 @@
   "note": "вид региона, точки не видно"
  },
  "rulers-robe__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Ruin-Strewn Precipice · ER_Site_of_Grace_Ruin-Strewn_Precipice.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "sacred-tear__0.jpg": {
   "place": true,
@@ -425,9 +425,9 @@
   "note": "Church of Repose"
  },
  "sacred-tear__1.jpg": {
-  "place": true,
-  "by": "mapgenie",
-  "note": "Second Church of Marika"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "sacred-tear__10.jpg": {
   "place": false,
@@ -445,29 +445,29 @@
   "note": "Second Church of Marika"
  },
  "sacred-tear__3.jpg": {
-  "place": true,
-  "by": "mapgenie",
-  "note": "Second Church of Marika"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "sacred-tear__4.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Church of Pilgrimage · ER_Site_of_Grace_Church_of_Pilgrimage.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "sacred-tear__5.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Church of the Plague · ER_Church_of_the_Plague_Grace.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "sacred-tear__6.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "First Church of Marika · ER_Site_of_Grace_First_Church_of_Marika.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "sacred-tear__7.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Church of Repose · ER_Site_of_Grace_Church_of_Repose.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "sacred-tear__8.jpg": {
   "place": true,
@@ -475,24 +475,24 @@
   "note": "Church of Irith"
  },
  "sacred-tear__9.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Bellum Church · Bellum_Church.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "smithing-stone-miners-bell-bearing__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Raya Lucaria Crystal Tunnel · ER_Site_of_Grace_Raya_Lucaria_Crystal_Tunnel.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "smithing-stone-miners-bell-bearing__1.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Sealed Tunnel · ER_Site_of_Grace_Sealed_Tunnel.png"
- },
- "smithing-stone-miners-bell-bearing__2.jpg": {
-  "place": true,
   "by": "mapgenie",
   "note": "Sealed Tunnel"
+ },
+ "smithing-stone-miners-bell-bearing__2.jpg": {
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "smithing-stone-miners-bell-bearing__3.jpg": {
   "place": false,
@@ -501,13 +501,13 @@
  },
  "somberstone-miners-bell-bearing__0.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Sellia Crystal Tunnel · ER_Sellia_Crystal_Tunnel_Grace.png"
+  "by": "mapgenie",
+  "note": "First Church of Marika"
  },
  "somberstone-miners-bell-bearing__1.jpg": {
   "place": true,
-  "by": "wiki",
-  "note": "Altus Tunnel · ER_Site_of_Grace_Altus_Tunnel.png"
+  "by": "mapgenie",
+  "note": "Altus Tunnel"
  },
  "somberstone-miners-bell-bearing__2.jpg": {
   "place": false,
@@ -535,9 +535,9 @@
   "note": "Leyndell, Royal Capital"
  },
  "terra-magica__0.jpg": {
-  "place": true,
-  "by": "wiki",
-  "note": "Academy Crystal Cave · ER_Site_of_Grace_Academy_Crystal_Cave.png"
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "thopss-barrier__0.jpg": {
   "place": true,
@@ -545,9 +545,9 @@
   "note": "Academy of Raya Lucaria · ER_Site_of_Grace_Raya_Lucaria_Grand_Library.png"
  },
  "ug__golden-seed__0.jpg": {
-  "place": true,
-  "by": "vision",
-  "note": "A glowing yellow dead tree stands on a rocky outcrop between massive stone pillars."
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  },
  "ug__golden-seed__1.jpg": {
   "place": false,
@@ -560,8 +560,8 @@
   "note": "A white‑haired knight stands in a red‑lit stone arena facing a massive twisted creature with a glowing core."
  },
  "ug__golden-seed__4.jpg": {
-  "place": true,
-  "by": "vision",
-  "note": "A robed character stands on a rocky outcrop in a cavernous, ruin-filled mountain landscape."
+  "place": false,
+  "by": "review",
+  "note": "вид региона, точки не видно"
  }
 }

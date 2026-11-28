@@ -799,9 +799,9 @@ that shows nothing is worse than no frame — he said so himself: «лучше �
 container visible in this frame?** The MapGenie location card carries a player's own shot of the exact
 point (`media[]` in `mg_pins.json`), matched to our marker by item name and nearest coordinates.
 Frames were reviewed as contact sheets, twelve per page, and split three ways — a MapGenie point shot,
-the wiki frame kept, or no frame at all. 50 point shots replaced views; 42 frames were moved to
-`media/shots/places/_wiki_backup/` instead of being shown. 60 of 106 cards carry a photo now, and every
-one of them shows fire, a chest or a body — the thing you walk up to.
+the wiki frame kept, or no frame at all. 50 point shots replaced views; the rest were moved to
+`media/shots/places/_wiki_backup/` instead of being shown. (The counts of that first pass are superseded
+by the second sweep below: it found that many of the "point shots" were not this point at all.)
 
 Rules this brought:
 
@@ -813,6 +813,37 @@ Rules this brought:
 - **Two sources, one decision file.** The verdicts live in `shots_pins.py` (`MG_KEYS`, `NONE_KEYS`), not
   in the cards: a tone applied by hand to fifty cards is a tone lost at the next build. Moved frames stay
   in `_wiki_backup/` — a rejected frame is evidence, not garbage.
+
+### The second sweep: one picture, one point (28.11.2026)
+
+Vlad after the first pass: «В целом пройдись по всем меткам, исправь подобные кейсы, и задокументируй
+принцип». The sweep covered every frame the page and the map could show, and found a fault that no
+contact sheet would have caught: **the same photograph stood on cards of different places.** Nineteen
+files were byte-identical across twenty-two marks — Golden Seed at Stormhill and in Fringefolk Hero's
+Grave, Sacred Tear at four different churches, one Academy frame on five marks.
+
+The cause was in the choice, not in the picture: `shots_pins.py` picked "the nearest MapGenie point by
+coordinates", so every mark near an Academy location received the same shot. The fix is to take the
+frame from the pin **with the same index and the same place name** (`pin_shots_index()`); the proximity
+match survives only where a point carries no media of its own, and the index pass now runs first, because
+the old pass used to overwrite its result afterwards.
+
+Then the frames were looked at again, at card size, and 22 more were dropped for showing a gate, a
+fight, a fog bank or a rock: 61 marks showed a picture before the sweep, 39 do now, and the catalogue
+page shows 14 photos instead of 19. Every one of them shows the thing you walk up to.
+
+The principle, in transferable words:
+
+- **A picture belongs to a point, never to a neighbourhood.** The mark and the photo must be tied by
+  identity — same index, same place name — not by distance on a map. Distance is a guess that looks like
+  a fact once it is rendered.
+- **One picture, one point.** A file that stands on two different cards is proof that at least one of
+  them lies; it is checkable and it is now checked: `verify_pins.py` fails when two marks declare the
+  same frame. That is the guard this sweep left behind — the old bug was silent.
+- **The check is the pair, not the file.** Provenance proves where a photo came from, not that it shows
+  the right spot; the duplicate check catches the case provenance cannot.
+- **A card without a picture is honest; a card with the wrong picture is not.** Thirty-four cards carry
+  no photo and read fine.
 
 ## Text on the page is selectable
 

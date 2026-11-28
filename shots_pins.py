@@ -41,7 +41,14 @@ talisman-pouch__0 smithing-stone-miners-bell-bearing__3 somberstone-miners-bell-
 somberstone-miners-bell-bearing__3 somberstone-miners-bell-bearing__4
 azurs-glintstone-robe__0 carian-retaliation__0 glintstone-icecrag__0 godfrey-icon__0
 graven-mass-talisman__0 magic-glintblade__0 magic-shrouding-cracked-tear__0 greathood__0
-dlc__dryleaf-robe__1 dragoncrest-greatshield-talisman__0 rock-sling__0""".split()
+dlc__dryleaf-robe__1 dragoncrest-greatshield-talisman__0 rock-sling__0
+carian-grandeur__0 lorettas-greatbow__0 golden-seed__33 smithing-stone-miners-bell-bearing__0
+black-knife-armor__0 golden-seed__1 golden-seed__8 golden-seed__18 golden-seed__26
+golden-seed__27 golden-seed__28 golden-seed__31 golden-seed__34 sacred-tear__1 sacred-tear__3
+sacred-tear__4 sacred-tear__5 smithing-stone-miners-bell-bearing__2
+academy-glintstone-staff__0 azurs-glintstone-staff__0 rulers-robe__0
+ug__golden-seed__0 ug__golden-seed__4
+""".split()
 
 REGION_PAGES = {"Limgrave", "Weeping Peninsula", "Liurnia of the Lakes", "Caelid", "Altus Plateau",
                 "Mt. Gelmir", "Mountaintops of the Giants", "Consecrated Snowfield"}
@@ -51,6 +58,36 @@ def slug(n):
     s = unicodedata.normalize("NFD", n.lower())
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
     return re.sub(r"[^a-z0-9]+", "-", s.replace("'", "")).strip("-")
+
+
+def pin_shots_index():
+    """ключ кадра -> (кадр ИМЕННО этой точки, место).
+
+    Кадр берётся с карточки той точки MapGenie, которая стоит в списке под тем же номером:
+    имя места у неё должно совпасть с местом метки. Прежний путь — «ближайшая точка по
+    координатам» — отдавал одну и ту же фотографию разным местам: у Golden Seed на Stormhill
+    и в Fringefolk Hero's Grave стоял один файл, и на карточке было видно не то место.
+    """
+    html = open(os.path.join(HERE, "map.html"), encoding="utf-8").read()
+    MK = json.loads(re.search(r"MK=(\[.*?\]);\s*\n", html, re.S).group(1))
+    pins = json.load(open(os.path.join(HERE, "media", "mg_pins.json"), encoding="utf-8"))
+    out = {}
+    for mk in MK:
+        key = os.path.basename(mk.get("c") or "")[:-4] if mk.get("c") else ""
+        if not key:
+            continue
+        m = re.match(r"(?:dlc__)?(.+?)__(\d+)$", key)
+        if not m:
+            continue
+        slug_, i = m.group(1), int(m.group(2))
+        arr = pins.get(slug_) or []
+        if i >= len(arr) or not arr[i].get("m"):
+            continue
+        place = (arr[i].get("place") or "").strip()
+        if place and place != (mk.get("pl") or "").strip():
+            continue
+        out[key] = (arr[i]["m"], place)
+    return out
 
 
 def pin_shots():
@@ -87,11 +124,35 @@ def save(url, path):
 
 def main():
     os.makedirs(BACKUP, exist_ok=True)
+    # 1. Сначала — кадр своей точки по номеру: он и заменяет чужие фото, которые стояли
+    #    на карточках разных мест.
+    by_index = pin_shots_index()
+    keys = sorted(by_index, key=lambda k: (k.split("__")[0], int(k.split("__")[-1])))
+    regot = 0
+    for key in keys:
+        url, place = by_index[key]
+        path = os.path.join(OUT, key + ".jpg")
+        if not os.path.exists(path):
+            continue
+        raw = None
+        try:
+            raw = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read()
+        except Exception as e:
+            print("не скачался кадр:", key, str(e)[:80])
+            continue
+        if os.path.exists(path) and not os.path.exists(os.path.join(BACKUP, key + ".jpg")):
+            shutil.copy2(path, os.path.join(BACKUP, key + ".jpg"))
+        save(url, path)
+        regot += 1
+    print("кадров по номеру точки:", regot)
+
     shots = pin_shots()
     classes = json.load(open(os.path.join(OUT, "CLASSES.json"), encoding="utf-8"))
     sources = json.load(open(os.path.join(OUT, "WIKI_SOURCES.json"), encoding="utf-8"))
     got = dropped = missed = 0
     for key in MG_KEYS:
+        if key in by_index:
+            continue          # кадр своей точки уже стоит, «ближайший» его бы затёр
         url, place = shots.get(key, ("", ""))
         path = os.path.join(OUT, key + ".jpg")
         if not url:
